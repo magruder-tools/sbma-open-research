@@ -4,6 +4,8 @@ An independent research initiative supporting open, reproducible research into s
 
 ## Research snapshot v0.1.0
 
+**Archived release:** [Zenodo DOI 10.5281/zenodo.24697869](https://zenodo.org/records/24697869) · [GitHub release](https://github.com/magruder-tools/sbma-open-research/releases/tag/v0.1.0).
+
 **43 source-linked findings and research questions** across five research areas are available in the [research index](research/README.md), with six thematic reports, selected reproducible scripts, and published source references. All findings are preliminary secondary research and open to independent scientific review.
 
 This project examines publicly available research evidence, clinical outcomes, population data, and computational methods. Its goal is to make reproducible analyses and well-defined research questions accessible to the scientific community.
@@ -27,7 +29,7 @@ This repository is a research resource. Scientists, clinicians, and data steward
 
 ## Cite and contribute
 
-See [CITATION.cff](CITATION.cff) for project citation metadata and [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute. Version-specific citations and archival DOIs will be listed when available.
+See [CITATION.cff](CITATION.cff) for project citation metadata and [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute. The first release is archived at [DOI 10.5281/zenodo.24697869](https://zenodo.org/records/24697869).
 
 ## Inspiration
 
