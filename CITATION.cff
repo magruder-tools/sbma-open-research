@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite a specific research report or archived release when using this project."
+title: "SBMA Open Research"
+authors:
+  - name: "SBMA Open Research"
+abstract: "An independent initiative to support reproducible research into spinal and bulbar muscular atrophy (Kennedy's disease)."
+repository-code: "https://github.com/magruder-tools/sbma-open-research"
+url: "https://github.com/magruder-tools/sbma-open-research"
+keywords:
+  - spinal and bulbar muscular atrophy
+  - Kennedy's disease
+  - open science
+  - reproducible research
+  - neuromuscular disease
