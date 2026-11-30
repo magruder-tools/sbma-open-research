@@ -2,7 +2,9 @@
 
 An independent research initiative supporting open, reproducible research into spinal and bulbar muscular atrophy (SBMA), also known as Kennedy's disease.
 
-## Research
+## Research snapshot v0.1.0
+
+**43 source-linked findings and research questions** across five research areas are available in the [research index](research/README.md), with six thematic reports, selected reproducible scripts, and published source references. All findings are preliminary secondary research and open to independent scientific review.
 
 This project examines publicly available research evidence, clinical outcomes, population data, and computational methods. Its goal is to make reproducible analyses and well-defined research questions accessible to the scientific community.
 
@@ -15,13 +17,13 @@ This project examines publicly available research evidence, clinical outcomes, p
 | Molecular evidence | Interpretation of published muscle research |
 | Reproducible methods | Source-linked analyses, verification, and research tools |
 
-Explore the [research index](research/README.md) and the [release notes](releases/README.md). Individual reports will be added as they are checked and prepared for open dissemination.
+Explore the [research index and priority questions](research/README.md), the [v0.1.0 release record](releases/v0.1.0.md), and [reproducibility methods](research/methods/README.md). See the [correction history](CHANGELOG.md) for versioned updates.
 
 ## Research integrity
 
 This project is independently maintained and uses AI-assisted discovery, coding, analysis, and drafting. Released reports will describe their methods, primary sources, verification status, limitations, and AI assistance. Exploratory analyses require further validation before they can establish clinical or biological conclusions.
 
-This repository is a research resource. Scientific criticism, source clarifications, and independent reproducibility checks are welcome.
+This repository is a research resource. Scientists, clinicians, and data stewards are invited to raise focused source clarifications, counterevidence, or independent reproducibility checks through [GitHub Issues](https://github.com/magruder-tools/sbma-open-research/issues).
 
 ## Cite and contribute
 

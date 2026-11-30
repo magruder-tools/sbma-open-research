@@ -1,0 +1,5 @@
+comparison,display_assumption,group_1_percent,group_1_max_n,group_2_percent,group_2_max_n,reported_p,possible_tables,min_p,max_p
+Disease duration >18.5 years vs <=18.5 years,rounding,94.7,96,98.4,133,0.02,84,0.135093205,0.556643651
+Disease duration >18.5 years vs <=18.5 years,rounding_or_truncation,94.7,96,98.4,133,0.02,144,0.129124481,0.556643651
+CAG repeat count >43 vs <=43,rounding,97.8,96,90.6,32,0.01,7,0.105591615,0.301605365
+CAG repeat count >43 vs <=43,rounding_or_truncation,97.8,96,90.6,32,0.01,10,0.101340503,0.301605365

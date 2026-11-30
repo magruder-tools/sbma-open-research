@@ -11,4 +11,4 @@ For each candidate release:
 5. When the Zenodo integration is enabled, verify the resulting archival record, citation metadata, DOI, and downloadable files.
 6. Record any corrections in the next release and link to the version they supersede.
 
-No archival DOI has been issued for this repository yet. The first release will establish the baseline citation and change history.
+Current research snapshot: [v0.1.0](v0.1.0.md). See the [correction log](../CHANGELOG.md). The version-specific archival DOI is recorded when the Zenodo record has been verified.

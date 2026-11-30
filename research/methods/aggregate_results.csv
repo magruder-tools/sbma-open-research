@@ -1,0 +1,34 @@
+evidence_id,quantity,calculated_value
+GE-01,European exome/genome rate ratio,20.257970806
+GE-01,African exome/genome rate ratio,16.649715037
+GE-01,Admixed American exome/genome rate ratio,7.419161677
+GE-01,South Asian exome/genome rate ratio,29.254040716
+GE-02,Conservative lower bound on European rate ratio,5.662419690
+GE-03,Lower bound on paired genome-positive/exome-negative proportion,0.500000000
+GE-03,Upper bound on paired genome-positive/exome-negative proportion,0.636363636
+GE-05,"Male-genome frequency reciprocal, Ibañez et al.",2560.769230769
+TE-04,AJ201 walking active proportion among plotted active recipients,0.647058824
+TE-04,AJ201 walking placebo proportion among plotted placebo recipients,0.666666667
+TE-04,AJ201 active recipients among plotted walking responders,0.733333333
+TE-05,active minimum satisfying all three,0.000000000
+TE-05,active maximum satisfying all three,10.000000000
+TE-05,placebo minimum satisfying all three,0.000000000
+TE-05,placebo maximum satisfying all three,1.000000000
+TE-07,Dutasteride fall risk ratio,0.562500000
+CO-03,Minimum shared MRI and walk observations,24.000000000
+CO-03,Maximum shared MRI and walk observations,25.000000000
+CO-04,Paired measured walks crossing all three thresholds,0.444444444
+CO-04,Crossed threshold and declined on walking item among threshold crossers,0.500000000
+CO-05,unchanged proportion with modified scale decline,0.441176471
+CO-05,slightly worse proportion with modified scale decline,0.451612903
+CO-05,much worse proportion with modified scale decline,0.800000000
+CO-07,Clinic sample monthly falls lower bound,0.506024096
+CO-07,Clinic sample monthly falls upper bound,0.771084337
+CO-12,Any ECG abnormality proportion,0.486111111
+CO-12,Reported Brugada pattern proportion,0.118055556
+DE-03,FY2025 under-75 age eligibility ceiling,0.828939989
+DE-03,FY2015 under-75 age eligibility ceiling,0.866666667
+DE-05,Difference in proportion waiting at least ten years,0.172727273
+DE-07,abstract total per million total residents,18.618585736
+DE-07,body total per million total residents,18.987270602
+DE-07,male cases alone per million total residents,13.272655178

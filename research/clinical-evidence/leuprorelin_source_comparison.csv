@@ -1,0 +1,3 @@
+source,population,treatment_n,placebo_n,between_group_difference_percentage_points,confidence_level_percent,lower,upper,reported_p,source_url,locator
+JASMITT-06DB,disease duration under ten years,,,-9.8,95,-17.1,-2.5,0.009,https://pubmed.ncbi.nlm.nih.gov/20691641/,abstract predefined subgroup result
+JASMITT-11DB,weakness onset under ten years and no prior agonist exposure,35,33,-0.03,90,-4.06,3.99,0.989,https://www.pmda.go.jp/drugs/2017/P20170824001/400256000_22700AMX00128_K106_1.pdf,printed page 66
