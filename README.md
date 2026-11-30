@@ -26,3 +26,7 @@ This repository is a research resource. Scientific criticism, source clarificati
 ## Cite and contribute
 
 See [CITATION.cff](CITATION.cff) for project citation metadata and [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute. Version-specific citations and archival DOIs will be listed when available.
+
+## Inspiration
+
+This project draws methodological inspiration from the [Linitis Plastica Research Foundation](https://curelinitisplastica.org/), particularly its source-linked literature review, independent checking and transparent reporting of negative findings. The associated [r/accelerate community discussion](https://www.reddit.com/r/accelerate/comments/1y83hyk/my_uncle_was_diagnosed_with_a_rare_stomach_cancer/) also helped inspire the open research approach. These are acknowledgments of inspiration for the research process. SBMA Open Research is independently maintained, and its scientific conclusions must be grounded in SBMA evidence.
