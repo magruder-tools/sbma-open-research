@@ -29,6 +29,10 @@ Explore the [research index and priority questions](research/README.md), the [v0
 - [Clinical ascertainment](research/clinical-ascertainment/README.md): imaging classification disagreement, laboratory filters, lipid composite definitions, and a table/prose discrepancy.
 - [Machine-readable evidence register](research/evidence_index.csv) and [priority validation questions](research/validation-priorities.md).
 
+## Research strategy
+
+A substantial share of effort is directed to reproducible secondary analysis of existing studies, while maintaining active work across genetics, diagnosis, treatment evidence, molecular literature, natural history, and methodological verification. See the [research portfolio and workflow](research/portfolio.md).
+
 ## Research integrity
 
 This project is independently maintained and uses AI-assisted discovery, coding, analysis, and drafting. Released reports will describe their methods, primary sources, verification status, limitations, and AI assistance. Exploratory analyses require further validation before they can establish clinical or biological conclusions.

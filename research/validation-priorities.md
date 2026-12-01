@@ -11,3 +11,5 @@ These are scoped opportunities to turn preliminary secondary work into stronger 
 | 5 | [CO-01](clinical-evidence/README.md) | Reconcile PRISM subgroup percentages, tested denominators and statistical analysis. | Prevents overconfident interpretation of fatigue subgroup significance. |
 
 For independent verification, choose one question, identify the exact primary source/locator and evidence ID, reproduce the stated arithmetic from the source, identify any incompatible premise, and record where uncertainty persists. All material is open for correction. Corrections should preserve earlier archived versions. See [contribution guidance](../CONTRIBUTING.md).
+
+The list is a focused validation queue, not the full research portfolio or an instruction to abandon other tracks. See the [portfolio and workflow](portfolio.md) for the allocation principle.

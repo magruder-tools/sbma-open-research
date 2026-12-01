@@ -15,6 +15,8 @@
 
 Browse the [claim-by-claim evidence register](evidence_index.csv) ([schema and regeneration](methods/evidence_index_README.md)). The register contains 49 entries, 108 per-entry source URL references, and selected computation or extraction artifacts for 23 entries. It is not a list of validated clinical discoveries.
 
+The [research portfolio and workflow](portfolio.md) defines the continuing balance between new secondary analyses and the other active research tracks.
+
 ## Start with these questions
 
 - **CO-16:** Can the three flagged PRISM count–percentage pairs be reconciled with the original response denominators?
