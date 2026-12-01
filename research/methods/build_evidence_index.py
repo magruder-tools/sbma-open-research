@@ -31,13 +31,18 @@ FOCUSED = {
     "TE-01": ["research/clinical-evidence/leuprorelin_source_comparison.csv"],
     "TE-11": ["research/pioneer-endpoint-audit/source_values.csv", "research/pioneer-endpoint-audit/analysis.py", "research/pioneer-endpoint-audit/results.csv"],
     "TE-12": ["research/bvs857-missingness-audit/inputs.csv", "research/bvs857-missingness-audit/reproduce.py", "research/bvs857-missingness-audit/results.csv"],
+    "TE-13": ["research/exercise-pilot-audit/inputs.csv", "research/exercise-pilot-audit/reproduce.py", "research/exercise-pilot-audit/results.csv"],
     "CO-14": ["research/sleep-outcomes/reproduce_sleep.py", "research/sleep-outcomes/sleep-results.txt"],
     "CO-15": ["research/sleep-outcomes/reproduce_sleep.py", "research/sleep-outcomes/sleep-results.txt"],
     "CO-16": ["research/prism-table-audit/rows.csv", "research/prism-table-audit/analysis.py", "research/prism-table-audit/audit.csv", "research/prism-table-audit/results.txt"],
     "CO-17": ["research/functional-composite-audit/inputs.csv", "research/functional-composite-audit/analysis.py", "research/functional-composite-audit/results.csv"],
+    "CO-18": ["research/natural-history-missingness/inputs.csv", "research/natural-history-missingness/analysis.py", "research/natural-history-missingness/results.csv"],
+    "CO-19": ["research/patient-priority-coverage/theme_mapping.csv", "research/patient-priority-coverage/analysis.py", "research/patient-priority-coverage/coverage_summary.csv", "research/patient-priority-coverage/conditional_overlap_bounds.csv"],
+    "ME-09": ["research/urinary-biomarker-audit/table3_urinary_ratio.csv", "research/urinary-biomarker-audit/table5_reported.csv", "research/urinary-biomarker-audit/reproduce.py", "research/urinary-biomarker-audit/multiplicity_summary.csv", "research/urinary-biomarker-audit/walking_correlations.csv", "research/urinary-biomarker-audit/urinary_mean_profile.csv"],
     "DE-08": ["research/clinical-ascertainment/inputs.csv", "research/clinical-ascertainment/reproduce.py", "research/clinical-ascertainment/results.csv"],
     "DE-09": ["research/clinical-ascertainment/inputs.csv", "research/clinical-ascertainment/reproduce.py", "research/clinical-ascertainment/results.csv"],
     "DE-10": ["research/japan-certificate-demography/certificate_age_counts.csv", "research/japan-certificate-demography/population_5year_bands.csv", "research/japan-certificate-demography/reproduce.py", "research/japan-certificate-demography/annual_summary.csv", "research/japan-certificate-demography/decomposition_by_age.csv", "research/japan-certificate-demography/decomposition_summary.csv"],
+    "DE-11": ["research/participation-survey-audit/invitation_inputs.csv", "research/participation-survey-audit/item_inputs.csv", "research/participation-survey-audit/reproduce.py", "research/participation-survey-audit/invitation_bounds.csv", "research/participation-survey-audit/difference_bounds.csv", "research/participation-survey-audit/item_compatibility.csv", "research/participation-survey-audit/item_solutions.csv"],
 }
 
 

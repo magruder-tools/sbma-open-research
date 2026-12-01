@@ -16,6 +16,14 @@ Additional parallel source questions from v0.3.0:
 - [DE-10](japan-certificate-demography/README.md): compare certificate-holder capture with independently ascertained diagnoses, contemporaneous eligibility definitions and population demographics.
 - [TE-12](bvs857-missingness-audit/README.md): distinguish the unadjusted missingness sensitivity from the adjusted MRI estimator, uncertainty and patient-important outcomes.
 
+Additional source questions from v0.4.0:
+
+- [CO-18](natural-history-missingness/README.md): report the baseline summary of each measured follow-up subset and reasons for unobserved outcomes.
+- [CO-19](patient-priority-coverage/README.md): establish complementary longitudinal functional and patient-reported measurements, item denominators and patient-reviewed concept coverage.
+- [TE-13](exercise-pilot-audit/README.md): resolve the fitness outcome analysis n, test, dispersion convention and randomized first-period contrast.
+- [DE-11](participation-survey-audit/README.md): reconcile invitation-frame and item denominators with the actual response-category definitions.
+- [ME-09](urinary-biomarker-audit/README.md): distinguish group ratio trends, individual change and prospective association with explicit denominators and multiplicity handling.
+
 For independent verification, choose one question, identify the exact primary source/locator and evidence ID, reproduce the stated arithmetic from the source, identify any incompatible premise, and record where uncertainty persists. All material is open for correction. Corrections should preserve earlier archived versions. See [contribution guidance](../CONTRIBUTING.md).
 
 The list is a focused validation queue, not the full research portfolio or an instruction to abandon other tracks. See the [portfolio and workflow](portfolio.md) for the allocation principle.

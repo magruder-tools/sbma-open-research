@@ -1,0 +1,3 @@
+item,high_compatible_pairs,other_compatible_pairs,candidate_combinations,compatible_overall_combinations,max_compatible_item_n,min_missing_if_compatible,nearest_below_pct,nearest_above_pct
+willingness_to_receive_information,112,17,5712,77,219,79,96.296296,96.313364
+willingness_to_participate,10,17,510,0,,,90.140845,90.265487

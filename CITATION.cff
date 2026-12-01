@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "Please cite a specific research report or archived release when using this project."
 title: "SBMA Open Research"
-version: "0.3.0"
+version: "0.4.0"
 date-released: "2026-12-01"
 license: "CC-BY-4.0"
 authors:
   - name: "SBMA Open Research"
-abstract: "An independent, AI-assisted collection of source-linked secondary analyses and research questions on spinal and bulbar muscular atrophy (Kennedy disease). Version 0.3.0 organizes 52 evidence entries by clinical trials, outcomes, ascertainment, population genetics and published molecular evidence. New work audits functional-composite denominators, BVS857 imaging missingness and Japanese administrative certificate-holder population demographics. Includes a claim-level source register and selected runnable aggregate analyses. Findings remain preliminary and are not independent clinical or biological replication."
+abstract: "An independent, AI-assisted collection of source-linked secondary analyses and research questions on spinal and bulbar muscular atrophy (Kennedy disease). Version 0.4.0 organizes 57 evidence entries by clinical trials, outcomes, ascertainment, population genetics and published molecular evidence. New work audits natural-history missingness, patient-priority outcome coverage, exercise trial statistics, survey participation denominators and urinary biomarker interpretation. Includes a claim-level source register and selected runnable aggregate analyses. Findings remain preliminary and are not independent clinical or biological replication."
 repository-code: "https://github.com/magruder-tools/sbma-open-research"
 url: "https://github.com/magruder-tools/sbma-open-research"
 keywords:

@@ -1,0 +1,3 @@
+endpoint,unit,randomized_n,completed_n,mean_change,plus_minus,mean_sd_printed_decimals,p_reported,p_printed_decimals,source_locator
+VO2max,mL/min/kg,10,8,1.9,2.3,1,0.04,2,Heje et al 2019 publisher abstract Results; CMAJ 2025 limb-symptoms section describes plus-minus as SD
+Wmax,W,10,8,15.6,17.9,1,0.03,2,Heje et al 2019 publisher abstract Results

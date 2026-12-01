@@ -1,0 +1,9 @@
+metric,theme_count,denominator,percent_of_themes,interpretation
+SBMAFRS mapping direct,5,14,35.71,"Theme counts, not proportion of patient burden"
+SBMAFRS mapping partial,3,14,21.43,"Theme counts, not proportion of patient burden"
+SBMAFRS mapping absent,6,14,42.86,"Theme counts, not proportion of patient burden"
+SBMAFRS direct or partial,8,14,57.14,Permissive mapping
+Stricter SBMAFRS rubric direct,3,14,21.43,Sensitivity to a narrower directness definition
+Stricter SBMAFRS rubric partial,5,14,35.71,Sensitivity to a narrower directness definition
+Stricter SBMAFRS rubric absent,6,14,42.86,Sensitivity to a narrower directness definition
+SBMA-HI matching named subscale,14,14,100.00,"Concept-name correspondence only, not psychometric validation"

@@ -1,0 +1,5 @@
+month,observed_n,unobserved_n,published_mean,compatible_observed_total,exact_observed_mean,hypothetical_full_cohort_change_lower,hypothetical_full_cohort_change_upper,paired_observed_subset_baseline_total_lower,paired_observed_subset_baseline_total_upper,paired_observed_subset_change_lower,paired_observed_subset_change_upper,unobserved_mean_needed_for_no_full_cohort_decline,no_decline_mathematically_possible
+0,73,0,46.23,3375,46.232877,0.000000,0.000000,3375,3375,0.000000,0.000000,,true
+12,70,3,45.23,3166,45.228571,-2.863014,-0.561644,3207,3375,-2.985714,-0.585714,69.666667,false
+24,73,0,43.41,3169,43.410959,-2.821918,-2.821918,3375,3375,-2.821918,-2.821918,,false
+36,48,25,42.15,2023,42.145833,-18.520548,0.657534,1975,2688,-13.854167,1.000000,54.080000,true

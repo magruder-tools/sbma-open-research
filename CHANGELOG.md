@@ -1,5 +1,12 @@
 # Research correction and release history
 
+## v0.4.0 — 2026-12-01
+
+- Five new entries: CO-18/19, TE-13, DE-11, ME-09 across natural history, patient-reported outcome coverage, human exercise trial evidence, survey ascertainment and published human biomarker interpretation.
+- Preserve source distinctions, reproducible inputs and outputs, negative and unresolved findings, independent concept-coding cross-check and limitations.
+- Verify v0.3.0 version archive DOI and all-version concept DOI.
+- Expand source register to 57 evidence entries.
+
 ## v0.3.0 — 2026-12-01
 
 - Three new entries: CO-17 (functional-composite outcome consistency), TE-12 (BVS857 missingness sensitivity), DE-10 (Japanese certificate-holder age demography); accompanying source inputs and reproducible calculations.

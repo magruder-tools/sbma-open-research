@@ -1,0 +1,4 @@
+biomarker_summary,n,reported_r,reported_p,r_squared_descriptive,fisher_approx_95ci_low,fisher_approx_95ci_high,pass_both_p_and_abs_r_gt_0_4
+baseline,30,-0.376,0.040,0.141376,-0.648432,-0.018196,False
+change_0_6_months,30,0.102,0.591,0.010404,-0.268122,0.445884,False
+change_0_24_months,30,0.037,0.847,0.001369,-0.327637,0.392043,False

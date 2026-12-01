@@ -1,23 +1,29 @@
 # Research index
 
-## Research snapshot v0.3.0 · 1 December 2026
+## Research snapshot v0.4.0 · 1 December 2026
 
-52 source-linked research findings and open questions across five domains, with a separate reproducibility workbench. This is an evolving public secondary-research collection. No external scientific review has been documented. Independent review is invited.
+57 source-linked research findings and open questions across five domains, with a separate reproducibility workbench. This is an evolving public secondary-research collection. No external scientific review has been documented. Independent review is invited.
 
 | Evidence area | Findings | Report |
 | --- | ---: | --- |
 | Genetic evidence | 5 | [Sequencing, repeat sizing and prevalence](genetic-evidence/README.md) |
-| Treatment evidence | 12 | [Trials, regulatory evidence and outcome interpretation](treatment-evidence/README.md) · [PIONEER precision](pioneer-endpoint-audit/README.md) · [BVS857 missingness](bvs857-missingness-audit/README.md) |
-| Clinical outcomes | 17 | [Walking, imaging, fatigue, falls, swallowing and other measures](clinical-outcomes/README.md) · [sleep](sleep-outcomes/README.md) · [PRISM audit](prism-table-audit/README.md) · [functional composite](functional-composite-audit/README.md) |
-| Diagnostic evidence | 10 | [Case-finding, diagnostic delay and population records](diagnostic-evidence/README.md) · [clinical ascertainment](clinical-ascertainment/README.md) · [Japan demography](japan-certificate-demography/README.md) |
-| Molecular evidence | 8 | [Published muscle data, model differences and open questions](molecular-evidence/README.md) |
+| Treatment evidence | 13 | [Trials, regulatory evidence and outcome interpretation](treatment-evidence/README.md) · [PIONEER precision](pioneer-endpoint-audit/README.md) · [BVS857 missingness](bvs857-missingness-audit/README.md) · [exercise pilot](exercise-pilot-audit/README.md) |
+| Clinical outcomes | 19 | [Walking, imaging, fatigue, falls, swallowing and other measures](clinical-outcomes/README.md) · [sleep](sleep-outcomes/README.md) · [PRISM audit](prism-table-audit/README.md) · [functional composite](functional-composite-audit/README.md) · [natural history](natural-history-missingness/README.md) · [patient-priority coverage](patient-priority-coverage/README.md) |
+| Diagnostic evidence | 11 | [Case-finding, diagnostic delay and population records](diagnostic-evidence/README.md) · [clinical ascertainment](clinical-ascertainment/README.md) · [Japan demography](japan-certificate-demography/README.md) · [survey participation](participation-survey-audit/README.md) |
+| Molecular evidence | 9 | [Published muscle data, model differences and open questions](molecular-evidence/README.md) · [urinary biomarker](urinary-biomarker-audit/README.md) |
 | Reproducible methods | — | [Assumptions, selected computations and evidence provenance](methods/README.md) |
 
-Browse the [claim-by-claim evidence register](evidence_index.csv) ([schema and regeneration](methods/evidence_index_README.md)). The register contains 52 entries, 125 per-entry source URL references, and selected computation or extraction artifacts for 26 entries. It is not a list of validated clinical discoveries.
+Browse the [claim-by-claim evidence register](evidence_index.csv) ([schema and regeneration](methods/evidence_index_README.md)). The register contains 57 entries, 145 per-entry source URL references, and selected computation or extraction artifacts for 31 entries. It is not a list of validated clinical discoveries.
 
 The [research portfolio and workflow](portfolio.md) defines the continuing balance between new secondary analyses and the other active research tracks.
 
 ## Start with these questions
+
+- **CO-18:** How much does missing follow-up alter the identifiable natural-history functional decline?
+- **CO-19:** What patient-important symptom domains are not explicitly scored by the functional rating scale?
+- **TE-13:** Can endpoint counts, test definitions and printed fitness summaries be reconciled?
+- **DE-11:** What invitation and item denominators support research participation comparisons?
+- **ME-09:** Does a reported group biomarker trend track within-person progression?
 
 - **CO-17:** Does the functional-composite analysis use 49 rather than 54 paired observations, or a different SE/SRM definition?
 - **DE-10:** Can administrative certificate capture, eligibility or coverage explain increasing certificate-holder ratios?
@@ -47,4 +53,4 @@ A second implementation agreeing on the same inputs shows computational reproduc
 
 - [Focused fatigue/leuprorelin report](clinical-evidence/README.md) includes runnable [exact Fisher calculation](clinical-evidence/prism_fatigue_check.py), [results](clinical-evidence/prism_fatigue_results.csv) and [source comparison](clinical-evidence/leuprorelin_source_comparison.csv).
 - [Aggregate calculation script](methods/recompute_aggregates.py) and [33 output rows](methods/aggregate_results.csv) reproduce selected arithmetic and bounds using documented public inputs.
-- [New analysis validation priorities](validation-priorities.md) and [release record](../releases/v0.3.0.md) and [correction log](../CHANGELOG.md).
+- [New analysis validation priorities](validation-priorities.md) and [release record](../releases/v0.4.0.md) and [correction log](../CHANGELOG.md).

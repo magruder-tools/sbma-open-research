@@ -1,0 +1,16 @@
+biomarker_summary,outcome_change_0_24_months,n,reported_p,reported_r_for_walking
+baseline,ALSFRS-R,30,0.713,
+baseline,LNS,30,0.123,
+baseline,NBS,30,0.551,
+baseline,6MWT,30,0.040,-0.376
+baseline,grip power,30,0.793,
+change_0_6_months,ALSFRS-R,30,0.379,
+change_0_6_months,LNS,30,0.787,
+change_0_6_months,NBS,30,0.830,
+change_0_6_months,6MWT,30,0.591,0.102
+change_0_6_months,grip power,30,0.575,
+change_0_24_months,ALSFRS-R,30,0.389,
+change_0_24_months,LNS,30,0.671,
+change_0_24_months,NBS,30,0.865,
+change_0_24_months,6MWT,30,0.847,0.037
+change_0_24_months,grip power,30,0.570,

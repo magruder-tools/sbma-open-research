@@ -1,0 +1,4 @@
+frame,operational_n,valid_n,high_n,other_n,unknown_status_n,valid_response_pct,classified_respondent_high_pct,frame_high_lower_pct,frame_high_upper_pct
+Japan,472,298,112,185,175,63.135593,37.710438,23.728814,60.805085
+International,923,330,120,209,594,35.752979,36.474164,13.001083,77.356446
+Combined_invitation_records,1395,628,232,394,769,45.017921,37.060703,16.630824,71.756272

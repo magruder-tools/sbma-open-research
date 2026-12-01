@@ -2,11 +2,11 @@
 
 An independent research initiative supporting open, reproducible research into spinal and bulbar muscular atrophy (SBMA), also known as Kennedy's disease.
 
-## Research snapshot v0.3.0
+## Research snapshot v0.4.0
 
-**Current release:** [v0.3.0](https://github.com/magruder-tools/sbma-open-research/releases/tag/v0.3.0). Prior releases: [v0.2.0](releases/v0.2.0.md), [v0.1.0 · Zenodo DOI 10.5281/zenodo.24697869](https://zenodo.org/records/24697869).
+**Current release:** [v0.4.0](https://github.com/magruder-tools/sbma-open-research/releases/tag/v0.4.0). All-version archive: [Zenodo concept DOI 10.5281/zenodo.24697868](https://doi.org/10.5281/zenodo.24697868). Prior verified archive: [v0.3.0 · DOI 10.5281/zenodo.24728354](https://zenodo.org/records/24728354).
 
-**52 source-linked findings and research questions** across five research areas are available in the [research index](research/README.md), with three new evidence entries, selected reproducible scripts, and published source references. All findings are preliminary secondary research and open to independent scientific review.
+**57 source-linked findings and research questions** across five research areas are available in the [research index](research/README.md), with five new evidence entries, selected reproducible scripts, and published source references. All findings are preliminary secondary research and open to independent scientific review.
 
 This project examines publicly available research evidence, clinical outcomes, population data, and computational methods. Its goal is to make reproducible analyses and well-defined research questions accessible to the scientific community.
 
@@ -19,16 +19,17 @@ This project examines publicly available research evidence, clinical outcomes, p
 | Molecular evidence | Interpretation of published muscle research |
 | Reproducible methods | Source-linked analyses, verification, and research tools |
 
-Explore the [research index and priority questions](research/README.md), the [v0.3.0 release record](releases/v0.3.0.md), and [reproducibility methods](research/methods/README.md). See the [correction history](CHANGELOG.md) for versioned updates.
+Explore the [research index and priority questions](research/README.md), the [v0.4.0 release record](releases/v0.4.0.md), and [reproducibility methods](research/methods/README.md). See the [correction history](CHANGELOG.md) for versioned updates.
 
-## What's new in v0.3.0
+## What's new in v0.4.0
 
-- [Functional composite outcome audit](research/functional-composite-audit/README.md): the printed longitudinal summary statistics imply a common compatible denominator of 49 rather than 54 under conventional definitions. The source requires clarification; the relative ordering of total measures is unchanged under the tested assumptions.
-- [BVS857 MRI sensitivity audit](research/bvs857-missingness-audit/README.md): hypothetical missing-change sensitivity of an unadjusted imaging point contrast, distinct from the adjusted trial estimate and functional outcomes.
-- [Japan certificate-holder demography](research/japan-certificate-demography/README.md): eleven annual age distributions and a constant-age-ratio counterfactual indicate population changes across the reported age bins alone do not explain the rise in certificate holdings. Not a disease prevalence estimate.
-- [Portfolio and workflow](research/portfolio.md): maintain complementary research tracks while substantially emphasizing secondary analysis of existing evidence.
+- [Natural-history functional score missingness](research/natural-history-missingness/README.md): exact range-bounded cohort and paired-change contrasts for the 73-person observational study.
+- [Patient-priority coverage](research/patient-priority-coverage/README.md): two independent AI-assisted mappings identify six selected symptom themes without explicit functional-rating items; patient-reported measure concept correspondence and conditional overlap bounds.
+- [Exercise pilot reproducibility](research/exercise-pilot-audit/README.md): conditional count and rounded-statistic compatibility assessment, not a controlled-effect estimate or exercise recommendation.
+- [Survey participation and ascertainment](research/participation-survey-audit/README.md): invitation-frame bounds and an exhaustive item-denominator reconciliation of stated willingness.
+- [Urinary biomarker evidence](research/urinary-biomarker-audit/README.md): distinguishes group trends, prospective and concurrent associations; assesses multiplicity and ratio interpretation.
 
-See [v0.2.0](releases/v0.2.0.md) for the previous focused reports and the [machine-readable register](research/evidence_index.csv) for all evidence entries.
+See [v0.3.0](releases/v0.3.0.md), [v0.2.0](releases/v0.2.0.md) and the [machine-readable register](research/evidence_index.csv) for earlier findings and their source links.
 
 ## Research strategy
 
@@ -42,7 +43,7 @@ This repository is a research resource. Scientists, clinicians, and data steward
 
 ## Cite and contribute
 
-See [CITATION.cff](CITATION.cff) for project citation metadata and [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute. The inaugural release is archived at [DOI 10.5281/zenodo.24697869](https://zenodo.org/records/24697869).
+See [CITATION.cff](CITATION.cff) for project citation metadata and [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute. The [project concept DOI](https://doi.org/10.5281/zenodo.24697868) identifies the versioned Zenodo collection. Cite a specific archived version for a fixed snapshot. The inaugural release is [DOI 10.5281/zenodo.24697869](https://zenodo.org/records/24697869).
 
 ## Inspiration
 

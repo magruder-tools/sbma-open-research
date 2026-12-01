@@ -1,0 +1,4 @@
+family,m,lowest_reported_p,nominal_p_below_0_05,lowest_bonferroni_p_from_reported,bonferroni_p_below_0_05
+five baseline-to-outcome correlations,5,0.040,1,0.200,0
+ten change-to-outcome correlations,10,0.379,0,1.000,0
+all fifteen Table 5 correlations,15,0.040,1,0.600,0

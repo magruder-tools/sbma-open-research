@@ -1,0 +1,15 @@
+theme_no,theme_paraphrase,sbmafrs_class,sbmafrs_rationale,sbma_hi_named_domain_match,prism_reported_top_prevalence_pct,prism_reported_top_impact_0_4
+1,Proximal leg weakness,partial,Functional transfers and mobility proxy weakness rather than rating regional strength,yes,96.5,
+2,Fatigue,absent,No explicit general fatigue or fatigability item,yes,96.5,2.20
+3,Walking and mobility,direct,Walking and stair activity explicitly rated,yes,95.7,2.53
+4,Hand and finger problems,direct,Writing and utensil manipulation explicitly rated; narrower than full theme,yes,95.7,
+5,Limitations in activities,partial,Selected self-care and mobility tasks rated but broad activity and participation restrictions not directly assessed,yes,,2.19
+6,Shoulder and arm problems,partial,Dressing and eating tasks may reflect arm impairment but regional weakness and shoulder function not directly scored,yes,,
+7,Choking and swallowing,direct,Swallowing difficulty explicitly scored,yes,,
+8,Social satisfaction,absent,No explicit social satisfaction or participation item,yes,,
+9,Sleep and daytime alertness,absent,No explicit sleep quality or daytime sleepiness item,yes,,
+10,Emotional well-being,absent,No explicit mood or emotional distress item,yes,,
+11,Numbness,absent,No explicit sensory symptom item,yes,,
+12,Pain,absent,No explicit pain item,yes,,
+13,Communication,direct,Speech intelligibility explicitly scored; narrower than all communication problems,yes,,
+14,Breathing,direct,Breathlessness and respiratory assistance explicitly scored,yes,,
