@@ -1,0 +1,19 @@
+name: Archive v0.4.0
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/archive-v0.4.0.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Publish immutable research snapshot
+        run: |
+          if gh release view v0.4.0 --repo "$GH_REPO" >/dev/null 2>&1; then exit 0; fi
+          gh release create v0.4.0 --repo "$GH_REPO" --target 459c064fd3e0ab0a3eadb3765436a4fe8eb77567 --title "SBMA Open Research v0.4.0" --notes "57 source-linked evidence entries. Five new analyses of natural-history missingness, patient-priority coverage, exercise-trial statistics, survey participation denominators and urinary biomarker interpretation. Reproducible aggregate inputs and outputs, cross-checks and stated limitations. Preliminary AI-assisted secondary research; independent scientific review remains outstanding."
