@@ -1,0 +1,21 @@
+Observed sample proportions (Wilson 95% intervals; not population prevalence)
+Romigi 2014 SBMA OSA: 6/9 = 66.7% [35.4%, 87.9%]
+Langenbruch 2021 SBMA OSA: 14/23 = 60.9% [40.8%, 77.8%]
+Langenbruch 2021 chronic-insomnia comparison OSA: 6/23 = 26.1% [12.5%, 46.5%]
+Langenbruch 2021 SBMA nocturnal hypercapnia with capnometry: 3/16 = 18.8% [6.6%, 43.0%]
+OSA sample proportion difference (2021): 34.8 percentage points
+OSA sample proportion ratio (2021, marginal descriptive): 2.333
+Sensitivity IF individually matched 1:1: unknown within-pair OSA overlap
+both OSA | SBMA only | comparison only | neither | exact two-sided McNemar p
+       0 |        14 |               6 |       3 | 0.1153183
+       1 |        13 |               5 |       4 | 0.0962524
+       2 |        12 |               4 |       5 | 0.0768127
+       3 |        11 |               3 |       6 | 0.0573730
+       4 |        10 |               2 |       7 | 0.0385742
+       5 |         9 |               1 |       8 | 0.0214844
+       6 |         8 |               0 |       9 | 0.0078125
+Exact paired p range across feasible matching tables: 0.0078125–0.1153183
+Nocturnal hypercapnia missing-status sensitivity (selected 23-person SBMA cohort)
+Capnometry unavailable: 7/23 (30.4%)
+Extreme whole-cohort bounds: 3/23 to 10/23 (13.0%–43.5%)
+Observed hypercapnia-positive participants without OSA: 0–3 compatible with marginals

@@ -11,4 +11,4 @@ For each candidate release:
 5. When the Zenodo integration is enabled, verify the resulting archival record, citation metadata, DOI, and downloadable files.
 6. Record any corrections in the next release and link to the version they supersede.
 
-Current research snapshot: [v0.1.0](v0.1.0.md). See the [correction log](../CHANGELOG.md). The version-specific archival DOI is [10.5281/zenodo.24697869](https://zenodo.org/records/24697869).
+Current research snapshot: [v0.2.0](v0.2.0.md). See the [correction log](../CHANGELOG.md). Prior release: [v0.1.0](v0.1.0.md), archival DOI [10.5281/zenodo.24697869](https://zenodo.org/records/24697869).

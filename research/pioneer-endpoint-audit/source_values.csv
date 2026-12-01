@@ -1,0 +1,7 @@
+endpoint,outcome_index,class_index,outcome_type,source_class,visit,unit,positive_favors_active,n_placebo,mean_placebo,sd_placebo,n_active,mean_active,sd_active,baseline_mean_placebo,baseline_mean_active
+Thigh LMV,0,2,PRIMARY,Thigh LMV [A+B+C] - Last Visit,Last Visit,cm³,1,25,-0.1363,0.1648,26,-0.1511,0.2453,4.1402,3.8580
+Total LMV,0,5,PRIMARY,Total LMV [A+B+C] - Last Visit,Last Visit,cm³,1,25,-0.3120,0.4020,26,-0.4147,0.6160,9.8473,9.1409
+m-SBMAFRS,3,2,SECONDARY,m-SBMAFRS Scores - Day 360,Day 360,scores on a scale,1,26,1.2,1.88,27,0.1,2.01,15.9,15.2
+2MWT,4,2,SECONDARY,2MWT - Day 360,Day 360,meters,1,25,-1.8,13.45,27,3.3,14.52,128.4,112.8
+6MWT,5,2,SECONDARY,6MWT - Day 360,Day 360,meters,1,25,-4.6,38.90,27,8.9,41.61,363.3,314.2
+TUG,6,2,SECONDARY,TUG - Day 360,Day 360,seconds,-1,26,-0.179,1.8053,27,0.126,3.4572,9.927,11.859

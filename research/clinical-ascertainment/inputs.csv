@@ -1,0 +1,20 @@
+dataset,measure,value,n,source,locator
+guber2017_B,ultrasound_positive,11,14,Guber 2017,Results pp. 2482-2483; Table 2
+guber2017_B,mrs_positive,11,14,Guber 2017,Results pp. 2482-2483; Table 2
+guber2017_B,either_imaging_positive,13,14,Guber 2017,Results p. 2483 (all but one)
+guber2017_B,alt_elevated,10,14,Guber 2017,Results p. 2483
+guber2017_B_male_controls,ultrasound_positive,2,14,Guber 2017,Table 2 p. 2484
+guber2017_B_male_controls,mrs_positive,2,14,Guber 2017,Results pp. 2483-2484
+querin2016,total_cholesterol_high,40,73,Querin 2016,Table 1 and Results p. 812
+querin2016,hdl_low,50,73,Querin 2016,Table 1 and Results p. 812
+querin2016,total_cholesterol_high_and_hdl_low,24,73,Querin 2016,Results p. 812
+querin2016,ldl_high,29,73,Querin 2016,Table 1 p. 812
+querin2016,triglycerides_high,35,73,Querin 2016,Table 1 p. 812
+park2023_EAN,e78_percent,88.4,294,Park and Park 2023,EPO-404 print p. 580
+francini2018,ultrasound_positive,22,24,Francini-Pesenti 2018,Results p. 206
+francini2018,ultrasound_tested,24,47,Francini-Pesenti 2018,Methods p. 205
+francini2018,grade1,11,24,Francini-Pesenti 2018,Results p. 206
+francini2018,grade2,7,24,Francini-Pesenti 2018,Results p. 206
+francini2018,grade3,4,24,Francini-Pesenti 2018,Results p. 206
+francini2018,table2_grades0_1,12,24,Francini-Pesenti 2018,Table 2 p. 208
+francini2018,table2_grades2_3,12,24,Francini-Pesenti 2018,Table 2 p. 208

@@ -1,0 +1,17 @@
+Registry JSON SHA256: a881a4335f338b68cef4ddd97a2c4e3c1ddced35295707a527f3c8e0d5874870
+Exact source checks passed for all 6 rows
+Thigh LMV    c=1.0: -0.01480 [-0.13233, +0.10273], p=0.800840
+Thigh LMV    c=0.5: -0.08295 [-0.18669, +0.02079], p=0.113040
+  Upper CI over displayed-input rounding corners: +0.020697 to +0.020891
+  p over displayed-input rounding corners: 0.112654 to 0.113427
+Total LMV    c=1.0: -0.10270 [-0.39531, +0.18991], p=0.482924
+Total LMV    c=0.5: -0.25870 [-0.51856, +0.00116], p=0.050969
+  Upper CI over displayed-input rounding corners: +0.001064 to +0.001258
+  p over displayed-input rounding corners: 0.050887 to 0.051050
+m-SBMAFRS    c=1.0: -1.10000 [-2.17285, -0.02715], p=0.044680
+  Upper CI over displayed-input rounding corners: -0.129904 to +0.075608
+  p over displayed-input rounding corners: 0.028705 to 0.067731
+2MWT         c=1.0: +5.10000 [-2.69068, +12.89068], p=0.194556
+6MWT         c=1.0: +13.50000 [-8.92534, +35.92534], p=0.232292
+TUG          c=1.0: +0.30500 [-1.21882, +1.82882], p=0.687892
+All Welch statistics and two-sided p-values agree with scipy.stats.ttest_ind_from_stats.

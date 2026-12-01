@@ -1,0 +1,14 @@
+1 | employment | other | 7 | 7.3 | 3.0172 | 3.0303
+2 | first symptom | speech | 4 | 17 | 1.7241 | 1.7391
+2 | breathing | noninvasive ventilation under 16 hours/day | 22 | 0.5 | 9.4828 | 9.5238
+41 tested rows; 3 incompatible
+1 sex shared compatible denominators (excluding individually flagged rows): [232]
+1 race shared compatible denominators (excluding individually flagged rows): [232]
+1 ethnicity shared compatible denominators (excluding individually flagged rows): [232]
+1 education shared compatible denominators (excluding individually flagged rows): [232]
+1 employment shared compatible denominators (excluding individually flagged rows): [232]
+1 ambulation shared compatible denominators (excluding individually flagged rows): [232]
+2 first symptom shared compatible denominators (excluding individually flagged rows): [230]
+2 breathing shared compatible denominators (excluding individually flagged rows): [231]
+2 speech shared compatible denominators (excluding individually flagged rows): [230, 231]
+Two printed assisted breathing categories: 24/231 = 10.39% ; enrolled bounds 10.34%–10.78%

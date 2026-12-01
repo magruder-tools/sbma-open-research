@@ -2,11 +2,11 @@
 
 An independent research initiative supporting open, reproducible research into spinal and bulbar muscular atrophy (SBMA), also known as Kennedy's disease.
 
-## Research snapshot v0.1.0
+## Research snapshot v0.2.0
 
-**Archived release:** [Zenodo DOI 10.5281/zenodo.24697869](https://zenodo.org/records/24697869) · [GitHub release](https://github.com/magruder-tools/sbma-open-research/releases/tag/v0.1.0).
+**Current release:** [v0.2.0](https://github.com/magruder-tools/sbma-open-research/releases/tag/v0.2.0). Previous version: [Zenodo DOI 10.5281/zenodo.24697869](https://zenodo.org/records/24697869).
 
-**43 source-linked findings and research questions** across five research areas are available in the [research index](research/README.md), with six thematic reports, selected reproducible scripts, and published source references. All findings are preliminary secondary research and open to independent scientific review.
+**49 source-linked findings and research questions** across five research areas are available in the [research index](research/README.md), with six new quantitative/ascertainment evidence entries, selected reproducible scripts, and published source references. All findings are preliminary secondary research and open to independent scientific review.
 
 This project examines publicly available research evidence, clinical outcomes, population data, and computational methods. Its goal is to make reproducible analyses and well-defined research questions accessible to the scientific community.
 
@@ -19,7 +19,15 @@ This project examines publicly available research evidence, clinical outcomes, p
 | Molecular evidence | Interpretation of published muscle research |
 | Reproducible methods | Source-linked analyses, verification, and research tools |
 
-Explore the [research index and priority questions](research/README.md), the [v0.1.0 release record](releases/v0.1.0.md), and [reproducibility methods](research/methods/README.md). See the [correction history](CHANGELOG.md) for versioned updates.
+Explore the [research index and priority questions](research/README.md), the [v0.2.0 release record](releases/v0.2.0.md), and [reproducibility methods](research/methods/README.md). See the [correction history](CHANGELOG.md) for versioned updates.
+
+## What's new in v0.2.0
+
+- [PIONEER KD endpoint precision](research/pioneer-endpoint-audit/README.md): unadjusted trial estimates and confidence intervals; the original negative trial interpretation remains unchanged.
+- [PRISM-SBMA table audit](research/prism-table-audit/README.md): 41 count–percentage pairs checked; three cannot be reconciled under the documented denominator and rounding assumptions.
+- [Sleep-related breathing](research/sleep-outcomes/README.md): uncertainty, missing-test sensitivity and matched-comparison identifiability.
+- [Clinical ascertainment](research/clinical-ascertainment/README.md): imaging classification disagreement, laboratory filters, lipid composite definitions, and a table/prose discrepancy.
+- [Machine-readable evidence register](research/evidence_index.csv) and [priority validation questions](research/validation-priorities.md).
 
 ## Research integrity
 
@@ -29,7 +37,7 @@ This repository is a research resource. Scientists, clinicians, and data steward
 
 ## Cite and contribute
 
-See [CITATION.cff](CITATION.cff) for project citation metadata and [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute. The first release is archived at [DOI 10.5281/zenodo.24697869](https://zenodo.org/records/24697869).
+See [CITATION.cff](CITATION.cff) for project citation metadata and [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute. The inaugural release is archived at [DOI 10.5281/zenodo.24697869](https://zenodo.org/records/24697869).
 
 ## Inspiration
 

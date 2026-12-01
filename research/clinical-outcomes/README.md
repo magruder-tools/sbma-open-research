@@ -11,12 +11,12 @@ PRISM-SBMA surveyed 232 people; 96.5% reported fatigue. Its Table 3 shows 94.7% 
 
 Source: [Alqahtani et al.](https://doi.org/10.1212/CPJ.0000000000200213); [PDF Table 3 and Methods](https://kennedysdisease.org/file_download/d1574975-3418-4b79-ae29-14887a0ca1fa). [Complete report and exact calculation](../clinical-evidence/README.md).
 
-## CO-02 — MRI detects clearer group-average change than walking in one placebo cohort
+## CO-02 — Placebo-cohort MRI changes were larger on a descriptive standardized scale
 **Status: descriptive standardization of registry aggregates.**
 
 At around one year in PIONEER KD, mean changes divided by the between-person SD of individual changes were −0.83 for thigh lean volume, −0.78 for total lean volume, −0.13 for two-minute walk and −0.12 for six-minute walk. Marginal intervals for imaging excluded zero; the walking intervals included zero. The six-minute mean change was −4.6 m (95% CI −20.7 to +11.5). These describe responsiveness in one selected placebo cohort, with approximations and multiple endpoints. Clinical relevance, repeatability and individual change correlations remain open.
 
-## CO-03 — A paired imaging–walking analysis is feasible in PIONEER KD
+## CO-03 — Published endpoint margins imply substantial MRI–walking overlap in PIONEER KD
 **Status: arithmetic overlap bound and open question.**
 
 Among 26 participants randomized to placebo, the final thigh MRI and day-360 six-minute walk each have 25 observations. They must share at least 24 and at most 25 participants. The exact usable, time-matched pairs require the underlying records. A within-person change-to-change association would help determine whether muscle-volume loss and walking change co-occur.
@@ -68,9 +68,9 @@ Source: [Siena study](https://doi.org/10.3390/brainsci14111057), annual respirat
 ## CO-10 — Reported biomarker validation denominators matter
 **Status: source clarification.**
 
-The 2024 protein-biomarker study identified 40 concordant markers across discovery cohorts. Its separate UCL cohort comprised 12 cases and 12 controls, in which the panel measured only 13 of the 40; 10 of those differed at nominal p<.05. Reported mean AUC 0.94 referred to discovery data. This detail is already reported in the source and clarifies the scope of independent validation.
+The 2024 protein-biomarker study identified 40 concordant markers across discovery cohorts. Its separate UCL cohort comprised 12 cases and 12 controls, in which the panel measured only 13 of the 40; 10 of those differed at nominal p<.05. Reported mean AUC 0.94 referred to discovery data. A separate nine-case Nido cohort showed nominal differential abundance for all 40 proteins versus reused NIH/UCL discovery controls. This supplies an independent case sample, but not fully independent case-and-control validation. This detail is already reported in the source and clarifies the scope of independent validation.
 
-Source: [Tebbenkamp et al.](https://insight.jci.org/articles/view/176383), supplement and cohort descriptions.
+Source: [Tebbenkamp et al.](https://insight.jci.org/articles/view/176383), Fig. 3 and cohort descriptions; [supplemental Figs. 1–2](https://df6sxcketz7bb.cloudfront.net/manuscripts/176000/176383/jci.insight.176383.sd.pdf).
 
 ## CO-11 — A cardiac guidance citation refers to a different imaging modality
 **Status: primary-source citation reconciliation.**
@@ -79,7 +79,7 @@ The 2025 Canadian guideline cites a 2013 Padova series as negative cardiac MRI e
 
 Sources: [Querin et al.](https://doi.org/10.1111/ane.12140), [original PDF](https://www.research.unipd.it/retrieve/e14fb268-5d34-3de1-e053-1705fe0ac030/Acta%20Neurol%20Scand%202013%20Dec%20128%286%29%20e30-2.pdf); [Canadian guidance](https://doi.org/10.1503/cmaj.250180), p. E991.
 
-## CO-12 — All ECG abnormalities are distinct from a Brugada pattern
+## CO-12 — Any-ECG abnormality prevalence is distinct from Brugada-pattern prevalence
 **Status: source denominator reconciliation.**
 
 In the selected 144-person Japanese study, 70/144 had any ECG abnormality and 17/144 had a reported Brugada pattern. The 49% figure corresponds to any ECG abnormality. It cannot be used as Brugada-pattern prevalence or diagnosed Brugada syndrome. The data do not establish arrhythmic causation of reported deaths or an individual risk estimate.

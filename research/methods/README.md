@@ -1,6 +1,6 @@
 # Reproducibility, evidence provenance and research operations
 
-SBMA Open Research · v0.1.0 · 30 November 2026
+SBMA Open Research · v0.2.0 · 1 December 2026
 
 These are preliminary secondary analyses and research questions. Evidence labels are defined in the [index](../README.md). Sources are public, and no participant-level clinical files are redistributed.
 
@@ -21,3 +21,11 @@ The accompanying `recompute_aggregates.py` runs locally with standard-library Py
 Substantial AI assistance was used for source retrieval, synthesis, drafting, coding and calculation. The figures presented here are selected from documented secondary research and remain open to expert review. This initial snapshot consolidates the reviewable findings currently documented across major research themes. It does not contain private working notes, original correspondences, unreviewed raw archives, clinical participant records, or copyrighted source PDFs.
 
 Open research is cumulative: retain previous versions, mark corrections with an evidence ID and link to the superseding version. The first public release provides questions and results that can be independently checked rather than claiming a therapeutic breakthrough.
+
+## RM-04 — Generate a claim-level evidence register
+
+See the [schema and instructions](evidence_index_README.md) and [generated CSV](../evidence_index.csv). The register exposes the source and artifact coverage of every numbered research entry while preserving the distinction between a source-linked claim and a reproduced workflow.
+
+## RM-05 — Quantify identification and precision limits
+
+New reports on [sleep outcomes](../sleep-outcomes/README.md), [clinical ascertainment](../clinical-ascertainment/README.md), [PRISM table consistency](../prism-table-audit/README.md) and [trial endpoint precision](../pioneer-endpoint-audit/README.md) report sample-specific uncertainty, logical bounds under explicit missingness and denominator assumptions, and distinctions between trial estimands. All use aggregate published values.

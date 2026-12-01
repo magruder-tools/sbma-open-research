@@ -1,5 +1,14 @@
 # Research correction and release history
 
+## v0.2.0 — 2026-12-01
+
+- Six new evidence entries: TE-11, CO-14–16, DE-08–09, with four focused analyses and reproducible inputs or scripts.
+- Add machine-readable evidence register and prioritized validation questions.
+- CO-02/03/12 and ME-04: narrow headings to match stated limits (group summary versus paired measurements, separate ECG prevalence definitions, and observations from related studies rather than confirmed same-participant coexistence). Original IDs and caveats retained.
+- CO-10: add the separate nine-case Nido cohort and reuse of discovery controls for fairer description of biomarker validation.
+- Clarify the external-review status: no independent external scientific review is documented. Repeat computation and source spot-checks are not peer review.
+- Preserve the original release and version DOI.
+
 ## v0.1.0 — 2026-11-30
 
 Initial 43-item public research snapshot. Earlier molecular hypotheses are represented with the corrected, narrower interpretation of existing observations and donor counts. The treatment report uses the corrected AJ201 plotted denominator of 17 active and six placebo participants and retains uncertainty for two additional placebo recipients. It distinguishes reported leuprorelin subgroup results, cohort reuse and different clinical endpoints.

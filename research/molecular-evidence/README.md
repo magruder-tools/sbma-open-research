@@ -23,7 +23,7 @@ A published non-SBMA chronic denervation expression pattern was examined in the 
 
 Sources: [Ehmsen et al.](https://doi.org/10.1038/s41597-019-0185-4); [Henze et al.](https://doi.org/10.1038/s41536-024-00353-3); [Kuo et al.](https://doi.org/10.1172/jci.insight.203215); [Tsitkanou et al.](https://doi.org/10.1152/ajpcell.00352.2023).
 
-## ME-04 — Structural nerve-junction recovery and residual RNA can coexist
+## ME-04 — Structural nerve-junction recovery and residual RNA are reported in related studies
 **Status: cross-source comparison; matched-specimen relationship unresolved.**
 
 In a related published 52-week histology study, fully innervated junction counts were 230/300 control, 121/300 diseased vehicle, and 228/300 diseased treated. Junctions were pooled within animals and are not independent subjects. Grip-strength rescue was inconclusive. The expression samples cannot be matched to the histology animals using the published records. An aggregate same-animal association, if the relevant measurements exist, would clarify the interpretation.
