@@ -1,0 +1,9 @@
+measure,implied_n_center,implied_n_low,implied_n_high,compatible_integers_at_most_reported,reported_n_compatible,srm_center_if_n_reported,followup_minus_baseline_low,followup_minus_baseline_high,reported_change_low,reported_change_high,paired_mean_identity_compatible
+tongue_pressure_kPa,49.7851,47.8836,51.7653,48/49/50/51,False,0.1616,-1.0000,-0.8000,-0.5750,-0.5650,False
+grip_kgw,47.6680,45.4416,50.0211,46/47/48/49/50,False,0.2594,-0.7000,-0.5000,-0.6150,-0.6050,True
+PEF_percent,49.9349,48.1534,51.7646,49/50/51,False,0.0296,-0.4000,-0.2000,-0.3750,-0.3650,True
+walking_kmh,47.0647,43.2085,51.3693,44/45/46/47/48/49/50/51,False,0.4627,-0.5200,-0.5000,-0.5150,-0.5050,True
+FVC_percent,48.8673,47.0985,50.6996,48/49/50,False,0.1138,-0.6000,-0.4000,-0.5150,-0.5050,True
+SBMAFC,48.6897,48.2651,49.1189,49,False,0.4303,-0.5000,-0.4800,-0.4875,-0.4865,True
+SBMAFRS,49.6063,48.2046,51.0577,49/50/51,False,0.3444,-1.3000,-1.1000,-1.2450,-1.2350,True
+ALSFRS-R,49.8511,47.7076,52.1101,48/49/50/51/52,False,0.3052,-0.8000,-0.6000,-0.7450,-0.7350,True

@@ -1,0 +1,3 @@
+baseline_fiscal_year,target_fiscal_year,baseline_count,target_count,observed_change,observed_change_pct,expected_target_if_baseline_ratios_fixed,population_count_and_mix_component,within_band_ratio_component,expected_baseline_if_target_ratios_fixed,symmetric_population_component,symmetric_ratio_component
+2015,2025,1230,1783,553,44.959350,1222.520703,-7.479297,560.479297,1809.686283,-17.082790,570.082790
+2018,2025,1407,1783,376,26.723525,1392.787824,-14.212176,390.212176,1804.326301,-17.769239,393.769239

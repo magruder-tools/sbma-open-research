@@ -1,23 +1,27 @@
 # Research index
 
-## Research snapshot v0.2.0 · 1 December 2026
+## Research snapshot v0.3.0 · 1 December 2026
 
-49 source-linked research findings and open questions across five domains, with a separate reproducibility workbench. This is an evolving public secondary-research collection. No external scientific review has been documented. Independent review is invited.
+52 source-linked research findings and open questions across five domains, with a separate reproducibility workbench. This is an evolving public secondary-research collection. No external scientific review has been documented. Independent review is invited.
 
 | Evidence area | Findings | Report |
 | --- | ---: | --- |
 | Genetic evidence | 5 | [Sequencing, repeat sizing and prevalence](genetic-evidence/README.md) |
-| Treatment evidence | 11 | [Trials, regulatory evidence and outcome interpretation](treatment-evidence/README.md) · [PIONEER precision](pioneer-endpoint-audit/README.md) |
-| Clinical outcomes | 16 | [Walking, imaging, fatigue, falls, swallowing and other measures](clinical-outcomes/README.md) · [sleep](sleep-outcomes/README.md) · [PRISM audit](prism-table-audit/README.md) |
-| Diagnostic evidence | 9 | [Case-finding, diagnostic delay and population records](diagnostic-evidence/README.md) · [clinical ascertainment](clinical-ascertainment/README.md) |
+| Treatment evidence | 12 | [Trials, regulatory evidence and outcome interpretation](treatment-evidence/README.md) · [PIONEER precision](pioneer-endpoint-audit/README.md) · [BVS857 missingness](bvs857-missingness-audit/README.md) |
+| Clinical outcomes | 17 | [Walking, imaging, fatigue, falls, swallowing and other measures](clinical-outcomes/README.md) · [sleep](sleep-outcomes/README.md) · [PRISM audit](prism-table-audit/README.md) · [functional composite](functional-composite-audit/README.md) |
+| Diagnostic evidence | 10 | [Case-finding, diagnostic delay and population records](diagnostic-evidence/README.md) · [clinical ascertainment](clinical-ascertainment/README.md) · [Japan demography](japan-certificate-demography/README.md) |
 | Molecular evidence | 8 | [Published muscle data, model differences and open questions](molecular-evidence/README.md) |
 | Reproducible methods | — | [Assumptions, selected computations and evidence provenance](methods/README.md) |
 
-Browse the [claim-by-claim evidence register](evidence_index.csv) ([schema and regeneration](methods/evidence_index_README.md)). The register contains 49 entries, 108 per-entry source URL references, and selected computation or extraction artifacts for 23 entries. It is not a list of validated clinical discoveries.
+Browse the [claim-by-claim evidence register](evidence_index.csv) ([schema and regeneration](methods/evidence_index_README.md)). The register contains 52 entries, 125 per-entry source URL references, and selected computation or extraction artifacts for 26 entries. It is not a list of validated clinical discoveries.
 
 The [research portfolio and workflow](portfolio.md) defines the continuing balance between new secondary analyses and the other active research tracks.
 
 ## Start with these questions
+
+- **CO-17:** Does the functional-composite analysis use 49 rather than 54 paired observations, or a different SE/SRM definition?
+- **DE-10:** Can administrative certificate capture, eligibility or coverage explain increasing certificate-holder ratios?
+- **TE-12:** How do MRI availability and baseline-adjusted estimands affect interpretation of the BVS857 trial?
 
 - **CO-16:** Can the three flagged PRISM count–percentage pairs be reconciled with the original response denominators?
 - **TE-11:** What confidence interval corresponds to the primary adjusted PIONEER MRI estimand?
@@ -43,4 +47,4 @@ A second implementation agreeing on the same inputs shows computational reproduc
 
 - [Focused fatigue/leuprorelin report](clinical-evidence/README.md) includes runnable [exact Fisher calculation](clinical-evidence/prism_fatigue_check.py), [results](clinical-evidence/prism_fatigue_results.csv) and [source comparison](clinical-evidence/leuprorelin_source_comparison.csv).
 - [Aggregate calculation script](methods/recompute_aggregates.py) and [33 output rows](methods/aggregate_results.csv) reproduce selected arithmetic and bounds using documented public inputs.
-- [New analysis validation priorities](validation-priorities.md) and [release record](../releases/v0.2.0.md) and [correction log](../CHANGELOG.md).
+- [New analysis validation priorities](validation-priorities.md) and [release record](../releases/v0.3.0.md) and [correction log](../CHANGELOG.md).

@@ -1,5 +1,11 @@
 # Research correction and release history
 
+## v0.3.0 — 2026-12-01
+
+- Three new entries: CO-17 (functional-composite outcome consistency), TE-12 (BVS857 missingness sensitivity), DE-10 (Japanese certificate-holder age demography); accompanying source inputs and reproducible calculations.
+- Document a substantial but nonexclusive focus on secondary analysis while maintaining genetics, treatment/repurposing evidence, diagnosis, published molecular research, natural history and methodological verification.
+- Maintain a diversified question queue, traceability and explicit limitations; 52 evidence entries in the register.
+
 ## v0.2.0 — 2026-12-01
 
 - Six new evidence entries: TE-11, CO-14–16, DE-08–09, with four focused analyses and reproducible inputs or scripts.

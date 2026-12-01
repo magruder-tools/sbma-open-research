@@ -19,3 +19,19 @@ Maintain a diversified queue and explicitly record each completed analysis, limi
 All outputs remain preliminary, source-grounded, based on public evidence, and open to independent scientific review. Preserve prior releases, disclose AI assistance, avoid personal medical information, and distinguish computational reproducibility from scientific replication.
 
 See the [research index](README.md), [prioritized validation questions](validation-priorities.md) and [reproducibility workbench](methods/README.md).
+
+## Continuing question queue
+
+This is an active portfolio rather than a strict linear backlog. New clinical secondary analyses receive substantial attention, but the remaining tracks continue in parallel. References identify existing evidence entries rather than assertions of validation.
+
+| Track | Representative evidence | Next research questions |
+| --- | --- | --- |
+| Clinical measurement and trial interpretation | CO-02/03, CO-16/17, TE-11/12 | Reconcile outcome denominators, paired endpoint measures, adjusted effect estimates and intervals. |
+| Population genetics | GE-01–05 | Independently compare published expansion-call definitions, cohort overlap, ascertainment assumptions and population-denominator estimates. |
+| Diagnosis/epidemiology | DE-01–10 | Distinguish validated diagnoses and administrative coding, harmonize cohort inclusion and explore coverage bias. |
+| Treatment/repurposing evidence | TE-01–12 | Track existing human clinical studies and registered results, preserve negative results and distinguish randomized from extension/observational evidence. |
+| Published molecular evidence | ME-01–08 | Review evidence provenance, independent cohorts, contradictory published findings and limits of disease-specific interpretation. |
+| Natural history, function, burden | CO-04–15 | Evaluate longitudinal evidence, measurement completeness, patient-reported function and overlooked clinical domains. |
+| Research methods and falsification | RM-01–05 | Maintain artifact and source traceability, challenge assumptions, reproduce calculations and record corrections. |
+
+A single workstream may inform several tracks. The allocation heuristic is for choosing research work, not for classifying articles, and must not be treated as a measured percentage of compute already used.

@@ -1,6 +1,6 @@
 # Reproducibility, evidence provenance and research operations
 
-SBMA Open Research · v0.2.0 · 1 December 2026
+SBMA Open Research · v0.3.0 · 1 December 2026
 
 These are preliminary secondary analyses and research questions. Evidence labels are defined in the [index](../README.md). Sources are public, and no participant-level clinical files are redistributed.
 
@@ -29,3 +29,5 @@ See the [schema and instructions](evidence_index_README.md) and [generated CSV](
 ## RM-05 — Quantify identification and precision limits
 
 New reports on [sleep outcomes](../sleep-outcomes/README.md), [clinical ascertainment](../clinical-ascertainment/README.md), [PRISM table consistency](../prism-table-audit/README.md) and [trial endpoint precision](../pioneer-endpoint-audit/README.md) report sample-specific uncertainty, logical bounds under explicit missingness and denominator assumptions, and distinctions between trial estimands. All use aggregate published values.
+
+The v0.3.0 [functional-composite audit](../functional-composite-audit/README.md), [BVS857 missingness](../bvs857-missingness-audit/README.md) and [certificate-holder demography](../japan-certificate-demography/README.md) extend these methods with rounding-aware compatibility regions, hypothetical point-contrast sensitivity, and descriptive counterfactual decomposition.

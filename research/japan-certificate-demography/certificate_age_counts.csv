@@ -1,0 +1,12 @@
+fiscal_year,total,age_0_9,age_10_19,age_20_29,age_30_39,age_40_49,age_50_59,age_60_69,age_70_74,age_75plus,source_url,source_locator
+2015,1230,0,0,0,19,126,300,471,150,164,https://www.nanbyou.or.jp/wp-content/uploads/2025/07/2015koufu_age.pdf,page 1; disease number 1
+2016,1253,0,0,0,20,133,286,472,162,180,https://www.nanbyou.or.jp/wp-content/uploads/2025/07/2016koufu_age.pdf,page 1; disease number 1
+2017,1232,0,0,1,16,121,273,430,192,199,https://www.nanbyou.or.jp/wp-content/uploads/2025/07/2017koufu_age.pdf,page 1; disease number 1
+2018,1407,0,0,1,24,167,314,472,218,211,https://www.nanbyou.or.jp/wp-content/uploads/2025/07/2018koufu_age.pdf,page 1; disease number 1
+2019,1508,0,0,0,28,179,355,482,238,226,https://www.nanbyou.or.jp/wp-content/uploads/2025/07/2019koufu_age.pdf,page 1; disease number 1
+2020,1622,0,0,2,29,183,380,528,269,231,https://www.nanbyou.or.jp/wp-content/uploads/2025/07/2020koufu_age.pdf,page 1; disease number 1
+2021,1641,0,0,1,30,174,398,506,287,245,https://www.nanbyou.or.jp/wp-content/uploads/2025/07/2021koufu_age.pdf,page 1; disease number 1
+2022,1697,0,0,1,33,176,409,526,269,283,https://www.nanbyou.or.jp/wp-content/uploads/2025/07/2022koufu_age.pdf,page 1; disease number 1
+2023,1700,0,0,1,30,165,430,542,251,281,https://www.nanbyou.or.jp/wp-content/uploads/2025/07/2023koufu_age.pdf,page 1; disease number 1
+2024,1758,0,0,1,24,162,445,565,255,306,https://www.nanbyou.or.jp/wp-content/uploads/2025/10/2024koufu_age.pdf,page 1; disease number 1
+2025,1783,0,0,0,24,162,457,571,264,305,https://www.nanbyou.or.jp/wp-content/uploads/2026/11/2025koufu_age.pdf,page 1; disease number 1

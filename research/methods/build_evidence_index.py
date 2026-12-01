@@ -30,11 +30,14 @@ FOCUSED = {
               "research/clinical-evidence/prism_fatigue_results.csv"],
     "TE-01": ["research/clinical-evidence/leuprorelin_source_comparison.csv"],
     "TE-11": ["research/pioneer-endpoint-audit/source_values.csv", "research/pioneer-endpoint-audit/analysis.py", "research/pioneer-endpoint-audit/results.csv"],
+    "TE-12": ["research/bvs857-missingness-audit/inputs.csv", "research/bvs857-missingness-audit/reproduce.py", "research/bvs857-missingness-audit/results.csv"],
     "CO-14": ["research/sleep-outcomes/reproduce_sleep.py", "research/sleep-outcomes/sleep-results.txt"],
     "CO-15": ["research/sleep-outcomes/reproduce_sleep.py", "research/sleep-outcomes/sleep-results.txt"],
     "CO-16": ["research/prism-table-audit/rows.csv", "research/prism-table-audit/analysis.py", "research/prism-table-audit/audit.csv", "research/prism-table-audit/results.txt"],
+    "CO-17": ["research/functional-composite-audit/inputs.csv", "research/functional-composite-audit/analysis.py", "research/functional-composite-audit/results.csv"],
     "DE-08": ["research/clinical-ascertainment/inputs.csv", "research/clinical-ascertainment/reproduce.py", "research/clinical-ascertainment/results.csv"],
     "DE-09": ["research/clinical-ascertainment/inputs.csv", "research/clinical-ascertainment/reproduce.py", "research/clinical-ascertainment/results.csv"],
+    "DE-10": ["research/japan-certificate-demography/certificate_age_counts.csv", "research/japan-certificate-demography/population_5year_bands.csv", "research/japan-certificate-demography/reproduce.py", "research/japan-certificate-demography/annual_summary.csv", "research/japan-certificate-demography/decomposition_by_age.csv", "research/japan-certificate-demography/decomposition_summary.csv"],
 }
 
 

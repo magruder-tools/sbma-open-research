@@ -10,6 +10,12 @@ These are scoped opportunities to turn preliminary secondary work into stronger 
 | 4 | [CO-14/15](sleep-outcomes/README.md) | Release aggregate OSA/capnometry cross-tabulations, reasons for missing measurements, and matching/test details where applicable. | Clarifies respiratory phenotypes and measurement limitations in small cohorts. |
 | 5 | [CO-01](clinical-evidence/README.md) | Reconcile PRISM subgroup percentages, tested denominators and statistical analysis. | Prevents overconfident interpretation of fatigue subgroup significance. |
 
+Additional parallel source questions from v0.3.0:
+
+- [CO-17](functional-composite-audit/README.md): resolve endpoint-wise paired n, SE definitions and standardized-response calculations, including the printed FVC normalization and tongue-pressure change.
+- [DE-10](japan-certificate-demography/README.md): compare certificate-holder capture with independently ascertained diagnoses, contemporaneous eligibility definitions and population demographics.
+- [TE-12](bvs857-missingness-audit/README.md): distinguish the unadjusted missingness sensitivity from the adjusted MRI estimator, uncertainty and patient-important outcomes.
+
 For independent verification, choose one question, identify the exact primary source/locator and evidence ID, reproduce the stated arithmetic from the source, identify any incompatible premise, and record where uncertainty persists. All material is open for correction. Corrections should preserve earlier archived versions. See [contribution guidance](../CONTRIBUTING.md).
 
 The list is a focused validation queue, not the full research portfolio or an instruction to abandon other tracks. See the [portfolio and workflow](portfolio.md) for the allocation principle.
