@@ -20,6 +20,8 @@ All outputs remain preliminary, source-grounded, based on public evidence, and o
 
 See the [research index](README.md), [prioritized validation questions](validation-priorities.md) and [reproducibility workbench](methods/README.md).
 
+Use the [AI-assisted scientific research prompt](methods/ai-research-prompt.md) to check sources, connect findings across papers, reproduce calculations and organize independent review.
+
 ## Continuing question queue
 
 This is an active portfolio rather than a strict linear backlog. New clinical secondary analyses receive substantial attention, but the remaining tracks continue in parallel. References identify existing evidence entries rather than assertions of validation.
