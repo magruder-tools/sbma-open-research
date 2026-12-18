@@ -1,0 +1,2 @@
+eligible,s7_codes,X5,exact_ne_cc,crude_up,adjusted_up,up_both,min_reported_q,min_recomputed_q,max_bh_abs_difference,crude_upper_below_05,selected_upper_below_05,min_selected_upper,eligible_null,crude_up_null,null_up_ratio,case_codes_observed,case_codes_null,expected_at_gate,forced_up_rows,forced_up_adjusted,sum_individual_conditional_sign_probabilities,sum_individual_conditional_counts
+84,4225,26,2,70,79,70,0.103,0.10318,0.001,15,6,0.0172410666,65.07448666,49.45931669,0.7600415958,663,512.3066721,19.31200209,43,43,66.66572249,631.8725672
