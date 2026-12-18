@@ -43,3 +43,5 @@ The [NIH dutasteride trial, Table 2 and notes](https://pmc.ncbi.nlm.nih.gov/arti
 Times UTC. After reading the marks at 04:20 the analyst predicted Welch near .006 and that pooling could reproduce the total testosterone mark. At 04:26 after seeing the Boston DHT comparison the analyst predicted estradiol near 26, subsequently found in some related results. At 04:29 after a tip about the thesis the analyst predicted a near-100 difference in Brugada before inspecting the Shimizu result. At 04:31 the tail forecast was a lower bound near 538–540. At 08:43 we challenged the possible transposition with companion papers and alternative assays. None of these were prospective clinical hypotheses.
 
 Run `python3 -B historical.py` with NumPy, pandas and SciPy. [Transcribed aggregate inputs](historical.csv) and the baseline constants in the script are from the cited tables. No raw survey files or individual observations are distributed.
+
+[Population comparisons and time-of-day checks, T19c–e and T20](survey.md)

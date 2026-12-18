@@ -32,7 +32,7 @@ def read_part(z,part,source_dir):
  # Some pandas XPORT readers decode IBM numeric zero as 5.397605e-79.
  return df.mask(df.abs()<1e-65,0.)
 
-def cycle(z,source_dir):
+def cycle(z,source_dir,keep_index=False):
  def part(name):return read_part(z,name,source_dir)
  mec='WTMECPRP' if z=='P' else 'WTMEC2YR'
  base=part('DEMO')[[mec,'RIAGENDR','RIDAGEYR','RIDRETH3','SDMVSTRA','SDMVPSU']]
@@ -58,4 +58,4 @@ def cycle(z,source_dir):
  d['base']=(d.RIAGENDR==1)&d.age.between(37,79)
  assert d.s.notna().all() and d.u.notna().all()
  assert (d.groupby('s').u.nunique()>=2).all()
- return d.reset_index(drop=True)
+ return d if keep_index else d.reset_index(drop=True)
