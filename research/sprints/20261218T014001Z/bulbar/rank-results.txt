@@ -1,0 +1,11 @@
+06DB: excluded [2, 10, 12, 5, 1] | grouped AUC 0.743434
+111 ALSFRS-R: excluded [3, 3, 0, 2, 4] | grouped AUC 0.605640
+111 NBS: excluded [9, 3, 0, 0] | grouped AUC 0.746212
+111 age, oldest first: excluded [7, 2, 1, 2] | grouped AUC 0.699495
+ALSFRS-R selected 70 including excluded 8
+NBS selected 65 including excluded 12
+NBS minus ALSFRS-R 0.140572 | reverse False | SE 0.079786 | approximate interval -0.015806 to 0.296951
+NBS minus ALSFRS-R 0.140572 | reverse True | SE 0.133896 | approximate interval -0.121859 to 0.403004
+Binary marginal tail 0.00102134 | compatible tables 10491 | maximum age-conditioned tail 0.02205680
+Bonferroni x3 for choice of NBS boundary only 0.06617039
+Direct convolution at stress maximum 0.0685611879

@@ -92,6 +92,8 @@
 
 - [What a read-support label can mean](biobank/support/) · G12 · A synthetic example separates the INREPEAT label from supporting read counts. Its frequency in cohort data is unknown.
 
+- [Whom does a short bulbar screen miss?](bulbar/rank.md) · W08 · Four of 12 high-residue exclusions had the best short score. [Subgroup bounds](bulbar/quantiles.md) · W09i · Sign still unresolved. [Domain changes](bulbar/domains.md) · W11 · Stronger coupling at baseline than in changes, with a separate small walking check.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

@@ -1,0 +1,19 @@
+all workbook n=10 | month 6
+  Constant change for walking and other items respectively True False
+  r baseline 0.773079 | r change undefined
+all workbook n=10 | month 12
+  Constant change for walking and other items respectively False False
+  baseline Spearman 0.819757 | exact two-sided Pearson re-pairing probability 0.009524
+  change Spearman -0.196601 | exact two-sided Pearson re-pairing probability 0.841667
+  r baseline 0.773079 | r change -0.102299
+published summaries compatible n=8 | month 6
+  Constant change for walking and other items respectively True False
+  r baseline 0.742385 | r change undefined
+published summaries compatible n=8 | month 12
+  Constant change for walking and other items respectively False False
+  baseline Spearman 0.793548 | exact two-sided Pearson re-pairing probability 0.053571
+  change Spearman 0.000000 | exact two-sided Pearson re-pairing probability 1.000000
+  r baseline 0.742385 | r change 0.052926
+Subsets of 8 with defined change correlation 45 of 45
+Lower than baseline 45 | below 0.15 44
+Range -0.616316 to 0.191663

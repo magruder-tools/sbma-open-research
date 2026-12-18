@@ -1,0 +1,10 @@
+stage 0 arm A fractional high D range [-47.072, -23.766]
+stage 0 arm P fractional high D range [-26.098, -7.847]
+stage 1 arm A fractional high D range [-47.027, -23.802]
+stage 1 arm P fractional high D range [-26.098, -7.854]
+stage 2 arm A fractional high D range [-47.024, -23.816]
+stage 2 arm P fractional high D range [-26.098, -7.854]
+stage 3 arm A fractional high D range [-46.999, -23.907]
+stage 3 arm P fractional high D range [-26.014, -7.926]
+stage 4 arm A coarse integer high D upper -24.267
+stage 4 arm P coarse integer high D lower -26.000

@@ -1,0 +1,4 @@
+Compatible allocations of lower two bands: 10002136
+Upper conditional tail: 206105842800/3006159156000 = 0.06856118792
+Monotone across age at lower two cutoffs: 0.05128205128
+Monotone across age at all three cutoffs: 0.04708600838

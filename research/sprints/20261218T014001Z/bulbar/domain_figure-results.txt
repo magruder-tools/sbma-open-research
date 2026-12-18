@@ -1,0 +1,10 @@
+A mean sum -1.478 trunk and lower -0.941 breathing -0.05
+B mean sum -1.487 trunk and lower -0.879 breathing -0.075
+Assumed n=157, r full 0.1853, trunk and lower 0.7012
+Assumed n=180, r full 0.1246, trunk and lower 0.4803
+Assumed n=200, r full 0.0831, trunk and lower 0.3295
+Assumed n=229, r full 0.0359, trunk and lower 0.1577
+Within domain, width shift A vs B: [-0.501, -0.309, -0.055, 0.284, 0.737]
+Within domain, width shift A vs B: [-0.284, -0.238, -0.173, -0.083, 0.041]
+Within domain, width shift A vs B: [-0.631, -0.464, -0.237, 0.071, 0.493]
+Within domain, width shift A vs B: [-0.102, -0.014, 0.11, 0.285, 0.535]
