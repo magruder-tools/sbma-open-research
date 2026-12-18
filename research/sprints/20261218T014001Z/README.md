@@ -74,6 +74,8 @@
 
 - [Reconstructing the model size from aggregate precision](ucl_design/) · P30–36 · 119 results support a conditional UCL 11/48 record split. None is among the 40 highlighted proteins. [SBMA–ALS case shifts](als_effects/) · P17–19, P24, P26–27.
 
+- [The same six-minute walk, measured several ways](T07/) · T07, T12–13, T15 · A stance inconsistency changes the fitted slope. The corrected association adds little when stride and cadence already describe that walk.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

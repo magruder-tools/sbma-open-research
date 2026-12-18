@@ -1,0 +1,7 @@
+unmodified stance | -2.247561 | 0.124349 | -8.979276
+screened stance | -41.781582 | -41.742478 | -38.598298
+proxy stance | -41.617038 | -40.934344 | -38.410606
+double support | -20.740524 | -20.421781 | -19.152765
+cadence | 7.791822 | 8.360734 | 7.402631
+T15 baseline-only calibration, visit, MAE, RMSE, bias | 6 | 41.445637 | 46.548295 | -12.057804
+T15 baseline-only calibration, visit, MAE, RMSE, bias | 12 | 29.327602 | 35.997542 | 4.608863

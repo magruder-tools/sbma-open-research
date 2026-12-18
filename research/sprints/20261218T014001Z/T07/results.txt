@@ -1,0 +1,203 @@
+T07. Visit-level agreement. Discrepancy = projection minus comparison.
+Comparison, n, mean signed (m), MAE (m), max absolute (m)
+wheel | 27 | -20.370660 | 22.186355 | 48.979200
+bilateral projection | 29 | -0.000732 | 0.001001 | 0.004500
+360 x average gait speed | 29 | -0.555747 | 0.923501 | 2.213775
+360 x average length / average cycle | 29 | 0.305083 | 0.866604 | 1.881111
+Within 10% of wheel, under wheel, common visits, distinct participants | 26 | 24 | 27 | 10
+Summaries below are n, mean, SD, 95% t interval.
+One mean per person signed | 10 | -20.035011 | 17.150688 | -32.303874 | -7.766147
+Delete-one range | -22.178055 | -17.103726
+Aid 0 at person level, signed | 5 | -32.044048 | 15.534685 | -51.332907 | -12.755189
+Aid 0 visit-weighted mean signed | -31.839809
+Aid 1 at person level, signed | 5 | -8.025973 | 7.743375 | -17.640644 | 1.588697
+Aid 1 visit-weighted mean signed | -8.019269
+One mean per person absolute | 10 | 21.669136 | 15.730637 | 10.416116 | 32.922155
+Delete-one range | 18.919420 | 23.467955
+Aid 0 at person level, absolute | 5 | 33.828628 | 12.021972 | 18.901378 | 48.755879
+Aid 0 visit-weighted mean absolute | 33.751859
+Aid 1 at person level, absolute | 5 | 9.509643 | 6.527490 | 1.404693 | 17.614593
+Aid 1 visit-weighted mean absolute | 9.731196
+measured wheel change | 9 | -15.222222 | 60.412701 | -61.659535 | 31.215091
+projection minus wheel change | 9 | 3.881381 | 18.709875 | -10.500302 | 18.263063
+absolute diff of changes | 9 | 14.769331 | 11.027597 | 6.292769 | 23.245892
+Absolute error after personal baseline ratio calibration | 9 | 12.994437 | 11.150598 | 4.423328 | 21.565545
+Annual changes. n, Pearson, Spearman, slope wheel vs projection | 9 | 0.966306 | 0.966667 | 1.216888
+Same sign | 9
+matched annual projection | 9 | -11.340842 | 47.972480 | -48.215754 | 25.534070
+matched annual cadence component | 9 | 0.730196 | 23.186582 | -17.092589 | 18.552981
+matched annual stride component | 9 | -12.071037 | 26.253741 | -32.251449 | 8.109374
+matched opposing changes, at least half offset | 2 | 1
+all sensor pairs annual projection | 10 | -16.320127 | 47.891389 | -50.579563 | 17.939308
+all sensor pairs annual cadence component | 10 | -2.441100 | 24.051060 | -19.646192 | 14.763992
+all sensor pairs annual stride component | 10 | -13.879027 | 25.403993 | -32.051949 | 4.293894
+all sensor pairs opposing changes, at least half offset | 2 | 1
+T12. Sensor coverage and mechanical screening
+Sensor, wheel, both, simultaneous DS=stance in all channels, maximum averaging error | 29 | 28 | 27 | 1 | 0.000000
+Below 0.1 pp, above 60 pp, flagged and exactly repeated | 28 | 1 | 1
+Month 6. n, mean, SE, rank with SBMAFRS, visit-only F, df2 and p
+raw | 9 | 59.671667 | 3.590652 | 0.000000 | 1.071002 | 17 | 0.364689
+screened | 8 | 63.088750 | 1.250537 | -0.428571 | 1.975073 | 16 | 0.171156
+proxy | 9 | 63.430833 | 1.154705 | -0.466667 | 1.901294 | 17 | 0.179812
+DS | 9 | 26.882778 | 2.308403 | -0.466667 | 1.885237 | 17 | 0.182189
+Mixed-model sensitivity. n, variance ratio, slope and plug-in SE, month 6 and 12 slopes,
+delete-person range for baseline slope, then baseline intercept, 12 and 6 month intercept shifts and slope shifts
+stance raw | 27 | 24.134972 | -2.247561 | 4.516494 | 0.124349 | -8.979276 | -40.869731 | 0.577544 | 564.090648 | 412.803680 | -145.349418 | -6.731715 | 2.371910
+stance screened | 26 | 3.347847 | -41.781582 | 4.789794 | -41.742478 | -38.598298 | -45.371138 | -39.410272 | 3047.598118 | -186.922090 | 4.553953 | 3.183285 | 0.039104
+stance proxy | 27 | 3.237766 | -41.617038 | 4.676422 | -40.934345 | -38.410607 | -45.246339 | -39.189618 | 3037.261537 | -188.424641 | -33.530877 | 3.206432 | 0.682694
+DS raw | 27 | 3.315160 | -20.740524 | 2.350129 | -20.421781 | -19.152765 | -22.578467 | -19.515104 | 954.987768 | -27.862279 | 1.199107 | 1.587758 | 0.318743
+DS screened | 26 | 3.417974 | -20.824444 | 2.406373 | -20.823049 | -19.247391 | -22.642237 | -19.631610 | 957.140703 | -27.532525 | 7.024072 | 1.577054 | 0.001395
+cadence | 27 | 19.966273 | 7.791822 | 0.983263 | 8.360734 | 7.402631 | 7.082207 | 8.294418 | -391.084378 | 32.429405 | -58.941899 | -0.389191 | 0.568912
+length | 27 | 4.318047 | 544.065124 | 52.564832 | 529.239133 | 535.319842 | 517.684024 | 589.596601 | -256.637339 | 20.999370 | 23.070984 | -8.745282 | -14.825990
+SV95C | 27 | 12.134246 | 416.037041 | 14.136778 | 424.126342 | 396.952595 | 409.194858 | 426.190535 | -80.002324 | 16.241012 | -12.768082 | -19.084446 | 8.089301
+mean speed | 27 | 1.846576 | 398.607831 | 11.863652 | 399.802331 | 385.944155 | 394.361230 | 406.203898 | -22.942859 | 11.818840 | 0.005305 | -12.663676 | 1.194500
+length screened | 26 | 4.285722 | 546.385525 | 53.411420 | 540.843157 | 537.938119 | 521.111145 | 590.563273 | -259.535520 | 20.723435 | 9.232128 | -8.447406 | -5.542368
+SV95C screened | 26 | 11.813142 | 416.598458 | 14.213198 | 427.892739 | 397.559733 | 409.623825 | 426.029835 | -80.680960 | 16.194026 | -17.626205 | -19.038725 | 11.294280
+Checks against wheel distance. n, Pearson, Spearman, ordinary slope
+Visit 0 | 10 | -0.937477 | -0.878788 | -43.736858
+Visit 6 | 8 | 0.135721 | -0.500000 | 1.899248
+Visit 12 | 9 | -0.983410 | -0.950000 | -38.213313
+Visit 6 screened | 7 | -0.967029 | -1.000000 | -40.430525
+Subject and visit fixed effects raw, n, r, slope | 27 | -0.085816 | -0.442039
+Subject and visit fixed effects screened, n, r, slope | 26 | -0.777681 | -30.208822
+Annual changes. n, Pearson, Spearman, slope on stance change
+wheel | 9 | -0.763319 | -0.883333 | -31.602968
+wheel permutation rank=False | -0.763319 | 4596 | 362880 | 0.012665
+wheel permutation rank=True | -0.883333 | 1116 | 362880 | 0.003075
+Delete-person Pearson range | -0.853532 | -0.724932
+Partial r adjusting change in projection, cadence individually | 0.315451 | 0.243934
+TUG | 9 | 0.308195 | 0.250000 | 2.076152
+TUG permutation rank=False | 0.308195 | 148635 | 362880 | 0.409598
+TUG permutation rank=True | 0.250000 | 188928 | 362880 | 0.520635
+Delete-person Pearson range | 0.058800 | 0.605670
+Partial r adjusting change in projection, cadence individually | 0.214160 | -0.053995
+cadence | 10 | -0.786448 | -0.915152 | -3.912690
+projection | 10 | -0.796628 | -0.927273 | -27.725352
+projection error | 9 | 0.321078 | 0.450000 | 4.116944
+FRS all numeric | 10 | -0.092176 | 0.006155 | -0.195168
+Baseline stance with separate TUG | 9 | 0.663484 | 0.733333 | 1.476986
+Block holdout. MAE and RMSE before/after adding timing, then MAE difference and deletion range.
+wheel metres | raw | cadence | 27 | 63.275969 | 77.349725 | 87.334896 | 184.866125 | 24.058927 | -14.542891 | 39.248923
+wheel metres | raw | projection | 27 | 13.978290 | 17.383421 | 18.383081 | 29.757520 | 4.404791 | 0.602315 | 10.013742
+wheel metres | screened | cadence | 26 | 65.531179 | 79.348238 | 43.451826 | 56.846031 | -22.079353 | -30.790040 | 3.831554
+wheel metres | screened | projection | 26 | 14.043184 | 17.384805 | 16.756283 | 21.238957 | 2.713099 | -4.974343 | 4.410303
+wheel metres | DS | cadence | 27 | 63.275969 | 77.349725 | 44.301499 | 57.385044 | -18.974471 | -27.573096 | 6.865046
+wheel metres | DS | projection | 27 | 13.978290 | 17.383421 | 17.098776 | 21.522013 | 3.120486 | -4.741659 | 4.797595
+TUG seconds | raw | cadence | 27 | 4.263062 | 5.276419 | 5.543786 | 9.687375 | 1.280724 | -0.027665 | 2.458764
+TUG seconds | raw | projection | 27 | 3.906854 | 5.276992 | 4.272701 | 6.424773 | 0.365847 | -1.052492 | 1.552342
+TUG seconds | screened | cadence | 26 | 4.158843 | 5.071256 | 4.286042 | 5.371617 | 0.127199 | -0.310410 | 0.631605
+TUG seconds | screened | projection | 26 | 3.677474 | 4.965833 | 4.143744 | 5.423974 | 0.466270 | 0.149509 | 0.875818
+TUG seconds | DS | cadence | 27 | 4.263062 | 5.276419 | 4.427014 | 5.687110 | 0.163952 | -0.156208 | 0.546886
+TUG seconds | DS | projection | 27 | 3.906854 | 5.276992 | 4.328480 | 5.693853 | 0.421626 | 0.261710 | 0.917271
+Context only, assigned treadmill speeds in Frenkel-Toledo et al. 2005 Table 3
+control projected metres per stance percentage point using extreme speed means | -85.827815
+PD projected metres per stance percentage point using extreme speed means | -76.800000
+T13. Number of 45 size-eight choices matching mean, mean and SE, ranks, all
+1 | 1 | 1 | 1
+For each total series, final n, mean, SE, F, df2, p, unpaired mean change
+all numeric | 10 | 39.500000 | 2.906888 | 2.461731 | 18 | 0.113483 | -2.400000
+Paired n, mean, SD, t interval | 10 | -2.400000 | 2.913570 | -4.484242 | -0.315758
+Rank association at month 12 in Table 5 order | 0.598813 | 0.683333 | 0.565352 | -0.662617 | -0.662617 | 0.607906 | 0.613985
+Paired stance change vs FRS change, n, r, rank, slope | 10 | -0.092176 | 0.006155 | -0.195168
+compatible | 8 | 38.500000 | 3.370036 | 1.393725 | 16 | 0.276705 | -3.400000
+Paired n, mean, SD, t interval | 8 | -2.000000 | 2.976095 | -4.488078 | 0.488078
+Rank association at month 12 in Table 5 order | 0.468487 | 0.785714 | 0.646718 | -0.766481 | -0.766481 | 0.658694 | 0.670671
+Paired stance change vs FRS change, n, r, rank, slope | 8 | -0.479420 | -0.512348 | -1.615681
+Each visit n, mean, SE. Then visit F, denominator df, p and three ranks vs compatible total.
+turn velocity | 9 | 221.154444 | 25.903052 | 10 | 218.098000 | 26.827079 | 8 | 246.687500 | 32.219687 | 0.249324 | 15 | 0.782493 | 0.700000 | 0.527273 | 0.468487
+wheel | 10 | 422.900000 | 51.166276 | 9 | 443.666667 | 52.363845 | 9 | 427.000000 | 61.357332 | 0.645189 | 16 | 0.537680 | 0.721212 | 0.683333 | 0.785714
+cadence | 10 | 104.466500 | 6.421736 | 9 | 103.076111 | 6.485872 | 10 | 102.542000 | 7.472334 | 0.778866 | 17 | 0.474629 | 0.539394 | 0.416667 | 0.646718
+stance | 10 | 62.819500 | 1.096723 | 9 | 59.671667 | 3.590652 | 10 | 63.483000 | 1.430777 | 1.071002 | 17 | 0.364689 | -0.793939 | 0.000000 | -0.766481
+DS | 10 | 25.654500 | 2.195922 | 9 | 26.882778 | 2.308403 | 10 | 26.980500 | 2.866184 | 1.885237 | 17 | 0.182189 | -0.793939 | -0.466667 | -0.766481
+SV95C | 10 | 1.208792 | 0.126263 | 9 | 1.161520 | 0.132787 | 10 | 1.169378 | 0.154875 | 0.817668 | 17 | 0.458089 | 0.709091 | 0.383333 | 0.658694
+stride length | 10 | 1.249000 | 0.088834 | 9 | 1.201111 | 0.096881 | 10 | 1.194500 | 0.108570 | 3.153496 | 17 | 0.068420 | 0.612121 | 0.416667 | 0.670671
+average speed | 10 | 1.118500 | 0.130471 | 9 | 1.066111 | 0.137353 | 10 | 1.072500 | 0.156156 | 1.275353 | 17 | 0.304744 | 0.696970 | 0.516667 | 0.658694
+length / average cycle | 10 | 1.115887 | 0.130480 | 9 | 1.062622 | 0.137915 | 10 | 1.071319 | 0.156533 | 1.162777 | 17 | 0.336275 | 0.696970 | 0.516667 | 0.658694
+TUG total | 9 | 10.901111 | 2.342734 | 10 | 12.399000 | 2.631242 | 9 | 9.707778 | 1.462377 | 0.564036 | 16 | 0.579818 | -0.666667 | -0.636364 | -0.754505
+TUG turn | 9 | 2.221111 | 0.237974 | 10 | 2.027000 | 0.173763 | 8 | 2.018750 | 0.237708 | 0.411284 | 15 | 0.670050 | -0.383333 | -0.381818 | -0.702731
+Table 4 checks. Range of baseline coefficients over rounding settings.
+cadence | 7.791813 | 7.811803
+stance | -2.275010 | -2.155144
+stride | 543.554097 | 557.965035
+SV95C | 415.309037 | 429.583204
+average speed | 397.492653 | 400.516104
+T15. Post hoc baseline calibration. All ten baselines, excluding each target.
+Visit, n, MAE, RMSE, mean signed error
+6 carry | 9 | 18.333333 | 26.652079 | -1.444444
+6 stance calibration | 9 | 41.445637 | 46.548295 | -12.057804
+6 50% shrinkage | 9 | 20.011455 | 24.605493 | -6.751124
+Closer than carry | 3
+12 carry | 9 | 51.000000 | 58.956670 | 15.222222
+12 stance calibration | 9 | 29.327602 | 35.997542 | 4.608863
+12 50% shrinkage | 9 | 32.719357 | 39.404920 | 9.915543
+Closer than carry | 5
+Year predictions using actual month 6 wheel, then average of baseline and 6 months
+Month 6 | 40.888889 | 49.191237 | 16.666667
+Average of two | 44.611111 | 52.633164 | 15.944444
+Discrepancy vs change. n, Pearson, Spearman, change slope, sign matches
+0 to 6 | 9 | 0.631310 | 0.583333 | 0.296088 | 7
+0 to 12 | 9 | 0.802823 | 0.716667 | 0.805857 | 8
+6 to 12 | 9 | 0.624996 | 0.600000 | 0.509769 | 6
+Baseline stance alone vs change from 6 to 12 | 9 | -0.593966 | -0.566667 | -8.090056
+Discrepancy and TUG from 6 to 12 | 9 | -0.183156 | 0.133333 | -0.017988
+Discrepancy and SBMAFRS all numeric from 6 to 12 | 10 | -0.067860 | -0.122709 | -0.003515
+stance baseline-calibrated annual MAE, RMSE, bias, Pearson, rank with change 6 to 12 | 29.327602 | 35.997542 | 4.608863 | 0.624996 | 0.600000
+cadence baseline-calibrated annual MAE, RMSE, bias, Pearson, rank with change 6 to 12 | 101.998527 | 126.293174 | 10.852308 | -0.485345 | -0.300000
+projection baseline-calibrated annual MAE, RMSE, bias, Pearson, rank with change 6 to 12 | 53.121346 | 61.924418 | 15.150396 | 0.086459 | 0.166667
+FRS baseline-calibrated annual MAE, RMSE, bias, Pearson, rank with change 6 to 12 | 85.329987 | 119.022200 | -1.011443 | -0.009049 | 0.033333
+DS baseline-calibrated annual MAE, RMSE, bias, Pearson, rank with change 6 to 12 | 29.424144 | 36.110093 | 4.519555 | 0.626689 | 0.600000
+stride baseline-calibrated annual MAE, RMSE, bias, Pearson, rank with change 6 to 12 | 61.099069 | 69.771578 | 15.963130 | 0.270073 | 0.416667
+Permutation family size 1, rank=False | 0.624996 | 27745 | 362880 | 0.076458
+Permutation family size 4, rank=False | 0.624996 | 101107 | 362880 | 0.278624
+Permutation family size 6, rank=False | 0.624996 | 117617 | 362880 | 0.324121
+Permutation family size 1, rank=True | 0.600000 | 35126 | 362880 | 0.096798
+Permutation family size 4, rank=True | 0.600000 | 126574 | 362880 | 0.348804
+Permutation family size 6, rank=True | 0.600000 | 152892 | 362880 | 0.421329
+Delete 1 from all baselines and refit. Min then max Pearson, rank, MAE difference
+min | 0.491262 | 0.476190 | -29.420034
+max | 0.777343 | 0.738095 | -2.837709
+Delete 2 from all baselines and refit. Min then max Pearson, rank, MAE difference
+min | 0.337296 | 0.357143 | -35.793266
+max | 0.840084 | 0.892857 | 3.473748
+wheel | Other participants train, matched endpoints. MAE columns below.
+start, end, n, carry, mean change, baseline outcome, stance for change, stance for level,
+baseline outcome plus stance, plus cadence instead, plus projection instead, plus FRS instead,
+start-time calibration among paired group
+0 | 12 | 9 | 51.000000 | 55.777778 | 62.788750 | 52.145874 | 26.170799 | 30.808501 | 71.147984 | 81.063270 | 68.322884 | 34.003092
+Partial baseline stance vs annual change controlling baseline outcome | -0.865530
+Delete 1 and refit. Outcome and stance vs carry, min, max, wins, count | -23.260957 | -10.498770 | 9 | 9
+Delete 2 and refit. Outcome and stance vs carry, min, max, wins, count | -34.192519 | 2.940889 | 34 | 36
+Alternative baseline variables added to baseline wheel. Future level MAE.
+DS | 30.967429 | 40.560872 | 0.871213
+SV95C | 71.391113 | 88.422038 | 8.973236
+mean speed | 81.311414 | 94.513324 | 11.340167
+stride | 64.886924 | 70.896171 | -0.394661
+wheel squared | 71.014255 | 78.911585 | 7.045261
+aid | 72.337831 | 78.434770 | 9.075914
+12 | 0 | 9 | 51.000000 | 55.777778 | 48.575614 | 42.809646 | 63.943913 | 56.675987 | 55.069001 | 42.235907 | 55.889643 | 70.025473
+0 | 6 | 7 | 20.428571 | 23.714286 | 27.476904 | 28.611595 | 36.756691 | 34.214152 | 46.911365 | 42.684713 | 42.637591 | 34.162469
+6 | 0 | 7 | 20.428571 | 23.714286 | 28.830970 | 29.846283 | 61.288814 | 36.582729 | 41.922187 | 40.693723 | 37.800467 | 53.615964
+6 | 12 | 7 | 43.285714 | 42.285714 | 44.857109 | 42.254712 | 39.466984 | 38.296189 | 47.726194 | 61.263478 | 53.213872 | 40.187393
+12 | 6 | 7 | 43.285714 | 42.285714 | 37.939735 | 34.930929 | 54.096806 | 59.062171 | 41.941172 | 38.489836 | 42.358768 | 60.108474
+TUG | Other participants train, matched endpoints. MAE columns below.
+start, end, n, carry, mean change, baseline outcome, stance for change, stance for level,
+baseline outcome plus stance, plus cadence instead, plus projection instead, plus FRS instead,
+start-time calibration among paired group
+0 | 12 | 9 | 3.357778 | 3.940833 | 5.597675 | 5.123919 | 2.957868 | 4.983909 | 5.473423 | 3.606843 | 4.786421 | 2.705506
+Partial baseline stance vs annual change controlling baseline outcome | 0.650622
+12 | 0 | 9 | 3.357778 | 3.940833 | 4.599037 | 4.577345 | 4.814473 | 5.113139 | 5.888925 | 5.254402 | 5.821956 | 3.862590
+0 | 6 | 7 | 0.981429 | 1.142381 | 1.433296 | 1.116621 | 2.654577 | 1.661009 | 1.600883 | 1.372926 | 1.521085 | 2.413059
+6 | 0 | 7 | 0.981429 | 1.142381 | 0.963642 | 1.181533 | 2.247812 | 1.983076 | 1.211831 | 1.833911 | 1.273044 | 2.601620
+6 | 12 | 7 | 1.144286 | 1.464762 | 1.332826 | 1.559424 | 3.709912 | 2.238831 | 1.758674 | 2.309030 | 1.821152 | 3.194774
+12 | 6 | 7 | 1.144286 | 1.464762 | 1.474834 | 1.547192 | 2.674556 | 1.879517 | 1.572488 | 1.587755 | 2.042182 | 3.311308
+total all numeric | Other participants train, matched endpoints. MAE columns below.
+start, end, n, carry, mean change, baseline outcome, stance for change, stance for level,
+baseline outcome plus stance, plus cadence instead, plus projection instead, plus FRS instead,
+start-time calibration among paired group
+0 | 12 | 10 | 3.200000 | 2.444444 | 2.799175 | 2.791537 | 6.477872 | 3.162239 | 3.062301 | 3.071575 | 2.799175 | 6.262408
+Partial baseline stance vs annual change controlling baseline outcome | -0.115484
+12 | 0 | 10 | 3.200000 | 2.444444 | 2.291996 | 2.878727 | 6.335278 | 2.431483 | 2.496022 | 2.456852 | 2.291996 | 6.902385
+0 | 6 | 8 | 2.625000 | 3.178571 | 3.118940 | 3.736986 | 7.658470 | 3.254273 | 3.415950 | 3.540925 | 3.118940 | 7.044484
+6 | 0 | 8 | 2.625000 | 3.178571 | 2.377012 | 3.791241 | 4.800290 | 1.895125 | 2.761465 | 2.191833 | 2.377012 | 5.355834
+6 | 12 | 8 | 2.875000 | 3.035714 | 3.534880 | 3.034061 | 6.679920 | 2.892709 | 3.948333 | 2.431921 | 3.534880 | 6.773207
+12 | 6 | 8 | 2.875000 | 3.035714 | 3.927129 | 3.074622 | 8.237274 | 3.878843 | 4.113908 | 3.670216 | 3.927129 | 8.428328
