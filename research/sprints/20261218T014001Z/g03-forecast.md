@@ -1,0 +1,9 @@
+# G03 · A gap and a second tail in the reported AR exome calls
+
+18 Dec 2026 01:54 UTC. AI-assisted, preliminary, exploratory. Recorded after inspecting [Pounraja supplementary figure 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC13190288.1/41586_2026_10345_MOESM1_ESM.pdf) on PDF p. 17, the tables, the peer review and supplementary text but before inspecting the other-locus histogram images. No formal preregistration.
+
+The exome graph for AR has 4 and 1 printed for 47–48 and 49–50, no visible labels at 51–54 and then 20, 89, 95, 80 at 55–62, continuing to ~100. The genome graph ends at about 50. A constant offset of one or two repeats seems implausible as a complete explanation of that pattern. A rare second population, censoring and graph construction remain alternatives.
+
+**Forecast.** If a general exome-calling mechanism produces the second mode, at least two of the following eight other trinucleotide-repeat plots will show more WES counts at 55–62 than 47–54 and a local rise followed by decline (55–62 greater than 63–70), with ≥10 labels' worth of observations in the 55–62 band and no comparable peak at 55–62 in WGS. Inspect ATN1, ATXN2, ATXN3, ATXN7, CACNA1A, HTT, DMPK and JPH3. Check bin comparability before counting. Blank labels will be distinguished from verified zeros. Report every comparison and any sensitivity analysis. Note that the existence of some large lengths can already be inferred from threshold summaries. If the pattern fails to recur, downgrade the claim of a shared technical cutoff. A shared pattern will still require orthogonal sizing. The very long calls need not explain the much more common near-threshold ones.
+
+Impact now 3/10 for validation sample selection, low confidence in the explanation. Potential 6/10 if a specific method-dependent mode is documented and validated.

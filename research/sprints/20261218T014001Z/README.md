@@ -4,6 +4,9 @@
 
 [First checks and forecasts](opening.md) cover G01–G02, L01, P01–P07, T01–T04 and M01–M02.
 
+- [Protein screening and age](protein-age/) · P05, P07–P09 · All 40 selected NIH hits survive one specified age adjustment under the two-group assumptions. Filtering and test-family questions remain.
+- [G03 prediction](g03-forecast.md) · Test a second tail across eight other repeat loci.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

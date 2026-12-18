@@ -1,0 +1,10 @@
+detection,restriction,NIH_total,UCL_total,NIH_over_half,UCL_over_half,both_over_half
+no_detection_filter,site,210,301,160,272,
+no_detection_filter,both_sites,51,51,48,49,47
+no_detection_filter,same_direction,43,43,42,41,41
+at_least_50,site,186,280,145,258,
+at_least_50,both_sites,47,47,45,45,44
+at_least_50,same_direction,41,41,40,39,39
+over_50,site,185,280,144,258,
+over_50,both_sites,46,46,44,44,43
+over_50,same_direction,40,40,39,38,38
