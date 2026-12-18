@@ -36,3 +36,5 @@ For group sizes n and m, the pooled mean is weighted by group sizes. Add the wit
 Run `python3 -B src/aggregate.py` with Python 3.10+ and requests. It reads the two public files into memory, checks SHA-256 and writes aggregate calculations. Alternatively give paths for the XML and DOCX, in that order. PDF SHA-256 at inspection was `e42c9841c113367c6a28dccc25273bef224dbfc3a55cefd25d32f523eb0230a7`.
 
 [Calculation](src/aggregate.py) · [Baseline labels](results/same_label.csv) · [All functional pairs](results/all_functional_pairs.csv) · [Paired-count constraints](results/paired_counts.csv) · [One-missing sensitivity](results/one_missing.csv)
+
+[B08j · Repeat length, fracture counts and rank tests](repeat.md)

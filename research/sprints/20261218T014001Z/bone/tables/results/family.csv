@@ -1,0 +1,10 @@
+row,end,abs_r,nominal_p,bonferroni_25
+fracture_count,small_abs,0.1935,0.04905497396,1
+fracture_count,printed,0.194,0.04846163528,1
+fracture_count,large_abs,0.1945,0.04787424702,1
+vitamin_D,small_abs,0.295,0.002365644887,0.05914112216
+vitamin_D,printed,0.3,0.001974576257,0.04936440643
+vitamin_D,large_abs,0.305,0.001642922834,0.04107307085
+pentosidine,small_abs,0.225,0.021655619,0.5413904751
+pentosidine,printed,0.23,0.01883494695,0.4708736738
+pentosidine,large_abs,0.235,0.01633672355,0.4084180887
