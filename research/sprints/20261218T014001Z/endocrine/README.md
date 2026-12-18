@@ -41,3 +41,5 @@ Use Python 3.10+, NumPy, pandas 2.2.3 and SciPy. Keep the sibling [T19 code](../
 [H02 and H06](paired/) decompose the mean contrasts and test whether the observed pairing adds information.
 
 [H07](bounds/) gives sharp conditional bounds on the missing local control count.
+
+[H04](time/) tests whether a later visit changes how these contrasts look.
