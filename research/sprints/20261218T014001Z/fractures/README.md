@@ -4,6 +4,8 @@
 
 **Two 48-week comparisons show similar changes in lumbar density. The fracture comparison is very imprecise.** The blinded trials together had four people with fracture codes on each side. An active-exposure safety pool, which includes longer follow-up, has 33 people with fracture codes. That figure cannot be divided by a placebo rate and interpreted as a treatment effect. Some periods include the same people and exposure lengths differ.
 
+[What the extension adds, how the person counts were bounded, and where to check next](period.md)
+
 ## B08d · What is the 6% figure?
 
 The [2025 Japanese bone study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12676183/), Discussion, refers to a decline of about 6%. A [2026 systematic review, abstract inspected](https://pubmed.ncbi.nlm.nih.gov/42992452/) also notes lower BMD. The useful comparison is by arm, measurement site and time. We inspected the Japanese submission [K102, PDF pp. 43–44](https://www.pmda.go.jp/drugs/2017/P20170824001/400256000_22700AMX00128_K102_1.pdf#page=44). Its summaries cover average lumbar L2–L4 bone mineral density. The percentages below are reported mean changes relative to baseline.
