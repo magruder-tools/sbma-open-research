@@ -1,0 +1,5 @@
+group,n,ALS_Table1,both_ALS_BH,Soma_covered,Soma_replicated,Soma_same,Soma_opposite,Ran_state,Ran_same,Ran_primary,Ran_converters,Ran_preonly,Ran_all_models,forecast_union,union_same_state,strict_union,all_three,exercise_list
+all_40,40,22,11,31,16,16,0,31,31,29,28,22,22,32,32,29,5,12
+P14_19,19,16,8,16,13,13,0,16,16,16,16,13,13,19,19,17,4,8
+other_21,21,6,3,15,3,3,0,15,15,13,12,9,9,13,13,12,1,4
+Soma_covered,31,18,10,31,16,16,0,23,23,21,20,16,16,24,24,23,5,12
