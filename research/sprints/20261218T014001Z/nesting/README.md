@@ -75,3 +75,5 @@ Keep sibling folders `age`, `partial` and `traits`, including [P40's candidate t
     python -B integers.py jci.insight.176383.sdval.xlsx
 
 Outputs are [retention](retention.csv), [pairing counts](pairings.csv) and [integer checks](integer_pairs.csv). The script reports aggregate consistency tests only.
+
+**Version check at 10:54 UTC.** R03–05 first used NumPy 2.5.5. All eight scripts also ran with 2.3.5. The decision columns agree. Maximum difference among numeric columns was under 1.2 × 10⁻¹¹.
