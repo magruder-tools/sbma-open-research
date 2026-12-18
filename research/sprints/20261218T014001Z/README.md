@@ -21,6 +21,6 @@
 | How specific are the blood signals? | Check assay limits, adjustment and the unit of observation before treating cross-sectional associations as progression markers. | [P01–04](traits/) · [P13–14](assay/) · [UCL](ucl_design/) · [ALS](als_progression/) · [M03](muscle/M03.md) · [M07](muscle/M07.md) |
 | What survives in the mouse models? | Structure, survival and useful force need separate analyses. An earlier RNA score also rises after acute muscle injury. | [B01–02](mouse-structure/) · [B03](mouse-structure/B03.md) · [X05–07](function/) · [M01–02](muscle/M02-challenge.md) · [M09](muscle/M09bc.md) |
 | Which genetic counts are comparable? | Audit sex-specific denominators, repeat definitions and filtering before interpreting differences in frequency. | [G01–04](biobank/) · [Caller checks](biobank/quality/) · [G09–10](biobank/addon/) · [G11](diagnoses/) |
-| Was androgen sensitivity normal in every case? | An earlier thesis and the reported component measurements motivate checking units and ranges in one cohort. | [B06](hormones/) |
+| Was androgen sensitivity normal in every case? | An earlier thesis and the reported component measurements motivate checking units and ranges in one cohort. | [B06](hormones/) · [H01](endocrine/) |
 
 **Read the corrections.** The [swallowing subgroup inference](bulbar/nesting.md) and the [simple read-depth explanation](biobank/addon/depth.md) were withdrawn or narrowed. Several analyses reuse the same cohorts. Agreement between analyses does not count as independent replication. Research use only.
