@@ -39,3 +39,5 @@ The 08:47 forecast was 65–90 for the mean and 8–18% high. Both central estim
 Use Python 3.10+, NumPy, pandas 2.2.3 and SciPy. Keep the sibling [T19 code](../T19/) for [input hashes](../T19/manifest.csv) and [survey estimators](../T19/design.py). Run `python3 -B community.py` then `python3 -B plot.py`. For local-only reads, supply a directory of L-cycle CDC XPT files to community.py. Include the seven L entries in the manifest plus RXQ_RX_L.xpt, whose hash is in the script. For a separate implementation, install pyreadstat (tested 1.3.8), then run `python3 -B verify.py PATH` pointing to the directory with DEMO_L.xpt and TST_L.xpt. The scripts publish only aggregates.
 
 [H02 and H06](paired/) decompose the mean contrasts and test whether the observed pairing adds information.
+
+[H07](bounds/) gives sharp conditional bounds on the missing local control count.
