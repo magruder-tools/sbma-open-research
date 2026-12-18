@@ -55,3 +55,5 @@ TWEAK reproduces the direction and approximate size of five changes with little 
 **Impact 5/10.** High confidence in the extracted values, moderate in the warning about specificity and low in any attribution of SBMA to TWEAK. Experimentalists can add a TWEAK–Fn14 comparator when assessing EDA2R dependence. Potential 8 if selective perturbations in comparable diseased fibers separate force loss from repair. Measure receptor availability, NIK protein, precursor p100 processing to p52 and nuclear RelB alongside force and fusion. Include both early and sustained readouts. Shared downstream changes alone do not identify the initiating receptor.
 
 [Alternative explanations, additional negative comparisons and code](transfer-methods.md)
+
+**Follow-up, 17:53 UTC.** [P60g,h](tissue.md) show strong sensitivity to differentiation, a null in one independent day-14 study and mixed evidence for fiber composition. Read those checks before interpreting the timing result.

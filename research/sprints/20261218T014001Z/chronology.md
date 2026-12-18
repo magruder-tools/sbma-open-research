@@ -304,6 +304,8 @@
 
 - [Acute EDA-A2 RNA and the chronic muscle response](ligand/transfer.md) · P60c,e. The four-gene average diverges from the broader acute pattern. TWEAK mimics five key changes in culture.
 
+- [Muscle type and differentiation challenge the acute response](ligand/tissue.md) · P60g,h. Large shifts with differentiation, weak evidence for a later maturation scale, and an independent null.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
