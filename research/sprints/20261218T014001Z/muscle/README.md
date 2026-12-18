@@ -2,6 +2,10 @@
 
 **Preliminary, AI-assisted public-data reanalysis · 18 December 2026 UTC.** No clinical or treatment inference. [Forecasts](forecasts.md) · [Methods and replay](METHODS.md) · [Input URLs and hashes](data.csv) · [Aggregate results](results/)
 
+## M05 · Check the RNA sample map before reusing the 674-gene list
+
+[M05b and M05a](M05.md) examine a large discrepancy between nominal WT quadriceps and other muscle samples, opposite assay directions under treatment, nine rescue classifications and a separate archive label conflict. [Methods](M05-methods.md)
+
 ## M04 · Human muscle troponin
 
 [What can the biopsy figure support?](M04.md) The plotted TNNT2 difference remains large after a worst-case subset check. The relation of sixteen points to nine people needs clarification. Independent human aging cohorts and an ALS scale discrepancy provide context.

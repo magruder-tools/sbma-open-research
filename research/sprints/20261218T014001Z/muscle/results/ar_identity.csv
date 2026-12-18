@@ -1,0 +1,4 @@
+group,reads,human_hits,mouse_hits,ambiguous,libraries_human,libraries_mouse,unique_human_starts_summed,unique_mouse_starts_summed
+WT,400000,31,0,0,4,0,26,0
+disease,300000,1,0,0,1,0,1,0
+treated,500000,44,1,0,5,1,36,1

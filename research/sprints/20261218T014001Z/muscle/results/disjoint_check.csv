@@ -1,0 +1,4 @@
+contrast,distinct_training_genes,tested,rho,direction_agree,abs_median_error
+disease_WT,393,5246,0.99792193,5246,0.014780434
+treated_WT,393,4875,0.99716689,4875,0.030014275
+treated_disease,393,687,0.99162903,687,0.12063808

@@ -1,0 +1,4 @@
+study,mode,groups,n_libraries,n_units,n_features,min_total,max_total,min_detected,max_detected,median_pair_r,lowest_pair_r,lowest_best_r,min_group_neighbors,pc1,pc2,most_extreme_pc12
+ar45,counts,WT=3|disease=3|treated=3,9,9,29353,18022929,30373394,19983,23494,0.93257685,0.86908317,0.94954279,5,0.79958681,0.11537206,1.5408818
+bmp,counts,WT=2|disease=2|treated=2,6,6,28261,23874999,31406027,20945,23902,0.90924166,0.87256011,0.95693675,3,0.71014066,0.12123716,1.4486035
+amir,counts,WT=4|disease=3|treated=5,12,12,54232,46897726,57797995,21346,24674,0.8754213,0.4362478,0.97632517,12,0.81396199,0.15703947,1.3026133

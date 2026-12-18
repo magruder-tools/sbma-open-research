@@ -1,0 +1,4 @@
+study_1,study_2,n_genes,comparisons,exact_duplicates,highest_fraction_identical,highest_log_count_r
+ar45,bmp,26531,54,0,0.20191474,0.97625761
+ar45,amir,28770,108,0,0.24713243,0.95798101
+bmp,amir,27725,72,0,0.2058431,0.95620312

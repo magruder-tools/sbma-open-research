@@ -1,0 +1,7 @@
+category,offset,genes,defined_intervals,median_abs_treated_WT,median_abs_disease_WT,smaller_abs_gap,sign_reversal,point_inside_half,point_inside_one,CI_inside_half,CI_inside_one,CI_inside_two,low_median
+Partially rescued,0.5,389,389,4.967193,8.152416,389,0,0,0,0,0,0,15
+Partially rescued,0.1,389,389,5.843645,9.181224,389,0,0,0,0,0,0,15
+Partially rescued,2,389,389,4.2860231,7.3327172,389,0,0,0,0,0,3,15
+Totally rescued,0.5,285,283,0.84759131,3.8038848,281,80,79,157,28,81,193,49
+Totally rescued,0.1,285,283,0.99447394,3.9337007,282,84,74,144,28,80,179,49
+Totally rescued,2,285,283,0.72253467,3.4583953,281,80,96,181,34,101,233,49

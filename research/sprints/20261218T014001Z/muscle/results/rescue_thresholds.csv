@@ -1,0 +1,5 @@
+comparison,unique_genes,min_abs_log2,median_abs_log2,threshold_abs_log2,passed,passed_up,passed_down
+disease_WT,6583,2.0001969,4.9574967,2,6583,4158,2425
+treated_WT,6472,2.0000058,4.9143688,2,6472,4095,2377
+treated_disease,1129,2.000214,2.6325384,2,1129,488,641
+treatedWT_WT,25831,0,0.17234801,1,0,0,0

@@ -1,0 +1,17 @@
+group,gene,n,prefix_reads,hits,n_positive,lowest,highest,antisense,sense,unique_starts_summed,n_libraries_span_ge150
+WT,AR,4,400000,22,4,3,9,20,2,22,4
+WT,BMP7,4,400000,0,0,0,0,0,0,0,0
+ar45_WT,AR,3,300000,0,0,0,0,0,0,0,0
+ar45_WT,BMP7,3,300000,0,0,0,0,0,0,0,0
+ar45_disease,AR,3,300000,16,3,2,10,15,1,14,3
+ar45_disease,BMP7,3,300000,0,0,0,0,0,0,0,0
+bmp_WT,AR,2,200000,0,0,0,0,0,0,0,0
+bmp_WT,BMP7,2,200000,0,0,0,0,0,0,0,0
+bmp_disease,AR,2,200000,9,2,4,5,8,1,9,2
+bmp_disease,BMP7,2,200000,0,0,0,0,0,0,0,0
+bmp_treated,AR,2,200000,27,2,9,18,26,1,22,2
+bmp_treated,BMP7,2,200000,0,0,0,0,0,0,0,0
+disease,AR,3,300000,1,1,0,1,1,0,1,0
+disease,BMP7,3,300000,0,0,0,0,0,0,0,0
+treated,AR,5,500000,34,5,4,11,34,0,27,5
+treated,BMP7,5,500000,0,0,0,0,0,0,0,0
