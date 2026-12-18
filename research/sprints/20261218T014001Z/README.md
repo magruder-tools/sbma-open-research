@@ -8,6 +8,7 @@
 
 | Question | Working conclusion | Evidence |
 |---|---|---|
+| Can ordinary changes in fiber composition explain SLN? | Verify assay overlap and loading first. The two human proteins move apart despite similar directions across young adult fiber types. | [P61k–n](calcium/) · [P61o–s](calcium/mixture.md) · [Mouse findings](junction/) |
 | Which muscle responses look like EDA-A2? | Two studies share both control libraries. Compare treated cells directly and separate age at exposure from time since exposure. | [P60b, d](ligand/) |
 | How much could one mouse explain? | The large disease-associated nuclear shift persists when any one mouse is omitted. The size of the junctional shift is sensitive to one animal. | [P59d/g/h](aldehyde/uchl1/) |
 | Which targets belong on a muscle rescue list? | Pause use of one 674-gene list until the sample map is verified. Strain markers in the RNA provide separate evidence of a mismatch. | [M05](muscle/M05.md) · [M06](muscle/M06.md) · [Read audit](archive-check/) · [X10–11](strain/) · [X01](comparator/cells.md) · [X02–04](comparator/robustness.md) · [M08](muscle/M08.md) · [LSD1 test](lsd-transfer/) |

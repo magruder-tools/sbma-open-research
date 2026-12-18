@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="653" viewBox="0 0 1080 653" role="img">
+<title>How much variation would allow SLN and SERCA1 to share an ordering?</title>
+<desc>Under maximal overlap the least common multiplicative tolerance is 2.30 versus 1.54 if one control and three cases overlap. All entries are conditional.</desc>
+<rect width="1080" height="653" fill="white"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="40" y="47" font-weight="700" fill="#142f44" font-size="27" text-anchor="start">Can SLN and SERCA1 put the same biopsies in the same order?</text>
+<text x="40" y="82" font-weight="400" fill="#435d6a" font-size="18" text-anchor="start">Smallest factor by which each measurement may need to move up or down to permit agreement</text>
+<text x="317" y="143" font-weight="700" fill="#142f44" font-size="18" text-anchor="middle">SBMA biopsies in both assays</text>
+<text x="42" y="175" font-weight="700" fill="#435d6a" font-size="16" text-anchor="start">Controls</text>
+<text x="179" y="175" font-weight="700" fill="#435d6a" font-size="17" text-anchor="middle">1</text>
+<text x="75" y="221" font-weight="700" fill="#435d6a" font-size="18" text-anchor="middle">1</text>
+<text x="273" y="175" font-weight="700" fill="#435d6a" font-size="17" text-anchor="middle">2</text>
+<text x="75" y="289" font-weight="700" fill="#435d6a" font-size="18" text-anchor="middle">2</text>
+<text x="367" y="175" font-weight="700" fill="#435d6a" font-size="17" text-anchor="middle">3</text>
+<text x="75" y="357" font-weight="700" fill="#435d6a" font-size="18" text-anchor="middle">3</text>
+<text x="461" y="175" font-weight="700" fill="#435d6a" font-size="17" text-anchor="middle">4</text>
+<text x="75" y="425" font-weight="700" fill="#435d6a" font-size="18" text-anchor="middle">4</text>
+<rect x="134" y="188" width="90" height="64" fill="#e7eef0"/>
+<text x="179" y="228" font-weight="700" fill="#142f44" font-size="20" text-anchor="middle">1.00×</text>
+<rect x="228" y="188" width="90" height="64" fill="#87c8c3"/>
+<text x="273" y="228" font-weight="700" fill="#142f44" font-size="20" text-anchor="middle">1.54×</text>
+<rect x="322" y="188" width="90" height="64" fill="#87c8c3"/>
+<text x="367" y="228" font-weight="700" fill="#142f44" font-size="20" text-anchor="middle">1.54×</text>
+<rect x="416" y="188" width="90" height="64" fill="#177675"/>
+<text x="461" y="228" font-weight="700" fill="white" font-size="20" text-anchor="middle">1.82×</text>
+<rect x="134" y="256" width="90" height="64" fill="#e7eef0"/>
+<text x="179" y="296" font-weight="700" fill="#142f44" font-size="20" text-anchor="middle">1.00×</text>
+<rect x="228" y="256" width="90" height="64" fill="#87c8c3"/>
+<text x="273" y="296" font-weight="700" fill="#142f44" font-size="20" text-anchor="middle">1.54×</text>
+<rect x="322" y="256" width="90" height="64" fill="#87c8c3"/>
+<text x="367" y="296" font-weight="700" fill="#142f44" font-size="20" text-anchor="middle">1.64×</text>
+<rect x="416" y="256" width="90" height="64" fill="#177675"/>
+<text x="461" y="296" font-weight="700" fill="white" font-size="20" text-anchor="middle">1.93×</text>
+<rect x="134" y="324" width="90" height="64" fill="#c4e1df"/>
+<text x="179" y="364" font-weight="700" fill="#142f44" font-size="20" text-anchor="middle">1.27×</text>
+<rect x="228" y="324" width="90" height="64" fill="#87c8c3"/>
+<text x="273" y="364" font-weight="700" fill="#142f44" font-size="20" text-anchor="middle">1.63×</text>
+<rect x="322" y="324" width="90" height="64" fill="#177675"/>
+<text x="367" y="364" font-weight="700" fill="white" font-size="20" text-anchor="middle">1.82×</text>
+<rect x="416" y="324" width="90" height="64" fill="#0c464e"/>
+<text x="461" y="364" font-weight="700" fill="white" font-size="20" text-anchor="middle">2.06×</text>
+<rect x="134" y="392" width="90" height="64" fill="#c4e1df"/>
+<text x="179" y="432" font-weight="700" fill="#142f44" font-size="20" text-anchor="middle">1.34×</text>
+<rect x="228" y="392" width="90" height="64" fill="#87c8c3"/>
+<text x="273" y="432" font-weight="700" fill="#142f44" font-size="20" text-anchor="middle">1.64×</text>
+<rect x="322" y="392" width="90" height="64" fill="#0c464e"/>
+<text x="367" y="432" font-weight="700" fill="white" font-size="20" text-anchor="middle">2.01×</text>
+<rect x="416" y="392" width="90" height="64" fill="#0c464e"/>
+<text x="461" y="432" font-weight="700" fill="white" font-size="20" text-anchor="middle">2.30×</text>
+<text x="565" y="143" font-weight="700" fill="#142f44" font-size="18" text-anchor="start">If as many biopsies overlap as possible</text>
+<text x="565" y="196" font-weight="700" fill="#435d6a" font-size="17" text-anchor="start">SERCA1 with RYR1</text>
+<rect x="565" y="213" width="344" height="16" fill="#edf2f4"/>
+<rect x="565" y="213" width="0.0" height="16" fill="#075c60"/>
+<text x="972" y="228" font-weight="700" fill="#142f44" font-size="18" text-anchor="end">1.00×</text>
+<text x="565" y="281" font-weight="700" fill="#435d6a" font-size="17" text-anchor="start">SERCA1 with PV</text>
+<rect x="565" y="298" width="344" height="16" fill="#edf2f4"/>
+<rect x="565" y="298" width="3.7633682559999784" height="16" fill="#075c60"/>
+<text x="972" y="313" font-weight="700" fill="#142f44" font-size="18" text-anchor="end">1.02×</text>
+<text x="565" y="366" font-weight="700" fill="#435d6a" font-size="17" text-anchor="start">SERCA1 with SLN</text>
+<rect x="565" y="383" width="344" height="16" fill="#edf2f4"/>
+<rect x="565" y="383" width="298.52534977066665" height="16" fill="#075c60"/>
+<text x="972" y="398" font-weight="700" fill="#142f44" font-size="18" text-anchor="end">2.30×</text>
+<text x="565" y="440" font-weight="400" fill="#435d6a" font-size="14" text-anchor="start">1×</text>
+<text x="909" y="440" font-weight="400" fill="#435d6a" font-size="14" text-anchor="end">2.5×</text>
+<rect x="40" y="491" width="996" height="2" fill="#d7e2e6"/>
+<text x="40" y="529" font-weight="700" fill="#142f44" font-size="20" text-anchor="start">The actual overlap is unknown. The two assays used different loading controls.</text>
+<text x="40" y="565" font-weight="400" fill="#435d6a" font-size="16" text-anchor="start">A factor of 1.54 permits any value to lie between its reported value divided by 1.54 and multiplied by 1.54.</text>
+<text x="40" y="590" font-weight="400" fill="#435d6a" font-size="16" text-anchor="start">Variation can include assay error or biology outside the model. Cells show bounds, not estimated error rates.</text>
+<text x="40" y="629" font-weight="400" fill="#435d6a" font-size="15" text-anchor="start">P61r   /   Derived from Marchioretti et al. (2023), Figure 8a source workbook   /   Exploratory</text>
+</g></svg>

@@ -5,6 +5,8 @@
 
 **What to use today.** Keep the direction of higher measured sarcolipin (SLN) in one small human SBMA biopsy comparison. The deposited test and the graphic use different apparent counts. Use the four-versus-four source values for checking the published P, keep the plotted comparison separate, and obtain a lane and normalization reconciliation before quoting a precise effect. Lower SERCA1 in the same figure makes simultaneous measurement in the same muscle fibers particularly informative. The groups and loading controls can differ between proteins.
 
+[How much can a change in fiber composition explain? P61o–s](mixture.md) · [Unknown sample overlap](bounds.md)
+
 ## P61k · The statistic can be reproduced
 
 Marchioretti et al., Nature Communications 2023, Fig. 8a, PDF p. 13. In the Source Data ZIP, open **Raw data - Marchioretti et al.xlsx**, sheet **Figure 8a**, columns B and C, rows 2–6. Four control and four patient cells are numeric. C2 describes an unquantifiable reference lane. The figure legend says four per group.
