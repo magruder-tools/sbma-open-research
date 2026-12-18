@@ -1,6 +1,6 @@
 # Which muscle changes look like a recovery?
 
-**X02 · 18 December 2026 UTC · AI-assisted, preliminary mouse study.** [First prediction](forecast.md) · [Analysis plan](plan.md) · [New challenges](challenge.md) · [Study audit](../muscle/M05.md) · [Two-workbook check](../muscle/M06.md)
+**X02 · 18 December 2026 UTC · AI-assisted, preliminary mouse study.** [First prediction](forecast.md) · [Analysis plan](plan.md) · [Scale and transfer checks](robustness.md) · [Study audit](../muscle/M05.md) · [Two-workbook check](../muscle/M06.md)
 
 **Use a verified control group before reusing this recovery list.** A simpler test than the published definition asks whether a gene changes in the claimed disease direction and then moves any distance toward the comparison baseline. Among 284 evaluable genes called totally rescued, **273** pass with the study’s own reference. Only **17** pass with both external comparison groups. Changing only the reference reverses the visual story for most of these genes.
 

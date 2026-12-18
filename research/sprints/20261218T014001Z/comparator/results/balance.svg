@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 670" width="1080" height="670" role="img" aria-labelledby="t d">
+<title id="t">The control group changes the direction of improvement</title>
+<desc id="d">A log expression ratio averages 5.28 in nominal untreated mutant muscle, close to external healthy values 5.25 and 5.42. The nominal treated group is at minus 0.71, near the reported wild type at minus 1.63.</desc>
+<rect width="1080" height="670" fill="white"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="35" text-anchor="start" font-size="16" font-weight="700" fill="#007467">X03    /    MOUSE QUADRICEPS    /    EXPLORATORY</text>
+<text x="32" y="78" text-anchor="start" font-size="32" font-weight="700" fill="#152f40">Which baseline is the treated group approaching?</text>
+<text x="32" y="113" text-anchor="start" font-size="20" font-weight="400" fill="#506575">Mean of log₂ count ratios for 109 disease-up genes versus 59 disease-down genes.</text>
+<text x="32" y="143" text-anchor="start" font-size="19" font-weight="400" fill="#506575">Each dot is a group mean. The line spans the lowest to highest library value.</text>
+<line x1="325.00" x2="325.00" y1="200" y2="515" stroke="#dbe4e8" stroke-width="1"/>
+<text x="325.0" y="543" text-anchor="middle" font-size="17" font-weight="400" fill="#506575">−2</text>
+<line x1="402.00" x2="402.00" y1="200" y2="515" stroke="#dbe4e8" stroke-width="1"/>
+<text x="402.0" y="543" text-anchor="middle" font-size="17" font-weight="400" fill="#506575">−1</text>
+<line x1="479.00" x2="479.00" y1="200" y2="515" stroke="#a4b5bd" stroke-width="1.5"/>
+<text x="479.0" y="543" text-anchor="middle" font-size="17" font-weight="400" fill="#506575">0</text>
+<line x1="556.00" x2="556.00" y1="200" y2="515" stroke="#dbe4e8" stroke-width="1"/>
+<text x="556.0" y="543" text-anchor="middle" font-size="17" font-weight="400" fill="#506575">1</text>
+<line x1="633.00" x2="633.00" y1="200" y2="515" stroke="#dbe4e8" stroke-width="1"/>
+<text x="633.0" y="543" text-anchor="middle" font-size="17" font-weight="400" fill="#506575">2</text>
+<line x1="710.00" x2="710.00" y1="200" y2="515" stroke="#dbe4e8" stroke-width="1"/>
+<text x="710.0" y="543" text-anchor="middle" font-size="17" font-weight="400" fill="#506575">3</text>
+<line x1="787.00" x2="787.00" y1="200" y2="515" stroke="#dbe4e8" stroke-width="1"/>
+<text x="787.0" y="543" text-anchor="middle" font-size="17" font-weight="400" fill="#506575">4</text>
+<line x1="864.00" x2="864.00" y1="200" y2="515" stroke="#dbe4e8" stroke-width="1"/>
+<text x="864.0" y="543" text-anchor="middle" font-size="17" font-weight="400" fill="#506575">5</text>
+<line x1="941.00" x2="941.00" y1="200" y2="515" stroke="#dbe4e8" stroke-width="1"/>
+<text x="941.0" y="543" text-anchor="middle" font-size="17" font-weight="400" fill="#506575">6</text>
+<text x="32" y="184" text-anchor="start" font-size="15" font-weight="700" fill="#aa491f">ORIGINAL LABELS</text>
+<text x="1047" y="184" text-anchor="end" font-size="15" font-weight="700" fill="#506575">MEAN</text>
+<text x="32" y="394" text-anchor="start" font-size="15" font-weight="700" fill="#007467">EXTERNAL CONTROLS</text>
+<text x="32" y="224" text-anchor="start" font-size="19" font-weight="400" fill="#152f40">Wild type</text>
+<text x="279" y="224" text-anchor="end" font-size="15" font-weight="400" fill="#506575">n=4</text>
+<line x1="348.82" x2="357.35" y1="218" y2="218" stroke="#aa491f" stroke-width="5"/>
+<line x1="348.82" x2="348.82" y1="210" y2="226" stroke="#aa491f" stroke-width="2"/>
+<line x1="357.35" x2="357.35" y1="210" y2="226" stroke="#aa491f" stroke-width="2"/>
+<circle cx="353.39" cy="218" r="8" fill="#aa491f" stroke="white" stroke-width="2"/>
+<text x="1047" y="225" text-anchor="end" font-size="21" font-weight="700" fill="#aa491f">−1.63</text>
+<text x="32" y="279" text-anchor="start" font-size="19" font-weight="400" fill="#152f40">AR100Q · saline</text>
+<text x="279" y="279" text-anchor="end" font-size="15" font-weight="400" fill="#506575">n=3</text>
+<line x1="859.18" x2="903.51" y1="273" y2="273" stroke="#aa491f" stroke-width="5"/>
+<line x1="859.18" x2="859.18" y1="265" y2="281" stroke="#aa491f" stroke-width="2"/>
+<line x1="903.51" x2="903.51" y1="265" y2="281" stroke="#aa491f" stroke-width="2"/>
+<circle cx="885.75" cy="273" r="8" fill="#aa491f" stroke="white" stroke-width="2"/>
+<text x="1047" y="280" text-anchor="end" font-size="21" font-weight="700" fill="#aa491f">5.28</text>
+<text x="32" y="334" text-anchor="start" font-size="19" font-weight="400" fill="#152f40">AR100Q · treated</text>
+<text x="279" y="334" text-anchor="end" font-size="15" font-weight="400" fill="#506575">n=5</text>
+<line x1="404.22" x2="434.55" y1="328" y2="328" stroke="#aa491f" stroke-width="5"/>
+<line x1="404.22" x2="404.22" y1="320" y2="336" stroke="#aa491f" stroke-width="2"/>
+<line x1="434.55" x2="434.55" y1="320" y2="336" stroke="#aa491f" stroke-width="2"/>
+<circle cx="424.46" cy="328" r="8" fill="#aa491f" stroke="white" stroke-width="2"/>
+<text x="1047" y="335" text-anchor="end" font-size="21" font-weight="700" fill="#aa491f">−0.71</text>
+<text x="32" y="434" text-anchor="start" font-size="19" font-weight="400" fill="#152f40">Male vehicle</text>
+<text x="279" y="434" text-anchor="end" font-size="15" font-weight="400" fill="#506575">n=6</text>
+<line x1="833.87" x2="915.03" y1="428" y2="428" stroke="#007467" stroke-width="5"/>
+<line x1="833.87" x2="833.87" y1="420" y2="436" stroke="#007467" stroke-width="2"/>
+<line x1="915.03" x2="915.03" y1="420" y2="436" stroke="#007467" stroke-width="2"/>
+<circle cx="883.41" cy="428" r="8" fill="#007467" stroke="white" stroke-width="2"/>
+<text x="1047" y="435" text-anchor="end" font-size="21" font-weight="700" fill="#007467">5.25</text>
+<text x="32" y="493" text-anchor="start" font-size="19" font-weight="400" fill="#152f40">Two-month wild type</text>
+<text x="279" y="493" text-anchor="end" font-size="15" font-weight="400" fill="#506575">n=4</text>
+<line x1="891.31" x2="907.99" y1="487" y2="487" stroke="#007467" stroke-width="5"/>
+<line x1="891.31" x2="891.31" y1="479" y2="495" stroke="#007467" stroke-width="2"/>
+<line x1="907.99" x2="907.99" y1="479" y2="495" stroke="#007467" stroke-width="2"/>
+<circle cx="896.63" cy="487" r="8" fill="#007467" stroke="white" stroke-width="2"/>
+<text x="1047" y="494" text-anchor="end" font-size="21" font-weight="700" fill="#007467">5.42</text>
+<line x1="32.00" x2="1047.00" y1="566" y2="566" stroke="#dee5e7" stroke-width="1"/>
+<text x="32" y="596" text-anchor="start" font-size="18" font-weight="400" fill="#152f40">The same treated samples look closer to the original wild type and farther from both external controls.</text>
+<text x="32" y="625" text-anchor="start" font-size="16" font-weight="400" fill="#506575">The genes were selected in the original study. The ratios cancel library depth, but other technical effects remain.</text>
+<text x="32" y="651" text-anchor="start" font-size="15" font-weight="400" fill="#506575">GSE193539, GSE202787 and GSE221480  •  AI-assisted reanalysis  •  No inference of treatment benefit or harm</text>
+</g>
+</svg>
