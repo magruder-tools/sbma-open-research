@@ -1,0 +1,5 @@
+group,n,input_tx,mapped_tx,genes,min_fraction
+midMut,3,140992,140992,54348,1
+midWT,4,140992,140992,54348,1
+youngMut,4,140992,140992,54348,1
+youngWT,4,140992,140992,54348,1

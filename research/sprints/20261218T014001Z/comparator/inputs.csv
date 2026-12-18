@@ -1,0 +1,14 @@
+file,url,sha256,bytes
+GSE166655_AR45_raw_counts_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE166nnn/GSE166655/suppl/GSE166655_AR45_raw_counts_matrix.txt.gz,668e14a7c6bf6ae84873af60eb3e4b1cb1220f400bfd159ef5403046d36a0a52,583518
+GSE185977_BMP_raw_counts_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE185nnn/GSE185977/suppl/GSE185977_BMP_raw_counts_matrix.txt.gz,e161fcf6a100f2ea34510fd3f0bfa25f7ddffdd8231e450f8038085bb7761cbc,465163
+GSE193539_Raw_gene_counts_matrix.txt.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193539/suppl/GSE193539_Raw_gene_counts_matrix.txt.gz,89fefce8d45ffc55171582cf56bd36c68b7b1c6c80eeb6ffdc2f2177fc687e04,660553
+GSE202787.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE202787&targ=gsm&form=text&view=quick,2e475d2dbed465c7bfeeedf796fe78d961cc0b842c8948c3da208348682b13b3,57417
+GSE202787_Raw_gene_count_matrix.tsv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE202nnn/GSE202787/suppl/GSE202787_Raw_gene_count_matrix.tsv.gz,149f5a91b80015ddc67df017671d2801b528ff027fbff507f6b0848b9f94cf67,900038
+GSE221480.samples.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221480&targ=gsm&form=text&view=full,1e133736cabc08a47bcc62a11afddb44b54aac430c9a3e9d98b9421b0f1952c0,31623
+GSE221480_RAW.tar,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE221nnn/GSE221480/suppl/GSE221480_RAW.tar,91b67283b95878c952d87f3d5e076c49055f6f4249faa5d24b304a152ec744a5,31344640
+GSE305395.samples.txt,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305395&targ=gsm&form=text&view=full,d9cc2936c654f7289210eaa1df367b63d9317fc4052f8397153a8fa6bf9f5b9d,86684
+GSE305395_07587-ZY_gene_expected_count.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305395/suppl/GSE305395_07587-ZY_gene_expected_count.csv.gz,06a817a63978a221a7400816434c06f21a8918f6ee0961e9003cdf483347ae55,1636149
+GSE305395_11413-CK_gene_expected_count.4v4.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305395/suppl/GSE305395_11413-CK_gene_expected_count.4v4.csv.gz,2bc722fec7942ca0657fadbe923eb896ea7b758a18c2dad2d4d74c695e7fe045,1470954
+GSE305395_12625-CK_gene_expected_count.csv.gz,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305395/suppl/GSE305395_12625-CK_gene_expected_count.csv.gz,c9427d452866e1a60f3fe99e099d31dc8fc97002ddc2d7cba1e26e66a4596a6e,1487010
+Mus_musculus.GRCm38.102.gtf.gz,https://ftp.ensembl.org/pub/release-102/gtf/mus_musculus/Mus_musculus.GRCm38.102.gtf.gz,8321415404aaf788c7da79774488ff227ac006d09a57ce6c616573a510338f64,33443321
+amirdata.xlsx,https://pmc-oa-opendata.s3.amazonaws.com/PMC9902531.1/41467_2023_36186_MOESM4_ESM.xlsx,ad3260a07552123d7ce52378e273d04c16e51d1d9f14f1c60f48e7e7d5772c2c,3812143
