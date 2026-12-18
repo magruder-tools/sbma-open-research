@@ -88,6 +88,8 @@
 
 - [Rechecking a report of normal androgen sensitivity](hormones/) · B06 · Component measurements and an earlier thesis constrain a disputed product. [ECG definitions](hormones/B05.md) · B05.
 
+- [What do the replication figures show?](figures/) · P09, P28–29, P37–38 · Nido case and site effects coincide in a design with no local controls. ART3 and RGMA are strong signals in the separate UCL panel under a conservative reading.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

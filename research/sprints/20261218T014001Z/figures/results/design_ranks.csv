@@ -1,0 +1,12 @@
+groups,terms,target,columns,rank,target_estimable
+NIH_C UCL_C Nido_S,one age UCL Nido case,case,5,4,False
+NIH_C UCL_C Nido_S,one age NIH UCL case,case,5,4,False
+NIH_C UCL_C Nido_S,one age UCL case,case,4,4,True
+NIH_C UCL_C Nido_S,one age NIH case,case,4,4,True
+NIH_C UCL_C Nido_S,one age case,case,3,3,True
+NIH_C Nido_S,one age Nido case,case,4,3,False
+UCL_C Nido_S,one age Nido case,case,4,3,False
+NIH_C Nido_S,one age case,case,3,3,True
+UCL_C Nido_S,one age case,case,3,3,True
+NIH_C UCL_C Nido_S NIH_S UCL_S,one age UCL Nido case,case,5,5,True
+NIH_C UCL_C Nido_S NIH_S UCL_S,one age UCL Nido case nido_case,nido_case,6,5,False
