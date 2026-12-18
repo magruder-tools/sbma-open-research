@@ -1,0 +1,5 @@
+scenario,minimum_difference,maximum_difference
+rounding,-1.235,-1.125
+drop_one_early,-1.305619,-1.060567
+all_dosed,-1.721364,-0.642677
+all_randomized,-5.242099,2.991867
