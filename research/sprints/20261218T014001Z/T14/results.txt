@@ -1,0 +1,19 @@
+active three strata jointly compared with inclusive all six separate sum/sum-of-square intervals overlap
+active putative omitted set n=19, X,Y r=-0.059272
+placebo three strata jointly compared with inclusive all six separate sum/sum-of-square intervals overlap
+placebo putative omitted set n=19, X,Y r=-0.143743
+Active arm passes this inequality if at least one low-bin pair is omitted.
+Placebo. SD convention: sample
+Baseline below 50 minus restricted pairs, sum and sum of squares [71.675000, 73.265000] [2246.870666, 2274.977106]
+At least one of the five outside R has baseline above 27.
+R minus L, change sum and sum of squares [-311.610000, -310.130000] [-6604.847626, -6595.247998]
+Remaining R outside L, n <= 9, sum <= -165.980000, sum of squares <= 331.159502, required >= 3061.040044
+Necessary magnitude cap for three omitted pairs >= 54.67273
+With four omissions instead, this inequality alone would pass.
+Placebo. SD convention: population
+Baseline below 50 minus restricted pairs, sum and sum of squares [71.675000, 73.265000] [2260.183946, 2288.325056]
+At least one of the five outside R has baseline above 27.
+R minus L, change sum and sum of squares [-311.610000, -310.130000] [-6801.405821, -6791.748403]
+Remaining R outside L, n <= 9, sum <= -165.980000, sum of squares <= 134.659098, required >= 3061.040044
+Necessary magnitude cap for three omitted pairs >= 55.13360
+With four omissions instead, this inequality alone would pass.

@@ -1,0 +1,36 @@
+# T09 · Could the exercise assignment explain who fell?
+
+**18 December 2026 UTC · AI-assisted, preliminary · Conditional on shared participants.** In the NIH SBMA exercise trial, participants who later fell were slower at baseline on Timed Up and Go (TUG) and had lower endurance scores. Since fall reports came from a randomized exercise study, one possible explanation is that a treatment arm happened to have both worse baseline scores and more subsequent falls. The available summaries suggest that **arm allocation alone is insufficient to explain either association.**
+
+This analysis concerns the same trial as T06 and T08. [Shrader et al. 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4531056/), Tables 1–2 and [Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC4531056.1/acn30002-0739-sd4.docx), give the baseline summaries by arm and report falls in 7 of 24 functional exercise participants and 11 of 26 stretching participants. [Shrader et al. 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12195735/), §2 and Table 1, describe that trial and report baseline scores by 12-week fall status. Their 18 fallers and 32 nonfallers align in total. Episode counts disagree (T06). I therefore tested how much the result relies on the split of fallers between arms.
+
+| Baseline score, fallers minus nonfallers | Unadjusted | Adjusted for assigned arm, assuming 7 and 11 | Working 95% interval |
+|---|---:|---:|---:|
+| TUG | +2.63 s | +2.87 s | −0.07 to +5.80 |
+| Adult Myopathy Assessment Tool endurance | −2.81 points | −2.69 points | −4.65 to −0.72 |
+
+These estimates are differences in baseline scores between people classified by later falls. They do not estimate treatment effects. Using every possible split of 18 fallers by arm and allowing for rounding still gives a positive adjusted TUG difference of at least 2.40 s and a negative endurance difference of at least 2.62 points in magnitude. These bounds concern signs and magnitudes in the observed tables, conditional on measuring the same people the same way. The population estimates could differ substantially. The intervals use an illustrative common-variance linear model. They do not reproduce the original rank tests, adjust for threshold selection or account for all relevant confounding.
+
+## What if the score is dichotomized?
+
+Under the project's CO-06 reconstruction of 12 of 18 fallers and 12 of 32 nonfallers above the eight-second threshold, together with the 7 and 11 arm split, there are **91** integer allocations of flags across arm and fall status. The observed proportions who fell were 12/24 above the threshold and 6/26 below or at the threshold. Adding an arm indicator in a linear probability model gives a possible **+25.2 to +54.7 percentage point** common difference across these allocations. This range is deliberately broad. A necessary check using the arm-specific TUG mean and SD leaves 85 allocations and an upper bound of +54.3 points.
+
+The margins permit a negative association within either arm considered separately. They also allow the common coefficient to change sign if one discards the reported split and uses sufficiently extreme allocations of fallers across arms. Threshold selection and gait-aid use remain substantial concerns. T08 shows why this within-sample signal does not establish an advantage over simply asking about usual gait aids.
+
+## How securely do the tables match?
+
+Combining means and sample SDs by either partition gives nearly identical totals for the two measures above. TUG gives 10.124 s (SD 5.048) by arm and 10.097 s (SD 5.040) by fall status. Endurance gives 14.076 (SD 3.530) and 14.078 (SD 3.519). The printed rounding ranges overlap. With integer endurance scores, one pair of aggregate sums and sums of squares fits both.
+
+**Two of six alignment checks gave warnings.** Pooling the BMI summaries yields SDs of 8.40 vs 4.73, well beyond printed rounding. The functional subscale's pooled SD ranges barely overlap. With integer totals, nearest rounding and the printed full denominators, no common sum and sum of squares fits both functional rows. These could reflect a changed measurement, transcription, missingness or rounding conventions. I cannot identify which. No adjusted estimates are offered for those outcomes. The other demographic checks, mean age and disease duration, allow overlap across the grouped tables. These checks cannot verify individual linkage. The [AMAT scoring reference](https://pmc.ncbi.nlm.nih.gov/articles/PMC4026974/) describes ordinal item scores and summated subscales.
+
+**Decision.** In a future reanalysis include exercise assignment and retain continuous scores, then add gait-aid history, previous falls and a prespecified interaction check. For the present study a small aggregate table showing score distributions by arm and fall status, with denominators and missing tests, would resolve most of the assumptions here. Confirm the event definitions first. **Impact 4/10**, high confidence in the algebra, moderate in matching the two target summaries, low in portability beyond this cohort. **Potential 6/10** if a prospectively assessed model adds useful information beyond prior falls and gait-aid history.
+
+## Audit trail
+
+At 02:20:57 UTC on 18 December, after seeing both source tables and the event discrepancy, I predicted modest strengthening of the TUG difference and slight attenuation of the endurance difference when accounting for arm. Initial calculations at 02:22:13 agreed. At 02:36:02 I predicted an arm-adjusted positive association for the TUG flag across all allocations preserving the published margins. The enumeration at 02:37:06 agreed, with a second calculation verified at 02:37:40. All checks use the same cohort.
+
+For binary indicators A (exercise) and F (faller), use centered cross-products AA = 24×26/50, FF = 18×32/50 and AF = 7−24×18/50. If dA and dF are the unadjusted differences in baseline score, the coefficient on F adjusting for A is (FF×dF−AF×dA)/(FF−AF²/AA). Compute residual variance from the fall-partition total sum of squares after subtracting the arm and adjusted fall contributions, using 47 residual degrees of freedom. Rounding sensitivity permits independent movement of every printed mean within half its last displayed digit, which is conservative. The integer moment check enumerates possible sums S and sums of squares Q with Q−S even, using sample variance (Q−S²/n)/(n−1).
+
+The flag analysis switches the outcome to binary fall status. Vary the number of flagged exercise participants separately among fallers and nonfallers, respecting the margins. The adjusted coefficient equals the average of within-arm differences in proportions weighted by the within-arm sums of squares for flag status. Both formulas give the same bounds. The optional filter follows Cantelli's inequality using empirical variance v with denominator n. For mean time m above eight seconds, the proportion above eight must be at least (m−8)²/[v+(m−8)²]. I used the lowest mean and highest SD permitted by rounding. Passing necessary checks does not imply every table is feasible.
+
+Run `python3 reproduce.py` with SciPy. See [source inputs](summaries.csv), [alignment checks](checks.csv), [score contrasts](arm_adjustment.csv) and [flag bounds](flag_sensitivity.csv). No individual records were used.

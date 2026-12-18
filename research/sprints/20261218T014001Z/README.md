@@ -56,6 +56,8 @@
 
 - [A comparison that omits the disputed control](muscle/M06.md) · M06 · The nominal treatment effect points in the eight-week disease direction in 302 of 303 overlapping genes labeled rescued. [Two-workbook figure](muscle/results/workbook_direction.svg)
 
+- [PIONEER scale](T03/) · T03 · Ordinary item points fit all rows, but the stated maximum conflicts with six items. [Falls and assignment](T09/) · T09 · Arm imbalance alone cannot explain the observed continuous-score contrasts under common definitions. [A second swallowing proof](T14/) · T14.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

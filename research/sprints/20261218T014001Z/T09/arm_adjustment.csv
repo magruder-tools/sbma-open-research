@@ -1,0 +1,3 @@
+measure,arm_diff,fall_diff,adjusted_fall_diff,working_low,working_high,min_rounding,max_rounding,min_any_split_and_rounding,max_any_split_and_rounding
+TUG_seconds,1.3,2.63,2.868737,-0.065657,5.803131,2.844039,2.893435,2.400139,7.6752
+AMAT_endurance,1.2,-2.81,-2.689481,-4.654677,-0.724284,-2.714179,-2.664783,-9.9232,-2.629558

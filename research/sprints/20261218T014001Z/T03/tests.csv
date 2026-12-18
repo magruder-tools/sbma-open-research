@@ -1,0 +1,13 @@
+arm,visit,n,unit,candidate_moments,feasible_moments,feasible_narrow_moments,min_positive,max_positive,sd_bound_nonnegative,passes_nonnegative_necessary_check
+Placebo,Baseline,26,1.0,2,2,2,,,81.3294,1
+Placebo,Baseline,26,1.25,0,0,0,,,81.3294,1
+NIDO-361,Baseline,28,1.0,1,1,1,,,80.6954,1
+NIDO-361,Baseline,28,1.25,1,1,1,,,80.6954,1
+Placebo,Day 180,26,1.0,2,2,2,4,24,3.8243,1
+Placebo,Day 180,26,1.25,0,0,0,,,3.8243,1
+NIDO-361,Day 180,28,1.0,3,3,3,4,24,2.9103,1
+NIDO-361,Day 180,28,1.25,0,0,0,,,2.9103,1
+Placebo,Day 360,26,1.0,2,2,2,8,25,6.3738,1
+Placebo,Day 360,26,1.25,0,0,0,,,6.3738,1
+NIDO-361,Day 360,27,1.0,2,2,2,1,22,0.7794,0
+NIDO-361,Day 360,27,1.25,0,0,0,,,0.7794,0
