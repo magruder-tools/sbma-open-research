@@ -1,7 +1,7 @@
 # Four cytokine responses share two control libraries
 
 **P60b and P60d · 18 December 2026 UTC · AI-assisted preliminary reanalysis**  
-[Methods, exact checks and code](methods.md) · [Related SBMA muscle-nucleus analysis](../aldehyde/uchl1/cell-results.md)
+[Do the RNA changes transfer to SBMA? P60c,e](transfer.md) · [Methods, exact checks and code](methods.md) · [Related SBMA muscle-nucleus analysis](../aldehyde/uchl1/cell-results.md)
 
 For an SBMA researcher asking whether diseased muscle resembles cells exposed to EDA-A2, a useful comparator is another stimulus in the same cell system. Two public datasets make that comparison unusually direct. **Use ten distinct myotube libraries across these studies. There are twelve accession records.** The difference matters for estimates of how much two responses share.
 
