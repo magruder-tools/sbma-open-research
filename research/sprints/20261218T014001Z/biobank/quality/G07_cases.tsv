@@ -1,0 +1,19 @@
+# test	sex	chrom	ploidy	read_prob_mode	use_cov	mu	sd	coverage	ref	upper_override	bootstrap	evidence
+short	M	chrX	-1	0	0	200	50	50	20	0	1	E 20 12
+width40	M	chrX	-1	0	0	200	50	50	20	56	1	E 20 12
+width41	M	chrX	-1	0	0	200	50	50	20	57	1	E 20 12
+forced_hap	F	chr1	1	0	0	200	50	50	20	0	1	E 20 12
+x_diploid	F	chrX	-1	0	0	200	50	50	20	0	1	E 20 12
+forced_dip	M	chrX	2	0	0	200	50	50	20	0	1	E 20 12
+autosome	M	chr1	-1	0	0	200	50	50	20	0	1	E 20 12
+x_unspecified	U	chrX	-1	0	0	200	50	50	20	0	1	E 20 12
+possible_partner	F	chrX	-1	0	0	200	50	50	20	0	1	E 20 3 F 12 12 S 130 6 B 18 8
+pooled_range	M	chrX	-1	0	0	200	50	50	20	58	1	E 20 12
+cov10	M	chrX	-1	0	0	200	50	10	20	0	1	E 20 12 F 5 1 F 10 1 F 15 1
+cov20	M	chrX	-1	0	0	200	50	20	20	0	1	E 20 12 F 5 1 F 10 1 F 15 1
+cov50	M	chrX	-1	0	0	200	50	50	20	0	1	E 20 12 F 5 1 F 10 1 F 15 1
+three_classes	M	X	-1	0	0	200	50	50	20	0	1	F 12 12 S 130 6 B 18 8
+four_classes	M	X	-1	0	0	200	50	50	20	0	1	F 12 12 S 130 6 B 18 8 E 20 3
+read_prob_control	M	chrX	-1	1	0	200	50	50	20	0	0	E 20 12
+coverage_control	M	chrX	-1	0	1	200	50	50	20	0	0	F 12 12 S 130 6 B 18 8
+hap_stress	M	chrX	-1	0	0	200	50	450	20	0	1	E 20 2 F 12 36

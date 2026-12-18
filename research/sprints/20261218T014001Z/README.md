@@ -44,6 +44,8 @@
 
 - [What selective removal can explain](deletion/) · L04, L04b · Five arbitrary deletions still leave EDA2R above +0.658 and BH below .03 under the two-group fit.
 
+- [What a caller quality score depends on](biobank/quality/) · G07–G08 · Synthetic tests of the pinned software change selection even with the same evidence at 38. No estimate of real-world error rates.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
