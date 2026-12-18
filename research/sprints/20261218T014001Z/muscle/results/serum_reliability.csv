@@ -1,0 +1,3 @@
+lambda_start,numerator,denominator,boxes,max_depth,certified,infeasible,unknown
+0.8,230,1000,83987,33,33527,8467,0
+0.33,230,1000,101599,35,40500,10300,0

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="593" viewBox="0 0 1120 593" role="img" aria-labelledby="h d">
+<title id="h">Serum creatinine and function in one SBMA cohort</title>
+<desc id="d">After adjusting for measured lean mass, the partial correlation with modified QMG is minus 0.457. Including cystatin C cannot erase the negative sign, assuming matched samples. The same sign constraint does not apply to the other three measures.</desc>
+<rect width="1120" height="593" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif">
+<text x="36.0" y="44.0" font-size="25" fill="#152f41" font-weight="700" text-anchor="start">Serum creatinine and muscle endurance at similar measured lean mass</text>
+<text x="37.0" y="76.0" font-size="16" fill="#486176" font-weight="400" text-anchor="start">65 men with spinal and bulbar muscular atrophy    •    Cross-sectional correlations    •    Higher modified QMG scores mean worse function</text>
+<rect x="28.0" y="173.0" width="727.0" height="60.0" fill="#eaf5f3"/>
+<rect x="255.0" y="155.0" width="1.5" height="285.0" fill="#d4dfe3"/>
+<text x="255.0" y="466.0" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">−0.6</text>
+<rect x="335.0" y="155.0" width="1.5" height="285.0" fill="#d4dfe3"/>
+<text x="335.0" y="466.0" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">−0.4</text>
+<rect x="415.0" y="155.0" width="1.5" height="285.0" fill="#d4dfe3"/>
+<text x="415.0" y="466.0" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">−0.2</text>
+<rect x="495.0" y="155.0" width="1.5" height="285.0" fill="#486176"/>
+<text x="495.0" y="466.0" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">0.0</text>
+<rect x="575.0" y="155.0" width="1.5" height="285.0" fill="#d4dfe3"/>
+<text x="575.0" y="466.0" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">0.2</text>
+<rect x="655.0" y="155.0" width="1.5" height="285.0" fill="#d4dfe3"/>
+<text x="655.0" y="466.0" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">0.4</text>
+<rect x="735.0" y="155.0" width="1.5" height="285.0" fill="#d4dfe3"/>
+<text x="735.0" y="466.0" font-size="14" fill="#486176" font-weight="400" text-anchor="middle">0.6</text>
+<text x="37.0" y="131.0" font-size="17" fill="#152f41" font-weight="700" text-anchor="start">Motor measure</text>
+<circle cx="258.0" cy="125.0" r="6" stroke="#486176" stroke-width="2" fill="white"/>
+<text x="275.0" y="131.0" font-size="16" fill="#486176" font-weight="400" text-anchor="start">Reported Pearson r</text>
+<circle cx="480.0" cy="125.0" r="6" stroke="#087665" stroke-width="2" fill="#087665"/>
+<text x="497.0" y="131.0" font-size="16" fill="#087665" font-weight="700" text-anchor="start">After lean mass adjustment</text>
+<text x="37.0" y="209.0" font-size="17" fill="#152f41" font-weight="700" text-anchor="start">Modified QMG</text>
+<rect x="295.4" y="203.0" width="16.8" height="2.0" fill="#486176"/>
+<circle cx="295.4" cy="204.0" r="6" stroke="#486176" stroke-width="2" fill="white"/>
+<circle cx="312.2" cy="204.0" r="6" stroke="#087665" stroke-width="2" fill="#087665"/>
+<text x="329.2" y="210.0" font-size="16" fill="#087665" font-weight="700" text-anchor="start">−0.457</text>
+<text x="37.0" y="278.0" font-size="17" fill="#152f41" font-weight="400" text-anchor="start">Grip strength</text>
+<rect x="646.0" y="272.0" width="59.0" height="2.0" fill="#486176"/>
+<circle cx="705.0" cy="273.0" r="6" stroke="#486176" stroke-width="2" fill="white"/>
+<circle cx="646.0" cy="273.0" r="6" stroke="#087665" stroke-width="2" fill="#087665"/>
+<text x="629.0" y="279.0" font-size="16" fill="#087665" font-weight="700" text-anchor="end">+0.378</text>
+<text x="37.0" y="347.0" font-size="17" fill="#152f41" font-weight="400" text-anchor="start">SBMAFRS</text>
+<rect x="612.0" y="341.0" width="29.8" height="2.0" fill="#486176"/>
+<circle cx="641.8" cy="342.0" r="6" stroke="#486176" stroke-width="2" fill="white"/>
+<circle cx="612.0" cy="342.0" r="6" stroke="#087665" stroke-width="2" fill="#087665"/>
+<text x="595.0" y="348.0" font-size="16" fill="#087665" font-weight="700" text-anchor="end">+0.292</text>
+<text x="37.0" y="416.0" font-size="17" fill="#152f41" font-weight="400" text-anchor="start">ALSFRS-R</text>
+<rect x="608.1" y="410.0" width="22.5" height="2.0" fill="#486176"/>
+<circle cx="630.6" cy="411.0" r="6" stroke="#486176" stroke-width="2" fill="white"/>
+<circle cx="608.1" cy="411.0" r="6" stroke="#087665" stroke-width="2" fill="#087665"/>
+<text x="591.1" y="417.0" font-size="16" fill="#087665" font-weight="700" text-anchor="end">+0.283</text>
+<rect x="774.0" y="108.0" width="1.0" height="366.0" fill="#d4dfe3"/>
+<text x="799.0" y="135.0" font-size="19" fill="#152f41" font-weight="700" text-anchor="start">Adding cystatin C</text>
+<text x="799.0" y="174.0" font-size="16" fill="#152f41" font-weight="400" text-anchor="start">The exact partial correlation</text>
+<text x="799.0" y="197.0" font-size="16" fill="#152f41" font-weight="400" text-anchor="start">is unknown. Its sign can still</text>
+<text x="799.0" y="220.0" font-size="16" fill="#152f41" font-weight="400" text-anchor="start">be checked for modified QMG.</text>
+<text x="797.0" y="275.0" font-size="32" fill="#087665" font-weight="700" text-anchor="start">r &lt; −0.233</text>
+<text x="799.0" y="311.0" font-size="16" fill="#152f41" font-weight="400" text-anchor="start">This bound holds for every</text>
+<text x="799.0" y="334.0" font-size="16" fill="#152f41" font-weight="400" text-anchor="start">compatible pair of missing</text>
+<text x="799.0" y="357.0" font-size="16" fill="#152f41" font-weight="400" text-anchor="start">correlations if the same men</text>
+<text x="799.0" y="380.0" font-size="16" fill="#152f41" font-weight="400" text-anchor="start">contributed to all measures.</text>
+<text x="799.0" y="433.0" font-size="16" fill="#152f41" font-weight="700" text-anchor="start">It does not ensure P &lt; 0.05.</text>
+<text x="36.0" y="509.0" font-size="15" fill="#486176" font-weight="400" text-anchor="start">Lean mass is appendicular lean soft tissue measured by DXA. The calculations assume linear relationships in the same sample.</text>
+<text x="36.0" y="538.0" font-size="15" fill="#486176" font-weight="400" text-anchor="start">The associations do not establish a biological mechanism or predict a person’s course.</text>
+<text x="36.0" y="572.0" font-size="14" fill="#486176" font-weight="400" text-anchor="start">Source     Hijikata et al. (2016), Figure 1A, Figures S1–S2 and Table S1    •    M07 preliminary reconstruction</text>
+</g></svg>

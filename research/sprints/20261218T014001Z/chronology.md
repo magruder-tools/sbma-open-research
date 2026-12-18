@@ -102,6 +102,8 @@
 
 - [What remains when the RNA analysis is set aside?](function/) · X05–07 · Observed rotating-rod change survives several challenges, with multiplicity and design caveats. Wire precision depends on pooling weeks. Weight differences remain. [Citation contexts](function/citations.md)
 
+- [Creatinine, endurance and lean mass](muscle/M07.md) · M07. The residual correlation survives two separate challenges. Allowing all adjustments together can erase it.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

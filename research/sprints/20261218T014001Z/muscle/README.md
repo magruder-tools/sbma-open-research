@@ -2,6 +2,10 @@
 
 **Preliminary, AI-assisted public-data reanalysis · 18 December 2026 UTC.** No clinical or treatment inference. [Forecasts](forecasts.md) · [Methods and replay](METHODS.md) · [Input URLs and hashes](data.csv) · [Aggregate results](results/)
 
+## M07 · Serum creatinine and endurance within SBMA
+
+[Among 65 men with SBMA](M07.md), serum creatinine retained a correlation of −0.457 with a limb and neck endurance score after accounting for measured lean mass. The negative sign survives adjustment for cystatin C under explicit common-sample assumptions. The exact effect and clinical usefulness remain uncertain. [Bounds and independent check](M07-methods.md)
+
 ## M06 · Which way does the reported treatment contrast point?
 
 [Two mouse muscle papers compared](M06.md) show that 429 of 435 genes in both lists changed in the same direction under nominal treatment and in an 8-week disease comparison. The concern persists with genes selected in separate studies, even after leaving out the questionable WT group. Shared muscle pathology, sample differences and batch effects remain plausible. [Methods and replay](M06-methods.md)

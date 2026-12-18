@@ -1,0 +1,2 @@
+min_numerator,denominator,boxes_tested,max_depth,certified,Cr_infeasible,QMG_infeasible,grip_infeasible,joint_infeasible,unresolved
+233,1000,4077,15,2442,20,0,29,567,0
