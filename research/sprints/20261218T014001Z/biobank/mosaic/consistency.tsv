@@ -1,0 +1,22 @@
+metric	lower_or_value	upper_if_range
+fitted_G	0.368612000	0.376647000
+required_G_111	0.430878811	0.999455040
+required_G_112	0.381392244	0.997557126
+required_G_121	0.471134557	0.999725529
+required_G_122	0.417024605	0.997827102
+required_G_211	0.406334337	0.999448298
+required_G_212	0.359666710	0.997550397
+required_G_221	0.444296964	0.999718786
+required_G_222	0.393269318	0.997820371
+G_max_extra_3pct	0.411943095	
+max_fraction_X_dispersion_in_D	0.764115043	
+min_uniform_slope_error_for_compatibility	0.045148855	
+min_d_n_ge_15	0.411974923	
+max_x_negative_MI_P05_n_ge_15	0.632552727	
+min_d_n_ge_30	0.418885620	
+max_x_negative_MI_P05_n_ge_30	0.556762388	
+SD_ratio_onset_15_to_39	0.062778478	0.064728718
+SD_ratio_weakness_15_to_39	0.063896753	0.069855920
+SD_ratio_handrail_15_to_39	0.063146757	0.070083693
+SD_ratio_4C_15_to_39	0.035585942	0.055081143
+rejected_common_rows_nominal_MI_P	0.226708562	0.948081325

@@ -1,0 +1,10 @@
+2026-12-18T04:26:06Z
+Alternative timing explanation linking G17 and G18. Blood collected after symptom onset could contain a duration-dependent signal even when MI has no causal pre-onset role. Conditional on X, write M = M0 + d(T−Y) + e where T is collection age and Y onset age. If residual M0 + e is unrelated to Y conditional on X, the regression b(M|Y,X) = d[kappa−1], with kappa = b(T|Y,X). Before computing, predict illustrative n=32,u=.5,G17 gives .002–.004 MI units per year for a common collection age (kappa=0). Re-evaluate at 0, .5 and 1. Check if residual covariance and centered moments permit a linear duration-only model for the existing examples. Do not infer a rate, age or degree of actual collection-age dependence. Distinguish true age drift in a marker from causal risk before onset.
+2026-12-18T04:28:29Z
+After duration slope calculations. Make the alternative stricter by requiring a nonnegative direct CAG effect on MI, a positive post-onset-only drift d, and no direct CAG effect on collection age beyond onset. Algebra requires u>=r(Y,X)r(Y,M). At n=32 this still leaves a narrow interval around u=.19 with a nominal negative MI association after adjustment for length. Predict the interval opens around n=26–28 and is robust around n=32 to printed P rounding. Check all imagined sizes 4–39 and the selected nested n=32 m=37 x=.4 example. Confirm by explicitly matching aggregate moments under forward and reverse models without patient records.
+2026-12-18T04:26:38Z
+The n=32,u=.50 scenario gave d=.002626 at kappa=0. At u=.15 the direct CAG term was negative, motivating the additional sign restriction.
+2026-12-18T04:28:42Z
+The nominal interval under the sign restriction opens at n=27. At n=32,u=.19 it permits d=.00478 and .00956 for kappa=0 and .5.
+2026-12-18T04:29:33Z
+The two aggregate covariance representations matched within 1e-11. The .025 stress removed all nominal crossings under the stated assumptions.
