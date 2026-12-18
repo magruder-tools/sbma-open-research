@@ -1,7 +1,7 @@
 # How much of the SBMA muscle signal could one mouse explain?
 
 **P59d, g and h · AI-assisted public-data analysis · 18 December 2026 UTC · Preliminary**  
-[Reconstruction and rerun](methods.md) · [What motivated the study](../mouse.md) · [Earlier cell mixture check](../../muscle/M02-challenge.md)
+[Reconstruction and rerun](methods.md) · [What motivated the study](../mouse.md) · [Earlier cell mixture check](../../muscle/M02-challenge.md) · [Which nuclei contain the transcripts?](cell-results.md)
 
 **The main disease-associated nuclear population holds up. The size of a second change depends heavily on one animal.** This distinction matters when selecting markers to track after treatment. [Kuo et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13461168/) studied tibialis anterior from three wild-type (WT) and three AR113Q male mice at 52 weeks. The single-nucleus experiment includes no antisense-treated group. The paper's bulk treatment comparison used different mice.
 

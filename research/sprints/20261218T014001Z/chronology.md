@@ -298,6 +298,8 @@
 
 - [Correction to earlier attribution and score](aldehyde/uchl1/) · P59d/h · The prior QA-05 and ME-13 tables already supply the original input discrepancy and outside-cluster limit.
 
+- [Which signals actually share muscle nuclei?](aldehyde/uchl1/cell-results.md) · P59e/f/i/j · Little excess RNA pairing after matching, an unstable junction label, a failed repair prediction and four changing references.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
