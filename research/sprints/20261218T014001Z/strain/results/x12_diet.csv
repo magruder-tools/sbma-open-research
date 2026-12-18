@@ -1,0 +1,16 @@
+group,subset,sites,votes,alt,genes_with_alt,positions_with_alt,also_positive_in_diet
+D,all,103,154,25,21,24,0
+D,liver_top,4,29,0,0,0,0
+D,other_annotated,99,125,25,21,24,0
+T,all,240,486,16,13,15,1
+T,liver_top,8,58,1,1,1,1
+T,other_annotated,232,428,15,12,14,0
+SRR28212668,all,10,14,0,0,0,0
+SRR28212668,liver_top,3,6,0,0,0,0
+SRR28212668,other_annotated,7,8,0,0,0,0
+SRR28212674,all,22,28,13,9,12,12
+SRR28212674,liver_top,9,13,8,5,7,7
+SRR28212674,other_annotated,13,15,5,4,5,5
+both_diet,all,30,42,13,9,12,12
+both_diet,liver_top,10,19,8,5,7,7
+both_diet,other_annotated,20,23,5,4,5,5
