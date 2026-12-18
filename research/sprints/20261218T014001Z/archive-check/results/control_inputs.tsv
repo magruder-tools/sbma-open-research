@@ -1,0 +1,3 @@
+name	url	bytes	sha256
+control_fastq.tsv	https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA914643&result=read_run&fields=run_accession,experiment_accession,sample_accession,library_name,fastq_ftp,fastq_aspera,fastq_md5,fastq_bytes&format=tsv	6710	ec74ac3bc1eb27c9dc025578d50e0bf48c1f23c80701222e73a0595dfe6b4911
+GSE221480_series_matrix.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE221nnn/GSE221480/matrix/GSE221480_series_matrix.txt.gz	2022	545ffbc88d2887a5b152ba2b53d6884f3fd55fc7438b3a665ddf48f584fbe09d

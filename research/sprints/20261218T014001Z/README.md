@@ -78,6 +78,8 @@
 
 - [Ratio and transfer challenges](comparator/robustness.md) · X03–04 · Library-wide scaling cancels. The reference effect is far smaller in a deliberately mismatched mouse control experiment. [Figure](comparator/results/balance.svg)
 
+- [Mouse archive cross-check](archive-check/) · M05c · Second extraction, expression fingerprints and repeat flanks. No replacement sample assignment.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

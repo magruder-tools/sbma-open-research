@@ -1,0 +1,4 @@
+tab	n	up	down	n_abs_le_two	n_padj_ge_001
+DEGs_AR100Q_vs_WT	6583	4158	2425	0	0
+DEGs_AR100Q amiR_vs_WT	6472	4095	2377	0	0
+DEGs_AR100Q amiR_vs_AR100Q	1129	488	641	0	0

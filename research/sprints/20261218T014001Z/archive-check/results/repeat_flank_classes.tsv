@@ -1,0 +1,10 @@
+series	arm	region	ref_or_alternative	exact_reference	observations	samples	distinct_offsets	anchor_Q20	changed_base_Q30	changed_base_Q30_samples	adjacent_Q	lower_run_max	ge38	ge38_Q20	truncated
+GSE193539	WT	repeat_left	L0	True	2	2	2	2			False	25	0	0	0
+GSE193539	amiR	repeat_left	L1	False	11	5	10	8	11	5	False	35	0	0	8
+GSE221480	1mo_AR100Q	repeat_left	L1	False	6	3	6	2	6	3	False	18	0	0	4
+GSE221480	2mo_AR100Q	repeat_left	L1	False	1	1	1	0	1	1	False	15	0	0	1
+GSE193539	WT	repeat_right	R2	False	1	1	1	0	0	0	False	24	0	0	0
+GSE193539	WT	repeat_right	R0	True	2	2	2	2			False	25	0	0	1
+GSE193539	amiR	repeat_right	R1	False	4	3	4	3	4	3	False	35	0	0	1
+GSE221480	1mo_AR100Q	repeat_right	R1	False	1	1	1	0	1	1	False	10	0	0	1
+GSE221480	2mo_AR100Q	repeat_right	R1	False	2	2	2	1	2	2	False	16	0	0	1

@@ -1,0 +1,9 @@
+classification	restriction	constant	n	any_zero	both_zero	gap_ge_1.25	gap_ge_1.5	gap_ge_2.0	gap_ge_4.0
+Partially rescued	all	0	389	31	0	389	389	389	389
+Partially rescued	all	1	389	0	0	389	389	389	385
+Partially rescued	both_means_ge10	0	201	0	0	201	201	201	201
+Partially rescued	both_means_ge10	1	201	0	0	201	201	201	200
+Totally rescued	all	0	285	27	2	233	192	135	45
+Totally rescued	all	1	285	0	0	229	180	116	9
+Totally rescued	both_means_ge10	0	220	0	0	173	138	91	9
+Totally rescued	both_means_ge10	1	220	0	0	173	137	90	7

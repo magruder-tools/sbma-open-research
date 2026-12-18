@@ -1,0 +1,13 @@
+series	arm	width	read_records	n_samples	exact_reference_records	high_quality_alternative_records	high_quality_alternative_samples	largest_exact_Q_run	largest_Q20_run	records_ge38
+GSE193539	WT	20	4	4	4	0	0	25	24	0
+GSE193539	amiR	20	16	5	5	11	5	36	28	0
+GSE221480	1mo_AR100Q	20	8	4	1	7	4	26		0
+GSE221480	2mo_AR100Q	20	4	3	2	2	2	26		0
+GSE193539	WT	24	4	4	4	0	0	25	24	0
+GSE193539	amiR	24	15	5	0	15	5	35	28	0
+GSE221480	1mo_AR100Q	24	7	3	0	7	3	18		0
+GSE221480	2mo_AR100Q	24	3	2	0	3	2	16		0
+GSE193539	WT	28	4	4	4	0	0	25	24	0
+GSE193539	amiR	28	14	5	0	14	5	35	28	0
+GSE221480	1mo_AR100Q	28	7	3	0	7	3	18		0
+GSE221480	2mo_AR100Q	28	2	1	0	2	1	16		0

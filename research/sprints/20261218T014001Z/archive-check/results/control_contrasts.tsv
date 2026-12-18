@@ -1,0 +1,5 @@
+age_months	metric	mutant_n	WT_n	source_genes	mapped	direction_agreement	agreement_fraction	spearman
+1	TPM	4	4	492	492	492	1.0	0.9840149455145872
+1	NumReads	4	4	492	492	492	1.0	0.9973802425754311
+2	TPM	3	4	1155	1155	1151	0.9965367965367965	0.9896919551516472
+2	NumReads	3	4	1155	1155	1155	1.0	0.9999154438001115

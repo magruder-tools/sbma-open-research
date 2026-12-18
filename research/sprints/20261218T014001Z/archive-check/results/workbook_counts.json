@@ -1,0 +1,13 @@
+{
+  "n_primary_matrix": 54232,
+  "n_samples": 12,
+  "raw_reconstruction_max_abs": 9.778887033462524e-08,
+  "intersect_MW_TM": 823,
+  "opposite_MW_TM": 674,
+  "total_by_no_significant_hit": 276,
+  "partial_by_significant_hit": 398,
+  "total_source": 285,
+  "partial_source": 389,
+  "additional_WT_table_rows": 25831,
+  "min_additional_WT_table_adjusted_p": 0.16109081443956
+}

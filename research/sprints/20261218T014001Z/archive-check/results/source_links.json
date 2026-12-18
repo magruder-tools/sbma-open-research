@@ -1,0 +1,39 @@
+{
+  "study_GEO_records_found": [
+    "200193539"
+  ],
+  "PubMed_comments": [],
+  "Crossref_relation": {},
+  "Crossref_update_to": null,
+  "Crossref_updated_by": null,
+  "source_workbook_sheets": {
+    "source data REV3 PRAKASAM FINAL .xlsx": [
+      "FIGURE 1",
+      "FIGURE 2",
+      "FIGURE 3",
+      "FIGURE 4",
+      "FIGURE 5",
+      "FIGURE 6",
+      "FIGURE 8",
+      "FIGURE 9",
+      "SUPPL FIG 1",
+      "SUPPL FIG 2",
+      "SUPPL FIG 4",
+      "SUPPL FIG 5",
+      "SUPPL FIG 6",
+      "SUPPL FIG 7",
+      "SUPPL FIG 8"
+    ],
+    "SUMMARY STATISTIC NATURE COMMS FINAL.xlsx": [
+      "FIG 1",
+      " FIG 2",
+      "FIG 3",
+      "FIG 4",
+      "FIG 5",
+      "FIG 6",
+      "FIG 8",
+      "FIG 9",
+      "SUPPL. FIG"
+    ]
+  }
+}

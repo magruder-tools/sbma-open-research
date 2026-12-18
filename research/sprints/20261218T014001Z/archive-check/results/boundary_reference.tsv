@@ -1,0 +1,2 @@
+name	url	bytes	sha256
+AR_cdna.fasta	https://rest.ensembl.org/sequence/id/ENST00000374690?type=cdna;content-type=text/x-fasta	10864	28502dcfeb6ea55c66d2a5be261b2a20991c4bee9cdcc554af7bd6d64362ebcf

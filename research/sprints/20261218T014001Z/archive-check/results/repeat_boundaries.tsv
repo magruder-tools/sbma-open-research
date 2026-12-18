@@ -1,0 +1,9 @@
+series	arm	region	reads_at_most_one_mismatch	exact	exact_samples	exact_independent_offsets	Q20_exact	Q20_ge38	exact_ge38	exact_samples_ge38	greatest_observed_run
+GSE193539	WT	repeat_left	2	2	2	2	1	0	0	0	25
+GSE193539	WT	repeat_right	3	2	2	2	0	0	0	0	25
+GSE193539	amiR	repeat_left	11	0	0	0	0	0	0	0	
+GSE193539	amiR	repeat_right	4	0	0	0	0	0	0	0	
+GSE221480	1mo_AR100Q	repeat_left	6	0	0	0	0	0	0	0	
+GSE221480	1mo_AR100Q	repeat_right	1	0	0	0	0	0	0	0	
+GSE221480	2mo_AR100Q	repeat_left	1	0	0	0	0	0	0	0	
+GSE221480	2mo_AR100Q	repeat_right	2	0	0	0	0	0	0	0	

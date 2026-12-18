@@ -1,0 +1,4 @@
+name	url	bytes	sha256
+AR.fasta	https://rest.ensembl.org/sequence/id/ENST00000374690?type=cds;content-type=text/x-fasta	2829	20d77c02eb7324245a3d5694756753bda72661ed420a5ff2c3dc01d3782916a1
+P10275.fasta	https://rest.uniprot.org/uniprotkb/P10275.fasta	1016	f0cc0c77da9152b48120d9f463dc465366b9187cfaa98165580f47f7b5a11a3b
+P42212.fasta	https://rest.uniprot.org/uniprotkb/P42212.fasta	335	f2d3db12225dafa41aefacb1cd5280f9b7ab7a62784054a4f82278593b1ee124
