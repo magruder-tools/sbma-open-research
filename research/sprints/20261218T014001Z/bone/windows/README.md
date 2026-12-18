@@ -51,3 +51,5 @@ Run `python -B windows.py` and `python -B curves.py` from this directory. For th
 - [Curve geometry](curves.py) · [Landmarks](results/landmarks.csv) · [Crossings](results/crossings.csv). Read vector paths from p. 9. Fit linear calibrations using all tick marks or only the endpoints. Read the steps a quarter and half a year on each side of each landmark. Both calibrations give the same crossing years to the nearest year. No participant data or source artwork are distributed.
 
 [Does the log-rank result fit the graph?](logrank.md)
+
+[Conditioning on onset and checking the last event](landmark.md)

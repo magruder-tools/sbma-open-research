@@ -157,7 +157,7 @@ def choices(g,t,x,S,e,b,eps):
         if d and abs(nextS-g['events'][t])>eps:continue
         if t in g['center'] and abs((S+nextS)/2-g['center'][t])>eps:continue
         if within(nextS,b.get(y,[])):yield y,nextS
-def trial(T,G,E,B,eps,which,rng):
+def trial(T,G,E,B,eps,which,rng,summary=None):
     # Artificial grouped trajectories used only as existence checks.
     x=[(g['init'],0)for g in G];S=[1.,1.];u=v=0.;errors=[0.,0.]
     check_u=0.;check_v=0.;mark=0.
@@ -185,6 +185,8 @@ def trial(T,G,E,B,eps,which,rng):
             qe,qv=direct(total,risk,events)
             check_u+=delta-qe
             check_v+=qv
+        if summary is not None:
+            summary(t,u,v,z[0][1],z[1][1])
         x=z;S=nxt
     assert all(s==(0,g['dtotal']) for s,g in zip(x,G))
     assert mark<=eps and max(errors)<=eps and abs(check_u-u)<1e-10 and abs(check_v-v)<1e-10
