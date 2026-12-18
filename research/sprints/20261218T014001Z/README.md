@@ -1,0 +1,13 @@
+# SBMA research sprint · 18 December 2026
+
+**AI-assisted, preliminary research.** Public evidence and derived analyses for independent checking. No clinical recommendations. Run `20261218T014001Z` began at 01:40:01 UTC from [589373d](https://github.com/magruder-tools/sbma-open-research/commit/589373d244c5d0f43178b2bf9c33a90bf02e11e1). New findings and dated corrections will be linked here.
+
+## Opening tests
+
+**G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
+
+I predict that an independent, repeat-resolved source or an internal control in the published files will expose a specific reason to question transport of one threshold across methods. I will check units, sex, denominator, calling rules, reference repeat boundaries and the non-expanded distribution first. Matched orthogonal sizing around 38 with concordant counts, or a discrepancy explained entirely by eligibility, would weaken this prediction. A null search or an unidentified mechanism will be recorded as such. No allele count will be converted directly to penetrance.
+
+## How to read this record
+
+An observation, a recalculation, a sensitivity analysis and a prospective prediction have different evidentiary weight. Scores refer to decisions researchers can make now. Potential impact assumes a specified further test succeeds. Underlying cohorts, reanalyses of the same data and independent replications will be distinguished.
