@@ -1,0 +1,17 @@
+eight differences -22 -14 -2 -7 -7 -7 -5 -2
+M contributions 5.05978 1.72606 0.19462 0.10997 -1.64738 -1.88132 -2.17035 -0.97162
+M first four, later four 7.09043 -6.67067
+M from PF and RP, with score and .005 coefficient error limits 6.78584 6.26256 7.32912
+largest remaining M gap after removing PF and RP contributions -4.51256
+standard P SBMA, male comparison, difference, conservative range 34.68732 50.06128 -15.37396 -17.5053 -13.26262
+standard M SBMA, male comparison, difference, conservative range 51.84909 51.42933 0.41976 -1.80052 2.64004
+NHMS ortho P SBMA, male comparison, difference, conservative range 34.69 49.97 -15.28 -17.6 -12.98
+NHMS ortho M SBMA, male comparison, difference, conservative range 52.86 51.45 1.41 -1.05 3.87
+Farivar P SBMA, male comparison, difference, conservative range 38.2 50.57 -12.37 -13.97 -10.83
+Farivar M SBMA, male comparison, difference, conservative range 45.78 51.25 -5.47 -7.0 -4.0
+NHMS oblique P SBMA, male comparison, difference, conservative range 36.37 50.43 -14.06 -15.84 -12.32
+NHMS oblique M SBMA, male comparison, difference, conservative range 47.83 51.38 -3.55 -5.31 -1.79
+four positive M inputs, group means and gap, unweighted 46.0 51.25 -5.25
+if 4/57 missing, their needed mean to close the four-domain gap, centers and favorable rounding 120.8125 107.0625
+US 2005-06 calculated, printed, deviations 49.214241 53.783937 49.22 53.78 -0.005759 0.003937
+MEXPRESS nontransfer check, US-style weighted vs reported contrast 3.916897 -2.053312 2.91 0.71
