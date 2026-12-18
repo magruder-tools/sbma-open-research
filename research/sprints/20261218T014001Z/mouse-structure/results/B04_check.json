@@ -1,0 +1,10 @@
+{
+  "total_gene_rows_unique_within_contrast_and_cell": 256313,
+  "rows_duplicate_across_DW_tabs": 17387,
+  "duplicate_definition": "all eight values match after allowing reordering",
+  "discrepant_summary_counts": 18,
+  "discrepant_cell_types": 10,
+  "s11_source_cells_checked": 224,
+  "s11_mismatches": 0,
+  "s2_extra_downrows": 361
+}

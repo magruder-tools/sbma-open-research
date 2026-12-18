@@ -1,0 +1,337 @@
+contrast	cell	direction	gene_rows	summary	summary_minus_rows	S11	S11_minus_rows
+26_M_minus_26_W	MN_Chat	down	360	360	0		
+26_M_minus_26_W	MN_Chat	up	210	210	0		
+26_M_minus_26_W	DE_Cpne4	down	932	932	0		
+26_M_minus_26_W	DE_Cpne4	up	1517	1517	0		
+26_M_minus_26_W	DE_Prkcg	down	1036	1036	0		
+26_M_minus_26_W	DE_Prkcg	up	591	591	0		
+26_M_minus_26_W	DE_Maf	down	299	299	0		
+26_M_minus_26_W	DE_Maf	up	363	363	0		
+26_M_minus_26_W	DE_Reln	down	325	325	0		
+26_M_minus_26_W	DE_Reln	up	425	425	0		
+26_M_minus_26_W	DE_Rreb1	down	982	982	0		
+26_M_minus_26_W	DE_Rreb1	up	536	536	0		
+26_M_minus_26_W	DE_Sox5	down	196	196	0		
+26_M_minus_26_W	DE_Sox5	up	370	370	0		
+26_M_minus_26_W	DE_Megfr11	down	0	0	0		
+26_M_minus_26_W	DE_Megfr11	up	0	0	0		
+26_M_minus_26_W	ME_Lmx1b	down	159	159	0		
+26_M_minus_26_W	ME_Lmx1b	up	127	127	0		
+26_M_minus_26_W	VE_Lhx2	down	43	43	0		
+26_M_minus_26_W	VE_Lhx2	up	58	58	0		
+26_M_minus_26_W	DI_Rorb	down	608	608	0		
+26_M_minus_26_W	DI_Rorb	up	1371	1371	0		
+26_M_minus_26_W	DI_Adamts5	down	314	314	0		
+26_M_minus_26_W	DI_Adamts5	up	363	363	0		
+26_M_minus_26_W	DI_Cdh3	down	570	570	0		
+26_M_minus_26_W	DI_Cdh3	up	343	343	0		
+26_M_minus_26_W	DI_Pdyn	down	274	274	0		
+26_M_minus_26_W	DI_Pdyn	up	467	467	0		
+26_M_minus_26_W	DI_Npy	down	485	485	0		
+26_M_minus_26_W	DI_Npy	up	1118	1118	0		
+26_M_minus_26_W	MI_Gad2	down	194	194	0		
+26_M_minus_26_W	MI_Gad2	up	198	198	0		
+26_M_minus_26_W	VI_Slc6a5	down	29	29	0		
+26_M_minus_26_W	VI_Slc6a5	up	1081	1081	0		
+26_M_minus_26_W	AS1	down	278	278	0		
+26_M_minus_26_W	AS1	up	739	739	0		
+26_M_minus_26_W	AS2	down	183	183	0		
+26_M_minus_26_W	AS2	up	196	196	0		
+26_M_minus_26_W	OPC	down	389	389	0		
+26_M_minus_26_W	OPC	up	281	281	0		
+26_M_minus_26_W	OL	down	159	159	0		
+26_M_minus_26_W	OL	up	78	78	0		
+26_M_minus_26_W	MG	down	575	575	0		
+26_M_minus_26_W	MG	up	232	232	0		
+26_M_minus_26_W	MP	down	0	0	0		
+26_M_minus_26_W	MP	up	0	0	0		
+26_M_minus_26_W	T	down	2459	2459	0		
+26_M_minus_26_W	T	up	2155	2155	0		
+26_M_minus_26_W	MEN	down	1363	1363	0		
+26_M_minus_26_W	MEN	up	1832	1832	0		
+26_M_minus_26_W	EP	down	689	689	0		
+26_M_minus_26_W	EP	up	1723	1723	0		
+26_M_minus_26_W	PER	down	2345	2345	0		
+26_M_minus_26_W	PER	up	2169	2169	0		
+26_M_minus_26_W	END	down	251	251	0		
+26_M_minus_26_W	END	up	1209	1209	0		
+52_M_minus_52_W	MN_Chat	down	39	39	0		
+52_M_minus_52_W	MN_Chat	up	182	182	0		
+52_M_minus_52_W	DE_Cpne4	down	114	114	0		
+52_M_minus_52_W	DE_Cpne4	up	595	595	0		
+52_M_minus_52_W	DE_Prkcg	down	98	98	0		
+52_M_minus_52_W	DE_Prkcg	up	369	369	0		
+52_M_minus_52_W	DE_Maf	down	51	51	0		
+52_M_minus_52_W	DE_Maf	up	186	186	0		
+52_M_minus_52_W	DE_Reln	down	44	44	0		
+52_M_minus_52_W	DE_Reln	up	217	217	0		
+52_M_minus_52_W	DE_Rreb1	down	153	153	0		
+52_M_minus_52_W	DE_Rreb1	up	370	370	0		
+52_M_minus_52_W	DE_Sox5	down	90	90	0		
+52_M_minus_52_W	DE_Sox5	up	258	258	0		
+52_M_minus_52_W	DE_Megfr11	down	326	326	0		
+52_M_minus_52_W	DE_Megfr11	up	688	688	0		
+52_M_minus_52_W	ME_Lmx1b	down	20	20	0		
+52_M_minus_52_W	ME_Lmx1b	up	139	139	0		
+52_M_minus_52_W	VE_Lhx2	down	22	22	0		
+52_M_minus_52_W	VE_Lhx2	up	62	62	0		
+52_M_minus_52_W	DI_Rorb	down	108	108	0		
+52_M_minus_52_W	DI_Rorb	up	652	652	0		
+52_M_minus_52_W	DI_Adamts5	down	40	40	0		
+52_M_minus_52_W	DI_Adamts5	up	257	257	0		
+52_M_minus_52_W	DI_Cdh3	down	40	40	0		
+52_M_minus_52_W	DI_Cdh3	up	231	231	0		
+52_M_minus_52_W	DI_Pdyn	down	32	32	0		
+52_M_minus_52_W	DI_Pdyn	up	279	279	0		
+52_M_minus_52_W	DI_Npy	down	157	157	0		
+52_M_minus_52_W	DI_Npy	up	377	377	0		
+52_M_minus_52_W	MI_Gad2	down	63	63	0		
+52_M_minus_52_W	MI_Gad2	up	134	134	0		
+52_M_minus_52_W	VI_Slc6a5	down	32	32	0		
+52_M_minus_52_W	VI_Slc6a5	up	110	110	0		
+52_M_minus_52_W	AS1	down	59	59	0		
+52_M_minus_52_W	AS1	up	124	124	0		
+52_M_minus_52_W	AS2	down	152	152	0		
+52_M_minus_52_W	AS2	up	168	168	0		
+52_M_minus_52_W	OPC	down	47	47	0		
+52_M_minus_52_W	OPC	up	141	141	0		
+52_M_minus_52_W	OL	down	87	87	0		
+52_M_minus_52_W	OL	up	130	130	0		
+52_M_minus_52_W	MG	down	40	40	0		
+52_M_minus_52_W	MG	up	199	199	0		
+52_M_minus_52_W	MP	down	1045	1045	0		
+52_M_minus_52_W	MP	up	1169	1169	0		
+52_M_minus_52_W	T	down	1546	1546	0		
+52_M_minus_52_W	T	up	1039	1039	0		
+52_M_minus_52_W	MEN	down	1232	1232	0		
+52_M_minus_52_W	MEN	up	1341	1341	0		
+52_M_minus_52_W	EP	down	312	312	0		
+52_M_minus_52_W	EP	up	692	692	0		
+52_M_minus_52_W	PER	down	1115	1115	0		
+52_M_minus_52_W	PER	up	1660	1660	0		
+52_M_minus_52_W	END	down	120	120	0		
+52_M_minus_52_W	END	up	345	345	0		
+52_ASO_minus_26_W	MN_Chat	down	454	454	0	454	0
+52_ASO_minus_26_W	MN_Chat	up	846	846	0	846	0
+52_ASO_minus_26_W	DE_Cpne4	down	684	684	0	684	0
+52_ASO_minus_26_W	DE_Cpne4	up	2099	2099	0	2099	0
+52_ASO_minus_26_W	DE_Prkcg	down	760	760	0	760	0
+52_ASO_minus_26_W	DE_Prkcg	up	954	954	0	954	0
+52_ASO_minus_26_W	DE_Maf	down	249	249	0	249	0
+52_ASO_minus_26_W	DE_Maf	up	696	696	0	696	0
+52_ASO_minus_26_W	DE_Reln	down	219	219	0	219	0
+52_ASO_minus_26_W	DE_Reln	up	909	909	0	909	0
+52_ASO_minus_26_W	DE_Rreb1	down	618	618	0	618	0
+52_ASO_minus_26_W	DE_Rreb1	up	1357	1357	0	1357	0
+52_ASO_minus_26_W	DE_Sox5	down	183	183	0	183	0
+52_ASO_minus_26_W	DE_Sox5	up	1008	1008	0	1008	0
+52_ASO_minus_26_W	DE_Megfr11	down	0	0	0	0	0
+52_ASO_minus_26_W	DE_Megfr11	up	0	0	0	0	0
+52_ASO_minus_26_W	ME_Lmx1b	down	175	175	0	175	0
+52_ASO_minus_26_W	ME_Lmx1b	up	500	500	0	500	0
+52_ASO_minus_26_W	VE_Lhx2	down	128	128	0	128	0
+52_ASO_minus_26_W	VE_Lhx2	up	339	339	0	339	0
+52_ASO_minus_26_W	DI_Rorb	down	584	584	0	584	0
+52_ASO_minus_26_W	DI_Rorb	up	1296	1296	0	1296	0
+52_ASO_minus_26_W	DI_Adamts5	down	215	215	0	215	0
+52_ASO_minus_26_W	DI_Adamts5	up	833	833	0	833	0
+52_ASO_minus_26_W	DI_Cdh3	down	382	382	0	382	0
+52_ASO_minus_26_W	DI_Cdh3	up	1013	1013	0	1013	0
+52_ASO_minus_26_W	DI_Pdyn	down	239	239	0	239	0
+52_ASO_minus_26_W	DI_Pdyn	up	927	927	0	927	0
+52_ASO_minus_26_W	DI_Npy	down	383	383	0	383	0
+52_ASO_minus_26_W	DI_Npy	up	1477	1477	0	1477	0
+52_ASO_minus_26_W	MI_Gad2	down	309	309	0	309	0
+52_ASO_minus_26_W	MI_Gad2	up	626	626	0	626	0
+52_ASO_minus_26_W	VI_Slc6a5	down	935	935	0	935	0
+52_ASO_minus_26_W	VI_Slc6a5	up	105	105	0	105	0
+52_ASO_minus_26_W	AS1	down	492	492	0	492	0
+52_ASO_minus_26_W	AS1	up	972	972	0	972	0
+52_ASO_minus_26_W	AS2	down	128	128	0	128	0
+52_ASO_minus_26_W	AS2	up	738	738	0	738	0
+52_ASO_minus_26_W	OPC	down	296	296	0	296	0
+52_ASO_minus_26_W	OPC	up	569	569	0	569	0
+52_ASO_minus_26_W	OL	down	141	141	0	141	0
+52_ASO_minus_26_W	OL	up	237	237	0	237	0
+52_ASO_minus_26_W	MG	down	293	293	0	293	0
+52_ASO_minus_26_W	MG	up	751	751	0	751	0
+52_ASO_minus_26_W	MP	down	0	0	0	0	0
+52_ASO_minus_26_W	MP	up	0	0	0	0	0
+52_ASO_minus_26_W	T	down	1966	1966	0	1966	0
+52_ASO_minus_26_W	T	up	1995	1995	0	1995	0
+52_ASO_minus_26_W	MEN	down	1000	1000	0	1000	0
+52_ASO_minus_26_W	MEN	up	2075	2075	0	2075	0
+52_ASO_minus_26_W	EP	down	1057	1057	0	1057	0
+52_ASO_minus_26_W	EP	up	1687	1687	0	1687	0
+52_ASO_minus_26_W	PER	down	2100	2100	0	2100	0
+52_ASO_minus_26_W	PER	up	2635	2635	0	2635	0
+52_ASO_minus_26_W	END	down	374	374	0	374	0
+52_ASO_minus_26_W	END	up	1763	1763	0	1763	0
+52_ASO_minus_26_M	MN_Chat	down	322	322	0	322	0
+52_ASO_minus_26_M	MN_Chat	up	952	952	0	952	0
+52_ASO_minus_26_M	DE_Cpne4	down	838	838	0	838	0
+52_ASO_minus_26_M	DE_Cpne4	up	1501	1501	0	1501	0
+52_ASO_minus_26_M	DE_Prkcg	down	547	547	0	547	0
+52_ASO_minus_26_M	DE_Prkcg	up	1192	1192	0	1192	0
+52_ASO_minus_26_M	DE_Maf	down	238	238	0	238	0
+52_ASO_minus_26_M	DE_Maf	up	710	710	0	710	0
+52_ASO_minus_26_M	DE_Reln	down	243	243	0	243	0
+52_ASO_minus_26_M	DE_Reln	up	787	787	0	787	0
+52_ASO_minus_26_M	DE_Rreb1	down	392	392	0	392	0
+52_ASO_minus_26_M	DE_Rreb1	up	1571	1571	0	1571	0
+52_ASO_minus_26_M	DE_Sox5	down	190	190	0	190	0
+52_ASO_minus_26_M	DE_Sox5	up	700	700	0	700	0
+52_ASO_minus_26_M	DE_Megfr11	down	0	0	0	0	0
+52_ASO_minus_26_M	DE_Megfr11	up	0	0	0	0	0
+52_ASO_minus_26_M	ME_Lmx1b	down	133	133	0	133	0
+52_ASO_minus_26_M	ME_Lmx1b	up	606	606	0	606	0
+52_ASO_minus_26_M	VE_Lhx2	down	76	76	0	76	0
+52_ASO_minus_26_M	VE_Lhx2	up	270	270	0	270	0
+52_ASO_minus_26_M	DI_Rorb	down	860	860	0	860	0
+52_ASO_minus_26_M	DI_Rorb	up	955	955	0	955	0
+52_ASO_minus_26_M	DI_Adamts5	down	194	194	0	194	0
+52_ASO_minus_26_M	DI_Adamts5	up	787	787	0	787	0
+52_ASO_minus_26_M	DI_Cdh3	down	206	206	0	206	0
+52_ASO_minus_26_M	DI_Cdh3	up	1129	1129	0	1129	0
+52_ASO_minus_26_M	DI_Pdyn	down	334	334	0	334	0
+52_ASO_minus_26_M	DI_Pdyn	up	839	839	0	839	0
+52_ASO_minus_26_M	DI_Npy	down	557	557	0	557	0
+52_ASO_minus_26_M	DI_Npy	up	1185	1185	0	1185	0
+52_ASO_minus_26_M	MI_Gad2	down	232	232	0	232	0
+52_ASO_minus_26_M	MI_Gad2	up	562	562	0	562	0
+52_ASO_minus_26_M	VI_Slc6a5	down	2826	2826	0	2826	0
+52_ASO_minus_26_M	VI_Slc6a5	up	23	23	0	23	0
+52_ASO_minus_26_M	AS1	down	417	417	0	417	0
+52_ASO_minus_26_M	AS1	up	405	405	0	405	0
+52_ASO_minus_26_M	AS2	down	69	69	0	69	0
+52_ASO_minus_26_M	AS2	up	565	565	0	565	0
+52_ASO_minus_26_M	OPC	down	260	260	0	260	0
+52_ASO_minus_26_M	OPC	up	658	658	0	658	0
+52_ASO_minus_26_M	OL	down	101	101	0	101	0
+52_ASO_minus_26_M	OL	up	338	338	0	338	0
+52_ASO_minus_26_M	MG	down	212	212	0	212	0
+52_ASO_minus_26_M	MG	up	1071	1071	0	1071	0
+52_ASO_minus_26_M	MP	down	0	0	0	0	0
+52_ASO_minus_26_M	MP	up	0	0	0	0	0
+52_ASO_minus_26_M	T	down	2198	2198	0	2198	0
+52_ASO_minus_26_M	T	up	2473	2473	0	2473	0
+52_ASO_minus_26_M	MEN	down	1369	1369	0	1369	0
+52_ASO_minus_26_M	MEN	up	2215	2215	0	2215	0
+52_ASO_minus_26_M	EP	down	1609	1609	0	1609	0
+52_ASO_minus_26_M	EP	up	1176	1176	0	1176	0
+52_ASO_minus_26_M	PER	down	2046	2046	0	2046	0
+52_ASO_minus_26_M	PER	up	2708	2708	0	2708	0
+52_ASO_minus_26_M	END	down	918	918	0	918	0
+52_ASO_minus_26_M	END	up	1242	1242	0	1242	0
+52_ASO_minus_52_W	MN_Chat	down	557	557	0	557	0
+52_ASO_minus_52_W	MN_Chat	up	1682	1682	0	1682	0
+52_ASO_minus_52_W	DE_Cpne4	down	551	551	0	551	0
+52_ASO_minus_52_W	DE_Cpne4	up	1703	1703	0	1703	0
+52_ASO_minus_52_W	DE_Prkcg	down	536	536	0	536	0
+52_ASO_minus_52_W	DE_Prkcg	up	1460	1460	0	1460	0
+52_ASO_minus_52_W	DE_Maf	down	440	440	0	440	0
+52_ASO_minus_52_W	DE_Maf	up	1202	1202	0	1202	0
+52_ASO_minus_52_W	DE_Reln	down	393	393	0	393	0
+52_ASO_minus_52_W	DE_Reln	up	1098	1098	0	1098	0
+52_ASO_minus_52_W	DE_Rreb1	down	401	401	0	401	0
+52_ASO_minus_52_W	DE_Rreb1	up	2067	2067	0	2067	0
+52_ASO_minus_52_W	DE_Sox5	down	321	321	0	321	0
+52_ASO_minus_52_W	DE_Sox5	up	1548	1548	0	1548	0
+52_ASO_minus_52_W	DE_Megfr11	down	0	0	0	0	0
+52_ASO_minus_52_W	DE_Megfr11	up	0	0	0	0	0
+52_ASO_minus_52_W	ME_Lmx1b	down	299	299	0	299	0
+52_ASO_minus_52_W	ME_Lmx1b	up	1249	1249	0	1249	0
+52_ASO_minus_52_W	VE_Lhx2	down	343	343	0	343	0
+52_ASO_minus_52_W	VE_Lhx2	up	1055	1055	0	1055	0
+52_ASO_minus_52_W	DI_Rorb	down	548	548	0	548	0
+52_ASO_minus_52_W	DI_Rorb	up	1384	1384	0	1384	0
+52_ASO_minus_52_W	DI_Adamts5	down	400	400	0	400	0
+52_ASO_minus_52_W	DI_Adamts5	up	1477	1477	0	1477	0
+52_ASO_minus_52_W	DI_Cdh3	down	447	447	0	447	0
+52_ASO_minus_52_W	DI_Cdh3	up	1594	1594	0	1594	0
+52_ASO_minus_52_W	DI_Pdyn	down	437	437	0	437	0
+52_ASO_minus_52_W	DI_Pdyn	up	1358	1358	0	1358	0
+52_ASO_minus_52_W	DI_Npy	down	385	385	0	385	0
+52_ASO_minus_52_W	DI_Npy	up	1931	1931	0	1931	0
+52_ASO_minus_52_W	MI_Gad2	down	438	438	0	438	0
+52_ASO_minus_52_W	MI_Gad2	up	1515	1515	0	1515	0
+52_ASO_minus_52_W	VI_Slc6a5	down	3623	3623	0	3623	0
+52_ASO_minus_52_W	VI_Slc6a5	up	93	93	0	93	0
+52_ASO_minus_52_W	AS1	down	894	894	0	894	0
+52_ASO_minus_52_W	AS1	up	540	540	0	540	0
+52_ASO_minus_52_W	AS2	down	255	255	0	255	0
+52_ASO_minus_52_W	AS2	up	765	765	0	765	0
+52_ASO_minus_52_W	OPC	down	353	353	0	353	0
+52_ASO_minus_52_W	OPC	up	910	910	0	910	0
+52_ASO_minus_52_W	OL	down	207	207	0	207	0
+52_ASO_minus_52_W	OL	up	779	779	0	779	0
+52_ASO_minus_52_W	MG	down	271	271	0	271	0
+52_ASO_minus_52_W	MG	up	1254	1254	0	1254	0
+52_ASO_minus_52_W	MP	down	965	965	0	965	0
+52_ASO_minus_52_W	MP	up	1276	1276	0	1276	0
+52_ASO_minus_52_W	T	down	1601	1601	0	1601	0
+52_ASO_minus_52_W	T	up	2127	2127	0	2127	0
+52_ASO_minus_52_W	MEN	down	1257	1257	0	1257	0
+52_ASO_minus_52_W	MEN	up	2214	2214	0	2214	0
+52_ASO_minus_52_W	EP	down	510	510	0	510	0
+52_ASO_minus_52_W	EP	up	2433	2433	0	2433	0
+52_ASO_minus_52_W	PER	down	1607	1607	0	1607	0
+52_ASO_minus_52_W	PER	up	2454	2454	0	2454	0
+52_ASO_minus_52_W	END	down	1933	1933	0	1933	0
+52_ASO_minus_52_W	END	up	532	532	0	532	0
+52_ASO_minus_52_M	MN_Chat	down	750	750	0	750	0
+52_ASO_minus_52_M	MN_Chat	up	1536	1536	0	1536	0
+52_ASO_minus_52_M	DE_Cpne4	down	828	828	0	828	0
+52_ASO_minus_52_M	DE_Cpne4	up	1302	1302	0	1302	0
+52_ASO_minus_52_M	DE_Prkcg	down	747	638	-109	747	0
+52_ASO_minus_52_M	DE_Prkcg	up	1224	1031	-193	1224	0
+52_ASO_minus_52_M	DE_Maf	down	638	747	109	638	0
+52_ASO_minus_52_M	DE_Maf	up	1031	1224	193	1031	0
+52_ASO_minus_52_M	DE_Reln	down	575	575	0	575	0
+52_ASO_minus_52_M	DE_Reln	up	906	906	0	906	0
+52_ASO_minus_52_M	DE_Rreb1	down	541	541	0	541	0
+52_ASO_minus_52_M	DE_Rreb1	up	1809	1809	0	1809	0
+52_ASO_minus_52_M	DE_Sox5	down	454	454	0	454	0
+52_ASO_minus_52_M	DE_Sox5	up	1255	1255	0	1255	0
+52_ASO_minus_52_M	DE_Megfr11	down	0	0	0	0	0
+52_ASO_minus_52_M	DE_Megfr11	up	0	0	0	0	0
+52_ASO_minus_52_M	ME_Lmx1b	down	444	444	0	444	0
+52_ASO_minus_52_M	ME_Lmx1b	up	1107	1107	0	1107	0
+52_ASO_minus_52_M	VE_Lhx2	down	505	505	0	505	0
+52_ASO_minus_52_M	VE_Lhx2	up	943	943	0	943	0
+52_ASO_minus_52_M	DI_Rorb	down	921	615	-306	921	0
+52_ASO_minus_52_M	DI_Rorb	up	1092	1309	217	1092	0
+52_ASO_minus_52_M	DI_Adamts5	down	615	711	96	615	0
+52_ASO_minus_52_M	DI_Adamts5	up	1309	1414	105	1309	0
+52_ASO_minus_52_M	DI_Cdh3	down	711	549	-162	711	0
+52_ASO_minus_52_M	DI_Cdh3	up	1414	1701	287	1414	0
+52_ASO_minus_52_M	DI_Pdyn	down	628	628	0	628	0
+52_ASO_minus_52_M	DI_Pdyn	up	1109	1109	0	1109	0
+52_ASO_minus_52_M	DI_Npy	down	549	921	372	549	0
+52_ASO_minus_52_M	DI_Npy	up	1701	1092	-609	1701	0
+52_ASO_minus_52_M	MI_Gad2	down	531	3726	3195	531	0
+52_ASO_minus_52_M	MI_Gad2	up	1500	102	-1398	1500	0
+52_ASO_minus_52_M	VI_Slc6a5	down	3726	531	-3195	3726	0
+52_ASO_minus_52_M	VI_Slc6a5	up	102	1500	1398	102	0
+52_ASO_minus_52_M	AS1	down	1062	1062	0	1062	0
+52_ASO_minus_52_M	AS1	up	514	514	0	514	0
+52_ASO_minus_52_M	AS2	down	324	324	0	324	0
+52_ASO_minus_52_M	AS2	up	853	853	0	853	0
+52_ASO_minus_52_M	OPC	down	459	719	260	459	0
+52_ASO_minus_52_M	OPC	up	836	836	0	836	0
+52_ASO_minus_52_M	OL	down	300	401	101	300	0
+52_ASO_minus_52_M	OL	up	651	651	0	651	0
+52_ASO_minus_52_M	MG	down	375	375	0	375	0
+52_ASO_minus_52_M	MG	up	1058	1058	0	1058	0
+52_ASO_minus_52_M	MP	down	1114	1114	0	1114	0
+52_ASO_minus_52_M	MP	up	1398	1398	0	1398	0
+52_ASO_minus_52_M	T	down	1007	1007	0	1007	0
+52_ASO_minus_52_M	T	up	2097	2097	0	2097	0
+52_ASO_minus_52_M	MEN	down	1009	1009	0	1009	0
+52_ASO_minus_52_M	MEN	up	1807	1807	0	1807	0
+52_ASO_minus_52_M	EP	down	602	602	0	602	0
+52_ASO_minus_52_M	EP	up	2175	2175	0	2175	0
+52_ASO_minus_52_M	PER	down	2017	2017	0	2017	0
+52_ASO_minus_52_M	PER	up	2309	2309	0	2309	0
+52_ASO_minus_52_M	END	down	2403	2403	0	2403	0
+52_ASO_minus_52_M	END	up	443	443	0	443	0
