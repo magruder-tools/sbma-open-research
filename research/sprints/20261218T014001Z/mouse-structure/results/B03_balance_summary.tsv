@@ -1,0 +1,37 @@
+subset	effect	n	n_median_positive	median_of_type_medians	n_positive_95pct_or_more
+evaluable	observed_Y_U	26	26	0.2722073511	
+evaluable	observed_G_U	26	0	-0.3113780072	
+evaluable	cells_Y_U	26	26	0.1791764775	12
+evaluable	umi_Y_U	26	26	0.1868550167	25
+evaluable	cells_WT_age_U	26	23	0.1652208178	11
+evaluable	umi_WT_age_U	26	25	0.1499024587	25
+evaluable	cells_G_U	26	0	-0.259340927	0
+evaluable	umi_G_U	26	0	-0.1908601143	0
+evaluable	cells_Y_pair	26	9	-0.0924471267	1
+evaluable	umi_Y_pair	26	13	0.00258843695	8
+evaluable	cells_projection_U	26	7	-0.01553402166	1
+evaluable	umi_projection_U	26	17	0.005833637574	6
+evaluable	cells_M52_W52_U	26	15	0.008943857465	1
+evaluable	umi_M52_W52_U	26	17	0.01322846424	10
+evaluable	mock_unequal	26	26	0.2093319913	24
+evaluable	mock_M	26	26	0.1988108787	22
+evaluable	mock_W	26	26	0.2155892611	23
+evaluable	mock_equal	26	12	-0.0001315244815	0
+complete5	observed_Y_U	13	13	0.1876196248	
+complete5	observed_G_U	13	0	-0.2145147468	
+complete5	cells_Y_U	13	13	0.2091531176	12
+complete5	umi_Y_U	13	13	0.2014917381	13
+complete5	cells_WT_age_U	13	12	0.1839763397	10
+complete5	umi_WT_age_U	13	12	0.1871945536	12
+complete5	cells_G_U	13	0	-0.2807115543	0
+complete5	umi_G_U	13	0	-0.2213807457	0
+complete5	cells_Y_pair	13	5	-0.0356255717	1
+complete5	umi_Y_pair	13	10	0.03247062591	8
+complete5	cells_projection_U	13	5	-0.01239741591	1
+complete5	umi_projection_U	13	9	0.002898824341	4
+complete5	cells_M52_W52_U	13	9	0.02029063312	1
+complete5	umi_M52_W52_U	13	9	0.02617761954	9
+complete5	mock_unequal	13	13	0.1005390206	11
+complete5	mock_M	13	13	0.08814922839	10
+complete5	mock_W	13	13	0.1101392945	11
+complete5	mock_equal	13	9	0.001118321368	0

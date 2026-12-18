@@ -1,0 +1,17 @@
+metric	transform	balance	subset	n	positive_median	median_of_medians	positive_mean	median_of_means	positive_95pct	negative_95pct
+G	log_CPM	matched	evaluable	26	13	-0.0003738592107	12	-0.0007908628791	0	0
+G	log_CPM	matched	complete5	13	9	0.0003855960935	7	2.453241837e-05	0	0
+G	log_CPM	unequal	evaluable	26	0	-0.347682884	0	-0.3490528785	0	25
+G	log_CPM	unequal	complete5	13	0	-0.2141577364	0	-0.2154491351	0	13
+G	sqrt_cell	matched	evaluable	26	12	-0.0005471921509	12	-0.001289577755	0	0
+G	sqrt_cell	matched	complete5	13	7	0.0006801576533	6	-0.0002674577751	0	0
+G	sqrt_cell	unequal	evaluable	26	17	0.0009874032633	10	-0.001043678204	0	0
+G	sqrt_cell	unequal	complete5	13	9	0.0002852671146	6	-0.0007657623552	0	0
+Y	log_CPM	matched	evaluable	26	16	0.001112420053	13	0.000166806537	0	0
+Y	log_CPM	matched	complete5	13	8	0.0007468417648	7	0.0006496050635	0	0
+Y	log_CPM	unequal	evaluable	26	26	0.2022987147	26	0.204010157	24	0
+Y	log_CPM	unequal	complete5	13	13	0.09818611157	13	0.1007575168	11	0
+Y	sqrt_cell	matched	evaluable	26	12	-0.0004103232397	14	0.0003330681618	0	0
+Y	sqrt_cell	matched	complete5	13	7	0.001456454196	8	0.0004644373965	0	0
+Y	sqrt_cell	unequal	evaluable	26	15	0.000165083932	12	-2.21891861e-05	0	0
+Y	sqrt_cell	unequal	complete5	13	8	0.0001321336716	6	-4.56881462e-06	0	0

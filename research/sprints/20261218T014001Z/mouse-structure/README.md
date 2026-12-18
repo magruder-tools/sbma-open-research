@@ -4,6 +4,8 @@
 
 **The defensible finding is a survival and structural signal with unresolved motor benefit.** Even very unfavorable assignments of fibers and junctions to animals retain evidence of directional structural improvement among measured mice. The strength of mouse-level statistical evidence varies widely. Grip and survival data cannot be joined using the public records. The next discriminating measurement is force in the muscle undergoing histology, linked to individual survival, target engagement and baseline force.
 
+**Spinal expression.** [B03](B03.md) separates age resemblance, directional shifts and distance from healthy age-matched spinal tissue. [B04](B04.md) reconciles the underlying workbook. [Replay instructions](REPRODUCE.md).
+
 ## B01 | Survival, grip and animal linkage
 
 At 01:45, after the article but before the source sheets, a blinded investigator expected an individual grip table and gave a complete death-ranked analysis a 45% chance of being possible. It predicted a treated win fraction above 0.60 conditional on linkage. Linkage failed at 01:46. The independent assessment was frozen by 01:52, before sharing results. See B01a for what can still be learned.

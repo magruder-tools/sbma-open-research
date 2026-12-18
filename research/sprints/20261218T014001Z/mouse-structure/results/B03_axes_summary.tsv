@@ -1,0 +1,13 @@
+transform	features	subset	n	common_alignment_positive	common_alignment_positive_all_LOO	common_alignment_negative_all_LOO	excess_alignment_positive	excess_alignment_positive_all_LOO	excess_alignment_negative_all_LOO	disease_alignment_positive	disease_alignment_positive_all_LOO	disease_alignment_negative_all_LOO	excess_norm2_positive	excess_norm2_positive_all_LOO	excess_norm2_negative_all_LOO	disease_norm2_positive	disease_norm2_positive_all_LOO	disease_norm2_negative_all_LOO	gain_positive	gain_positive_all_LOO	gain_negative_all_LOO	common_alignment_split_eligible	common_alignment_positive_both_splits	excess_alignment_split_eligible	excess_alignment_positive_both_splits	disease_alignment_split_eligible	disease_alignment_positive_both_splits	gain_split_eligible	gain_positive_both_splits
+log_CPM	detected	evaluable	26	26	25	0	19	12	2	17	12	1	8	2	5	15	9	1	0	0	26	26	26	26	16	26	12	26	0
+log_CPM	detected	complete5	13	13	13	0	10	7	0	6	5	1	3	0	1	9	6	0	0	0	13	13	13	13	8	13	3	13	0
+log_CPM	half	evaluable	26	26	25	0	20	10	3	18	12	1	5	2	3	17	10	0	0	0	26	26	26	26	16	26	12	26	0
+log_CPM	half	complete5	13	13	13	0	11	6	0	6	5	1	2	0	0	9	6	0	0	0	13	13	13	13	7	13	2	13	0
+log_CPM	half_exclude_top20_mt_ribo	evaluable	26	26	25	0	20	10	2	18	11	1	5	2	3	17	10	0	0	0	26	26	26	26	16	26	12	26	0
+log_CPM	half_exclude_top20_mt_ribo	complete5	13	13	13	0	11	6	0	6	4	1	2	0	0	9	6	0	0	0	13	13	13	13	7	13	2	13	0
+sqrt_cell	detected	evaluable	26	26	23	0	21	19	3	23	18	1	21	8	0	22	10	0	0	0	26	26	23	26	20	26	17	26	0
+sqrt_cell	detected	complete5	13	13	12	0	12	12	0	13	11	0	12	6	0	12	6	0	0	0	13	13	12	13	12	13	10	13	0
+sqrt_cell	half	evaluable	26	26	23	0	22	19	3	23	18	1	21	8	0	22	10	0	0	0	26	26	23	26	20	26	17	26	0
+sqrt_cell	half	complete5	13	13	12	0	12	12	0	13	11	0	12	6	0	12	6	0	0	0	13	13	12	13	12	13	10	13	0
+sqrt_cell	half_exclude_top20_mt_ribo	evaluable	26	26	23	0	20	18	3	23	10	1	14	4	0	21	4	0	0	0	26	26	25	26	18	26	8	26	0
+sqrt_cell	half_exclude_top20_mt_ribo	complete5	13	13	12	0	12	12	0	13	7	0	8	3	0	11	1	0	0	0	13	13	12	13	11	13	4	13	0

@@ -1,0 +1,13 @@
+transform	features	subset	n	Y_pair_positive	Y_U_positive	WT_age_U_positive	G_U_positive	common_alignment_positive	excess_alignment_positive	disease_alignment_positive	disease_norm2_positive
+detection500	detected	evaluable	26	13	26	22	0	25	22	23	19
+detection500	detected	complete5	13	11	13	12	0	12	13	13	12
+detection500	half_exclude_top20_mt_ribo	evaluable	26	13	26	22	0	25	23	23	20
+detection500	half_exclude_top20_mt_ribo	complete5	13	11	13	12	0	12	13	13	12
+linear_CPM_cell	detected	evaluable	26	20	22	6	14	7	24	23	22
+linear_CPM_cell	detected	complete5	13	12	12	2	7	3	13	13	12
+linear_CPM_cell	half_exclude_top20_mt_ribo	evaluable	26	15	26	21	0	24	23	21	16
+linear_CPM_cell	half_exclude_top20_mt_ribo	complete5	13	12	13	12	0	12	13	13	8
+sqrt_cell	detected	evaluable	26	14	26	23	0	26	21	23	22
+sqrt_cell	detected	complete5	13	12	13	12	0	13	12	13	12
+sqrt_cell	half_exclude_top20_mt_ribo	evaluable	26	14	26	23	0	26	20	23	21
+sqrt_cell	half_exclude_top20_mt_ribo	complete5	13	12	13	12	0	13	12	13	11
