@@ -1,0 +1,17 @@
+edition,tissue,tolerance,x_possible,y_possible,x_pass,y_pass,both
+pdf,muscle,0.0005,560,120,9,2,2
+pdf,muscle,0.002,560,120,31,6,4
+pdf,muscle,0.005,560,120,85,10,14
+pdf,muscle,0.01,560,120,159,16,44
+pdf,skin,0.0005,9,1,1,1,1
+pdf,skin,0.002,9,1,1,1,1
+pdf,skin,0.005,9,1,1,1,1
+pdf,skin,0.01,9,1,4,1,1
+pmc,muscle,0.0005,560,120,9,2,2
+pmc,muscle,0.002,560,120,31,6,4
+pmc,muscle,0.005,560,120,85,10,14
+pmc,muscle,0.01,560,120,159,16,44
+pmc,skin,0.0005,9,1,1,1,1
+pmc,skin,0.002,9,1,1,1,1
+pmc,skin,0.005,9,1,1,1,1
+pmc,skin,0.01,9,1,4,1,1
