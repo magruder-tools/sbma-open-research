@@ -53,3 +53,5 @@ python -B pairs.py results check.svg
 ```
 
 [Training, markers and all 21 panel comparisons](strains.py) · [Exon and rank checks](exons.py) · [Chart](pairs.py). Marker and panel files use BALB/c minus C57BL/6 for the cross-strain contrasts. The chart reverses that sign. Exon and rank outputs use C57BL/6 minus BALB/c. The local overlap formula independently reproduces both transcript summaries in each of 12 tracks to within .00001. No raw tracks are redistributed.
+
+**20:12 UTC update, P63n.** [Direct read checks](raw.md) support the right-side RNA difference. The sequencing identifiers are completely confounded with the strain labels in all 4.8 million sampled records. Do not interpret the plot as a strain effect.
