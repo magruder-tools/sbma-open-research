@@ -1,0 +1,66 @@
+{
+  "sra.exon_sums.SRP196460.M023.gz": [
+    "https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/exon_sums/60/SRP196460/sra.exon_sums.SRP196460.M023.gz",
+    "002c20c45d568ed3813c1d796099d750beecd2f531f219112d280b7a016462f7"
+  ],
+  "sra.exon_sums.SRP219834.M023.gz": [
+    "https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/exon_sums/34/SRP219834/sra.exon_sums.SRP219834.M023.gz",
+    "aea3dad01f546ddcf13bc213b30b30cc6dda37dcebe737329f7f45717ddf5c5b"
+  ],
+  "sra.junctions.SRP196460.ALL.ID.gz": [
+    "https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/60/SRP196460/sra.junctions.SRP196460.ALL.ID.gz",
+    "6fc6dd06fb6a78733cfd614a404f5b8de7e18e160c191158741635db220bde5b"
+  ],
+  "sra.junctions.SRP196460.ALL.MM.gz": [
+    "https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/60/SRP196460/sra.junctions.SRP196460.ALL.MM.gz",
+    "d0588051d90616c528a595f42eeff7859259017b5655cc6665f42b1e7d5d0a71"
+  ],
+  "sra.junctions.SRP196460.ALL.RR.gz": [
+    "https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/60/SRP196460/sra.junctions.SRP196460.ALL.RR.gz",
+    "de0835829280a436917129f3386f3399c27f2e20fdf4c2d0ba47d018152ac435"
+  ],
+  "sra.junctions.SRP219834.ALL.ID.gz": [
+    "https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/34/SRP219834/sra.junctions.SRP219834.ALL.ID.gz",
+    "1be91dd173c8b817ad5271138ff7c2fa5c09e9a70ed9bc66b7037ffba37f3271"
+  ],
+  "sra.junctions.SRP219834.ALL.MM.gz": [
+    "https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/34/SRP219834/sra.junctions.SRP219834.ALL.MM.gz",
+    "6a4ccd12fb6879a41f79a56eb2c4986d72e2131e2dc724ba9d2c96c4043bca3a"
+  ],
+  "sra.junctions.SRP219834.ALL.RR.gz": [
+    "https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/junctions/34/SRP219834/sra.junctions.SRP219834.ALL.RR.gz",
+    "e56dec49c403751458b99d2c02f25b0bd09480f97aa48ade1f93946780812ffe"
+  ],
+  "mouse.exon_sums.M023.gtf.gz": [
+    "https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/annotations/exon_sums/mouse.exon_sums.M023.gtf.gz",
+    "1309e9ee3f862dba16a097291e0cad086ebf7bc7e2a6a028f9b7bc072b92bf97"
+  ],
+  "refprot.fa": [
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=NP_001171408.1,NP_001171410.1,NP_001171413.1,NP_034229.1&rettype=fasta&retmode=text",
+    "8fe30bfc449ad46486a6552027b3c732970ed80404c584ed6469822ddfd923f8"
+  ],
+  "refdna.fa": [
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_010099.2,NM_001177940.1,NM_001177941.1,NM_001177942.1,NM_001177943.1,NM_001177944.1,NM_001177937.1,NM_001177938.1,NM_001177939.1&rettype=fasta&retmode=text",
+    "1cefa41ef6ce8338345a41b196fb45e838a49852ac0b4bfed8e4f0e9a9c3da01"
+  ],
+  "O54693.fasta": [
+    "https://rest.uniprot.org/uniprotkb/O54693.fasta",
+    "73e94fadbc9f850daf91280a4ee7dcbdeaf6f4fe86b5113fc35b65cd14a8d0ca"
+  ],
+  "O54693-2.fasta": [
+    "https://rest.uniprot.org/uniprotkb/O54693-2.fasta",
+    "eccc6ccfccdb103ae8e738d9815b94ed629ea309b4af75c9084275239e6c47a2"
+  ],
+  "O54693-3.fasta": [
+    "https://rest.uniprot.org/uniprotkb/O54693-3.fasta",
+    "53aa571399bbc6db6c2b49f7390b6d9e279a92c26cf1dff88257282e028190c2"
+  ],
+  "Eda.json": [
+    "https://rest.ensembl.org/lookup/symbol/mus_musculus/Eda?expand=1;content-type=application/json",
+    "fc8fb746d1770e6fb37d3a077e86a9bbc198db013cd32d180a2a3d228abaeb67"
+  ],
+  "O54693.json": [
+    "https://rest.uniprot.org/uniprotkb/O54693.json",
+    "a5ebdb8546a5bac0c716d3f1e58532295df37ca3ac09f1027eb477af9853c71f"
+  ]
+}
