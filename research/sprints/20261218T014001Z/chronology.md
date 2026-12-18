@@ -206,6 +206,8 @@
 
 - [Can multiplying two hormones fix the timing problem?](endocrine/time/) · H04a–f · Failed held-out survey prediction and paired-time check
 
+- [When binding protein shifts the reference](endocrine/binding/) · H03a–h · Survey timing, failed magnitude predictions and [free testosterone bounds](endocrine/binding/limits/)
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

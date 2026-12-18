@@ -43,3 +43,5 @@ Use Python 3.10+, NumPy, pandas 2.2.3 and SciPy. Keep the sibling [T19 code](../
 [H07](bounds/) gives sharp conditional bounds on the missing local control count.
 
 [H04](time/) tests whether a later visit changes how these contrasts look.
+
+[H03](binding/) asks how much of the testosterone contrast changes when the binding protein is also matched.

@@ -1,0 +1,6 @@
+survey,manual,sha256,pdf_reagent_page,pdf_accuracy_page
+H,https://wwwn.cdc.gov/nchs/data/nhanes/public/2013/labmethods/TST_H_MET_Sex_Hormone_Binding_Globulin.pdf,0b615844aa63e2d48673251013f9ca3c1cb6e4d88d24fc0216bc6661b440e385,7,16
+I,https://wwwn.cdc.gov/nchs/data/nhanes/public/2015/labmethods/TST_I_MET_SHBG.pdf,5b6022f72390d72d5c6ff5e5d0a022b9c5e8325914ffff0661dc16ee28df1bf4,7,16
+P 2019,https://wwwn.cdc.gov/nchs/data/nhanes/public/2019/labmethods/TST-K-R-SHBG-MET-508.pdf,95d2d3f05e3e2b18e7e78ceb2b9a52ed854e157224b0903429ca38746dc33218,5,14
+P 2017,https://wwwn.cdc.gov/nchs/data/nhanes/public/2017/labmethods/SSTST-J-MET-SHBG-508.pdf,7acf08cbb3ec97f1ffa6bdc908dfa758ad4fecbc40df3b4cc9db3454dabc8aec,6,16
+L,https://wwwn.cdc.gov/nchs/data/nhanes/public/2021/labmethods/TST-L-MET-508-SHBG.pdf,ba21df09dc45abf9fce335ee01868c9d72634aea5aaedab3655b7132ecda08fb,6,16
