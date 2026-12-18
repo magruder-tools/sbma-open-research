@@ -1,0 +1,6 @@
+group,n,alst_5pct,alst_median,smi_5pct,smi_median,pct_smi_le_5_71,pct_smi_le_7_88,sbma_profile_in_hull,control_profile_in_hull,near_sbma_profile,near_control_profile
+pooled,2418,19.65886,26.16685,6.8801037,8.6703046,,23.159636,True,True,<10,97
+earlier,1343,19.92906,26.1799,6.8422764,8.6228686,,24.422934,False,True,<10,56
+later,1075,19.29987,26.1169,6.9143882,8.7464479,,21.581395,True,True,<10,41
+non_Hispanic_Asian,423,17.47121,22.9741,6.581141,7.9874519,,44.444444,True,True,<10,24
+age_50_59,1190,19.38281,25.65695,6.7467643,8.5771983,,25.546218,True,True,<10,97

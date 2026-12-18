@@ -1,0 +1,7 @@
+regional_axis,parameter,weighted_value,linearized_SE,design_df,lo95,hi95
+spine,raw_leg_vs_neck,0.72934718,0.030657701,30,0.66042175,0.78608493
+spine,leg_difference_vs_neck_difference,0.50047,0.044046556,30,0.4052525,0.5849459
+spine,raw_correlation_minus_difference_correlation,0.22887718,0.039576248,30,0.1480517,0.30970266
+spine_area,raw_leg_vs_neck,0.72934718,0.030657701,30,0.66042175,0.78608493
+spine_area,leg_difference_vs_neck_difference,0.41591193,0.050550419,30,0.30761342,0.51357249
+spine_area,raw_correlation_minus_difference_correlation,0.31343525,0.044623015,30,0.22230289,0.4045676

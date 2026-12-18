@@ -1,0 +1,3 @@
+site,SBMA_sd_ratio_lo,SBMA_sd_ratio_hi,control_sd_ratio_lo,control_sd_ratio_hi,SBMA_range_ratio_lo,SBMA_range_ratio_hi
+lumbar,0.1335740072,0.1418181818,0.2146596859,0.2275132275,0.09117647059,0.09696969697
+femur,0.1845493562,0.1948051948,0.2551724138,0.2727272727,0.2529928172,0.2753858652

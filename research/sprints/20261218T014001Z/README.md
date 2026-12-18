@@ -10,6 +10,7 @@
 |---|---|---|
 | Which targets belong on a muscle rescue list? | Pause use of one 674-gene list until the sample map is verified. Strain markers in the RNA provide separate evidence of a mismatch. | [M05](muscle/M05.md) · [M06](muscle/M06.md) · [Read audit](archive-check/) · [X10–11](strain/) · [X01](comparator/cells.md) · [X02–04](comparator/robustness.md) · [M08](muscle/M08.md) · [LSD1 test](lsd-transfer/) |
 | Could a urine marker help distinguish SBMA from ALS? | A Japanese report shows an AUC of 0.976. Check the groups, creatinine denominator and performance in new referrals. | [P25 and P42–45](titin/) · [U01](titin/denominator.md) |
+| What should a fall diary and a bone study collect? | Distinguish recovery from falling during the same activity. Pair regional and central DXA measurements before transport. | [B08a](falls/) · [B08b](bone/) |
 | What does someone notice when eating? | Even among men with visible residue, piecemeal swallowing was more common with eating difficulty. Separate effort, residue and airway findings. | [W13](bulbar/patterns.md) · [Replication limits](bulbar/count.md) |
 | What might a shorter scale miss? | Small changes noticed by patients can appear only on the full scale. Marked changes show a different pattern. | [W12](bulbar/anchors.md) · [W07](bulbar/challenge.md) |
 | Can previous trials supply expected change? | Two Japanese placebo groups differed in both gains and losses. A similar proportion crossing a threshold can obscure this. | [T04](T04/) · [T05](T05/) · [T07](T07/) |
