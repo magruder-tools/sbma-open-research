@@ -1,0 +1,32 @@
+n20 t-approx max printed p mismatch 0.001651 smallest reported p 0.01
+3 mL minimax raw residual on 8 scales 0.11494
+  ALS bulbar count partial abs lower after F, S separately 0.164483 0.161066
+  SBMA bulbar count partial abs lower after F, S separately 0.068428 0.077594
+  SWAL count partial abs lower after F, S separately 0.0 0.0
+  SDQ count partial abs lower after F, S separately 0.0 0.0
+  oral count partial abs lower after F, S separately 0.0 0.0
+  pharyngeal count partial abs lower after F, S separately 0.0 0.0
+ count vs oral after F and P, or S and P 0.0 0.0
+3 mL x3 mean minimax raw residual on 8 scales 0.070087
+  ALS bulbar count partial abs lower after F, S separately 0.331497 0.391705
+  SBMA bulbar count partial abs lower after F, S separately 0.245831 0.311448
+  SWAL count partial abs lower after F, S separately 0.0 0.0
+  SDQ count partial abs lower after F, S separately 0.0 0.0
+  oral count partial abs lower after F, S separately 0.0 0.0
+  pharyngeal count partial abs lower after F, S separately 0.0 0.0
+ count vs oral after F and P, or S and P 0.0 0.0
+10 mL minimax raw residual on 8 scales 0.11344
+  ALS bulbar count partial abs lower after F, S separately 0.399693 0.44637
+  SBMA bulbar count partial abs lower after F, S separately 0.263034 0.356827
+  SWAL count partial abs lower after F, S separately 0.308076 0.408757
+  SDQ count partial abs lower after F, S separately 0.037496 0.311146
+  oral count partial abs lower after F, S separately 0.31127 0.401486
+  pharyngeal count partial abs lower after F, S separately 0.0 0.306857
+ count vs oral after F and P, or S and P 0.28678 0.269568
+10mL max abs partial lower, ALS bulbar or SWAL after F and S 0.118773
+ conditional on 0<=corr(F,S)<=.70 0.281564
+10mL count vs oral after F and P, print centers 0.288604
+10mL first vs pharyngeal after C and O with 0<=corr(C,F)<=.85 0.192337
+10mL PSD witness, first vs pharyngeal after C,O if CF=-.70 OP=.99 -0.115151
+SDQ raw components correlation if additive 0.74519 0.67627 0.81743
+count vs oral after F,P, extra coefficient perturbation [(0.001, 0.284941), (0.005, 0.0), (0.01, 0.0), (0.02, 0.0), (0.05, 0.0)]

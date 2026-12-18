@@ -1,0 +1,27 @@
+end active min drops, without F flag, without S flag, without both flags 21 12 12 3
+end placebo min drops, without F flag, without S flag, without both flags 21 11 10 0
+week48 active min drops, without F flag, without S flag, without both flags 20 10 11 1
+week48 placebo min drops, without F flag, without S flag, without both flags 21 11 10 0
+week24 active min drops, without F flag, without S flag, without both flags 21 10 8 0
+week24 placebo min drops, without F flag, without S flag, without both flags 21 12 10 1
+end active minimum from signs F improves + Q drops or F improves + SDQ rises: 0 0
+end placebo minimum from signs F improves + Q drops or F improves + SDQ rises: 0 0
+active end if Q at or below lower quartile −7, min without F flag 1
+end critical values 1.645 1.645 interaction z -1.3934
+  FAS mix w, change, SE, illustrative normal 95% range 0.1923 -1.9277 1.2844 -4.4451 0.5897
+  precision w, change, SE, illustrative normal 95% range 0.2752 -2.2542 1.2628 -4.7293 0.2209
+end critical values 1.664 1.734 interaction z -1.4517
+  FAS mix w, change, SE, illustrative normal 95% range 0.1923 -1.9277 1.2632 -4.4035 0.5481
+  precision w, change, SE, illustrative normal 95% range 0.2919 -2.3202 1.2339 -4.7386 0.0983
+end critical values 1.663 1.86 interaction z -1.5238
+  FAS mix w, change, SE, illustrative normal 95% range 0.1923 -1.9277 1.2538 -4.3851 0.5298
+  precision w, change, SE, illustrative normal 95% range 0.322 -2.4387 1.2081 -4.8066 -0.0708
+week48 critical values 1.645 1.645 interaction z -1.0215
+  FAS mix w, change, SE, illustrative normal 95% range 0.1923 -1.9646 1.2715 -4.4568 0.5276
+  precision w, change, SE, illustrative normal 95% range 0.2946 -2.249 1.2407 -4.6807 0.1827
+week48 critical values 1.664 1.734 interaction z -1.0634
+  FAS mix w, change, SE, illustrative normal 95% range 0.1923 -1.9646 1.251 -4.4167 0.4874
+  precision w, change, SE, illustrative normal 95% range 0.312 -2.2974 1.2113 -4.6715 0.0766
+week48 critical values 1.663 1.86 interaction z -1.1145
+  FAS mix w, change, SE, illustrative normal 95% range 0.1923 -1.9646 1.2426 -4.4001 0.4709
+  precision w, change, SE, illustrative normal 95% range 0.3432 -2.384 1.1842 -4.7051 -0.0629

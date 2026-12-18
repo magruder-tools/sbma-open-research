@@ -1,0 +1,22 @@
+06DB A completing all baselines 6.622 11.641
+06DB P completing all baselines 9.571 13.631
+11DB small A P both 3.07 2.52 2.79
+11DB three A P both 3.31 2.62 2.97
+11DB 10 mL A P both 2.79 2.32 2.55
+first below 50%, means 06/11 and 06 minus 11, allowing rounding 9.1157 9.1257 8.468 9.0527 0.063 0.6577
+sensitivity if all five allowed up to 75.05 7.9616
+06 raw contrast from rounded rows -5.2618
+ first standardized to 06 change, SE, rough interval (-4.4024, 2.5, -9.3023, 0.4975)
+ first standardized to 11 change, SE, rough interval (-3.9486, 1.9043, -7.681, -0.2161)
+ first standardized to both change, SE, rough interval (-4.2664, 2.2884, -8.7517, 0.2188)
+11 raw contrast from rounded rows -1.46
+ first standardized to 06 change, SE, rough interval (-3.4401, 4.358, -11.9818, 5.1017)
+ first standardized to 11 change, SE, rough interval (-1.7899, 2.785, -7.2486, 3.6688)
+ first standardized to both change, SE, rough interval (-2.9456, 3.8565, -10.5043, 4.6131)
+11 sequence implied by pooled data, A P A-P -1.3144 -0.9029 -0.4115
+06 standardized gaps, placebo rho upper 2.358814 2.005231 0.949553
+06 F-S, SE floor, with extrema, 1.96 x latter, largest nominal |z| -2.05 1.20734 1.27886 2.50656 1.61082
+11 F-S, SE floor, with extrema, 1.96 x latter, largest nominal |z| -1.05 1.00523 1.00523 1.97025 1.05448
+both standardized gaps, placebo rho upper 2.741911 1.82112 0.960458
+both F-S, SE floor, with extrema, 1.96 x latter, largest nominal |z| -1.76 0.87566 0.92602 1.815 1.91141
+trial-weighted difference, SE floor, upper |z| if independent trials -1.75036 0.94495 1.86291

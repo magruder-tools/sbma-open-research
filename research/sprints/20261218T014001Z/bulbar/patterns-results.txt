@@ -1,0 +1,36 @@
+vallecular original Pearson chi-square p A, B 1.058284362046143e-07 0.06386443719622731
+full - healthy RD, Newcombe 95%, two-sided Fisher p 0.3418998 0.1608168 0.4944427 0.0003874
+lower - healthy RD, Newcombe 95%, two-sided Fisher p 0.4716981 0.2999481 0.6071156 3e-07
+lower - full RD, Newcombe 95%, two-sided Fisher p 0.1297983 -0.0097947 0.2633937 0.0753583
+piecemeal original Pearson chi-square p A, B 0.025396457911283546 2.0055763565677836e-05
+full - healthy RD, Newcombe 95%, two-sided Fisher p -0.0087833 -0.1763643 0.1571118 1.0
+lower - healthy RD, Newcombe 95%, two-sided Fisher p 0.3962264 0.207455 0.5471283 8.48e-05
+lower - full RD, Newcombe 95%, two-sided Fisher p 0.4050098 0.2207469 0.5521551 2.54e-05
+V full vs healthy, arbitrary 42/120 comparisons 0.016271 0.046489
+V, full vs healthy ±1 in each toward null, Fisher p 0.0016544
+V, hypothetical 53 matched pairs, largest p 0.0137182
+V excess expected counts using observed control rate (full, lower) 19.83019 25.0
+Q excess expected counts using observed control rate (full, lower) -0.50943 21.0
+healthy V without Q possible n and proportion 7 23 0.13208 0.43396 V vs Q max exact paired p 0.33678364
+full V without Q possible n and proportion 28 41 0.48276 0.7069 V vs Q max exact paired p 0.00017513
+lower V without Q possible n and proportion 11 16 0.20755 0.30189 V vs Q max exact paired p 0.0266037
+Difference of paired V-Q margins full minus healthy, SE upper 0.350683 0.161433
+smallest RD V without Q vs lower and Fisher p at this RD 0.180872 0.055806
+smallest RD V without Q vs healthy and Fisher p at this RD 0.048796 0.703642
+±1 per bar, full lower vs healthy/lower upper 0.448276 0.45283 0.320755
+bulbar ceiling range 33 43
+max non-ceiling by sum of d(4-d)/3 25.9975
+bulbar ceiling size, minimum V count, minimum share 33 20 0.606061
+bulbar ceiling size, minimum V count, minimum share 41 28 0.682927
+gap 0.3419 necessary odds ratio per decade 6.90369
+gap 0.305791 necessary odds ratio per decade 6.21172
+decade OR 2 absolute expected difference upper 0.045117
+decade OR 3 absolute expected difference upper 0.111732
+decade OR 5 absolute expected difference upper 0.237923
+V positive overlap range lower item then full (Tokyo symptomatic then other), RD range, union limits nominal 95%, max Fisher p 32 37 4 17 0.2888889 0.6819444 0.0857893 0.7920582 0.0069974
+no Table 4 penetration overlap range lower item then full (Tokyo symptomatic then other), RD range, union limits nominal 95%, max Fisher p 27 37 0 17 0.1920095 0.8604651 -0.0227362 0.9344428 0.1203267
+Tokyo broad phases overlap range lower item then full (Tokyo symptomatic then other), RD range, union limits nominal 95%, max Fisher p 11 13 0 0 0.44 0.52 0.0129065 0.6996871 0.06582
+V-positive comparison ±1 per bar, minimum RD, max p 0.229207 0.036468
+V among those without Q, full vs healthy min RD max p 0.061305 0.637497
+Tokyo without difficulty, pharyngeal only proportions 0.545455 0.545455
+Tokyo with difficulty, pharyngeal only proportions 0.444444 0.518519

@@ -1,0 +1,16 @@
+Q vs item, V vs item 0.4047465 0.1758908
+covariate, marginal correlation, guaranteed Q incremental R^2 and positive partial
+age [0.236038, 0.2473892] 0.1026183 0.3306178
+duration [0.0313212, 0.0443787] 0.1618503 0.4027029
+onset [0.1863515, 0.1961197] 0.1253568 0.3610696
+V [0.1758908] 0.1328821 0.3703032
+age + duration if age=duration+onset, correlation bounds, R^2 upper, certificates 0.1777319 0.2184091 0.061743 0.1020767 0.3298393
+age + V if age-V between -0.4 0.9 0.1511307 0.012689 0.1222625
+age + V if age-V between 0 0.85 0.092139 0.0716807 0.2809904
+age + V if age-V between -0.6 0.9 0.225555 0 0.0
+ALS total except swallowing, any d |r| upper, certificates 0.4027194 0.0016368 0.0442
+if integer scores 0.3969843 0.0062232 0.0859503
+±1 Q count per group toward null 0.3686607 0 0.0
+nonbulbar total alone |r| upper by triangle 0.4421447
+unmodified total includes eating item, |r| upper 0.4972477
+bulbar except swallowing |r| upper by mean gap and full group SD 0.9057818

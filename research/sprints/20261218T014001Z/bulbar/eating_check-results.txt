@@ -1,0 +1,4 @@
+step 1.0 pooled True total moment pairs, Table 3 P, both 39 10 0 lowest Table 2 P given Table 3 0.00395428 minimum group rate gap given both -
+step 1.0 pooled False total moment pairs, Table 3 P, both 39 13 12 lowest Table 2 P given Table 3 0.00026857 minimum group rate gap given both 0.316526
+step 0.5 pooled True total moment pairs, Table 3 P, both 3774 1123 0 lowest Table 2 P given Table 3 0.0027303 minimum group rate gap given both -
+step 0.5 pooled False total moment pairs, Table 3 P, both 3774 1358 1349 lowest Table 2 P given Table 3 0.00016423 minimum group rate gap given both 0.123617

@@ -1,0 +1,3 @@
+F marginal histogram with half in selected direction passes checks
+SWAL-QOL marginal histogram with half in selected direction passes checks
+SDQ marginal histogram with half in selected direction passes checks

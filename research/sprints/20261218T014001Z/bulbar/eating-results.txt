@@ -1,0 +1,38 @@
+count point biserial from centers and range 0.337662 0.258943 0.420206
+first point biserial from centers and range 0.173906 0.170767 0.177057
+  count incremental R^2 lower, partial lower 0.035702 0.191984
+oral point biserial from centers and range 0.296569 0.284086 0.309163
+  count incremental R^2 lower, partial lower 0 0.0
+PAS point biserial from centers and range -0.12339 -0.194855 -0.058483
+  count incremental R^2 lower, partial lower 0.029083 0.17387
+age point biserial from centers and range 0.241698 0.236038 0.247389
+  count incremental R^2 lower, partial lower 0.00585 0.078939
+ F-age corr -0.2 age and F R^2 upper 0.114658 count incremental R^2 lower 0
+ F-age corr 0 age and F R^2 upper 0.092551 count incremental R^2 lower 0
+ F-age corr 0.1 age and F R^2 upper 0.084637 count incremental R^2 lower 0
+ F-age corr 0.25 age and F R^2 upper 0.07536 count incremental R^2 lower 0
+ F-age corr 0.4 age and F R^2 upper 0.068463 count incremental R^2 lower 0
+ F-age corr 0.5 age and F R^2 upper 0.064998 count incremental R^2 lower 0.002053
+ F-age corr 0.6 age and F R^2 upper 0.062482 count incremental R^2 lower 0.00457
+grid 1.0 valid aggregate moment combinations 39 corr (0.284764, 0.360768)
+  lower item (0.45283, 0.584906)
+  full item (0.086207, 0.172414)
+  rate gap (0.280416, 0.498699)
+  controls 0.150943 0.245283
+  lower item minus controls, full item minus controls (0.207547, 0.433962) (-0.159076, 0.02147)
+  deleting up to 0 mean and proportion gaps lower 0.437866 0.280416
+  deleting up to 5 mean and proportion gaps lower 0.216954 0.22342
+  deleting up to 10 mean and proportion gaps lower 0.107458 0.153168
+  deleting up to 15 mean and proportion gaps lower -0.004537 0.064428
+  deleting up to 20 mean and proportion gaps lower -0.120167 -0.051202
+grid 0.5 valid aggregate moment combinations 3774 corr (0.271986, 0.377176)
+  lower item (0.415094, 0.981132)
+  full item (0.086207, 0.327586)
+  rate gap (0.121991, 0.894925)
+  controls 0.150943 0.358491
+  lower item minus controls, full item minus controls (0.056604, 0.830189) (-0.272284, 0.176643)
+C>=2 caps by mean and by quadratic majorant 14.5 12.3775
+required penetration labels among C<2 5 7
+F square sum upper, required for at least eight F>=50 23651.9875 23937.2972
+integer C if at most ten >1, minimum K at C=1, also F<50 9 2
+Figure 1, at least n K without qualitative Q 2

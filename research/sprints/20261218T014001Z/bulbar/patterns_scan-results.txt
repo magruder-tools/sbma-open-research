@@ -1,0 +1,26 @@
+vallecular open A, open B, solid B pixels (195, 347, 405) derived [23, 45, 48]
+  possible with ±3 pixels [[23], [45], [48]]
+  solid A pixels, implied by solid+open B 377 375.351
+piecemeal open A, open B, solid B pixels (136, 132, 312) derived [16, 17, 37]
+  possible with ±3 pixels [[16], [17], [37]]
+  solid A pixels, implied by solid+open B 219 217.946
+maximum pixel mismatch, 42 input widths and 14 upper totals 1.0943 2.2793
+unique readings within ±3 pixels 42
+28/28 printed Pearson p comparisons compatible
+full item vs healthy Fisher, sorted smallest three
+[(0.0003874, 'vallecular'), (0.0029844, 'backward'), (0.0044748, 'airway tip')]
+182 pairs. Full minimum, healthy and lower maxima
+vallecular piecemeal 28 23 16
+vallecular epiglottic 30 23 22
+vallecular nasal 30 23 25
+vallecular tongue movement 35 23 29
+Fixed signs among 182 conditional comparisons, RD limits and largest p
+vallecular pyriform 0.03056 0.42361 0.8366996
+vallecular piecemeal 0.28889 0.68194 0.0069974
+vallecular epiglottic 0.20833 0.60139 0.0599921
+vallecular tongue residue 0.05972 0.45278 0.6735943
+vallecular nasal 0.14583 0.53889 0.2056786
+vallecular tongue movement 0.17361 0.5 0.0786069
+vallecular pharyngeal 0.04722 0.39583 0.6463389
+vallecular coating 0.00833 0.3125 1.0
+vallecular rolling 0.11806 0.33333 0.17252

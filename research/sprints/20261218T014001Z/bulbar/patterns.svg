@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="545" viewBox="0 0 1020 545" role="img" aria-labelledby="title detail">
+<title id="title">Two signs on swallowing films by swallowing item score</title>
+<desc id="detail">Participants with SBMA scoring four had more frequent vallecular residue than controls and similar frequency of piecemeal swallowing. Ranges show how many had the first finding without the second, allowing all possible overlap.</desc>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="41" font-size="27" font-weight="700" text-anchor="start" fill="#162941">Swallowing films by ALSFRS-R swallowing score</text>
+<text x="32" y="70" font-size="17" font-weight="400" text-anchor="start" fill="#43556B">Each point shows the share of participants with that finding on a qualitative review.</text>
+<circle cx="40" cy="105" r="6" fill="#07578A"/>
+<text x="54" y="111" font-size="16" font-weight="700" text-anchor="start" fill="#07578A">Vallecular residue</text>
+<circle cx="252" cy="105" r="6" fill="#A43F0D"/>
+<text x="266" y="111" font-size="16" font-weight="700" text-anchor="start" fill="#A43F0D">Piecemeal swallowing</text>
+<line x1="510" y1="105" x2="545" y2="105" stroke="#087061" stroke-width="6"/>
+<text x="558" y="111" font-size="16" font-weight="700" text-anchor="start" fill="#087061">First finding without second, possible range</text>
+<rect x="28" y="160" width="960" height="94" rx="7" fill="#F7F9FB"/>
+<rect x="28" y="265" width="960" height="94" rx="7" fill="#F0F7F8"/>
+<rect x="28" y="370" width="960" height="94" rx="7" fill="#F7F9FB"/>
+<line x1="270.0" y1="156" x2="270.0" y2="465" stroke="#D1DBE5" stroke-width="1"/>
+<text x="270.0" y="148" font-size="14" font-weight="400" text-anchor="middle" fill="#43556B">0%</text>
+<line x1="390.0" y1="156" x2="390.0" y2="465" stroke="#D1DBE5" stroke-width="1"/>
+<text x="390.0" y="148" font-size="14" font-weight="400" text-anchor="middle" fill="#43556B">20%</text>
+<line x1="510.0" y1="156" x2="510.0" y2="465" stroke="#D1DBE5" stroke-width="1"/>
+<text x="510.0" y="148" font-size="14" font-weight="400" text-anchor="middle" fill="#43556B">40%</text>
+<line x1="630.0" y1="156" x2="630.0" y2="465" stroke="#D1DBE5" stroke-width="1"/>
+<text x="630.0" y="148" font-size="14" font-weight="400" text-anchor="middle" fill="#43556B">60%</text>
+<line x1="750.0" y1="156" x2="750.0" y2="465" stroke="#D1DBE5" stroke-width="1"/>
+<text x="750.0" y="148" font-size="14" font-weight="400" text-anchor="middle" fill="#43556B">80%</text>
+<line x1="870.0" y1="156" x2="870.0" y2="465" stroke="#D1DBE5" stroke-width="1"/>
+<text x="870.0" y="148" font-size="14" font-weight="400" text-anchor="middle" fill="#43556B">100%</text>
+<text x="42" y="200" font-size="17" font-weight="700" text-anchor="start" fill="#162941">Healthy controls</text>
+<text x="42" y="224" font-size="15" font-weight="400" text-anchor="start" fill="#43556B">53 men</text>
+<circle cx="530.377358490566" cy="181" r="6" fill="#07578A"/>
+<text x="543.377358490566" y="186" font-size="15" font-weight="700" text-anchor="start" fill="#07578A">23/53   43.4%</text>
+<circle cx="451.1320754716981" cy="207" r="6" fill="#A43F0D"/>
+<text x="464.1320754716981" y="212" font-size="15" font-weight="700" text-anchor="start" fill="#A43F0D">16/53   30.2%</text>
+<line x1="349.2452830188679" y1="234" x2="530.377358490566" y2="234" stroke="#087061" stroke-width="5"/>
+<line x1="349.2452830188679" y1="226" x2="349.2452830188679" y2="242" stroke="#087061" stroke-width="3"/>
+<line x1="530.377358490566" y1="226" x2="530.377358490566" y2="242" stroke="#087061" stroke-width="3"/>
+<text x="545.377358490566" y="239" font-size="15" font-weight="700" text-anchor="start" fill="#087061">13.2–43.4%</text>
+<text x="42" y="305" font-size="17" font-weight="700" text-anchor="start" fill="#162941">SBMA, score 4</text>
+<text x="42" y="329" font-size="15" font-weight="400" text-anchor="start" fill="#43556B">58 men</text>
+<circle cx="735.5172413793103" cy="286" r="6" fill="#07578A"/>
+<text x="748.5172413793103" y="291" font-size="15" font-weight="700" text-anchor="start" fill="#07578A">45/58   77.6%</text>
+<circle cx="445.8620689655172" cy="312" r="6" fill="#A43F0D"/>
+<text x="458.8620689655172" y="317" font-size="15" font-weight="700" text-anchor="start" fill="#A43F0D">17/58   29.3%</text>
+<line x1="559.655172413793" y1="339" x2="694.1379310344828" y2="339" stroke="#087061" stroke-width="5"/>
+<line x1="559.655172413793" y1="331" x2="559.655172413793" y2="347" stroke="#087061" stroke-width="3"/>
+<line x1="694.1379310344828" y1="331" x2="694.1379310344828" y2="347" stroke="#087061" stroke-width="3"/>
+<text x="709.1379310344828" y="344" font-size="15" font-weight="700" text-anchor="start" fill="#087061">48.3–70.7%</text>
+<text x="42" y="410" font-size="17" font-weight="700" text-anchor="start" fill="#162941">SBMA, score below 4</text>
+<text x="42" y="434" font-size="15" font-weight="400" text-anchor="start" fill="#43556B">53 men</text>
+<circle cx="813.3962264150944" cy="391" r="6" fill="#07578A"/>
+<text x="826.3962264150944" y="396" font-size="15" font-weight="700" text-anchor="start" fill="#07578A">48/53   90.6%</text>
+<circle cx="688.867924528302" cy="417" r="6" fill="#A43F0D"/>
+<text x="701.867924528302" y="422" font-size="15" font-weight="700" text-anchor="start" fill="#A43F0D">37/53   69.8%</text>
+<line x1="394.52830188679246" y1="444" x2="451.1320754716981" y2="444" stroke="#087061" stroke-width="5"/>
+<line x1="394.52830188679246" y1="436" x2="394.52830188679246" y2="452" stroke="#087061" stroke-width="3"/>
+<line x1="451.1320754716981" y1="436" x2="451.1320754716981" y2="452" stroke="#087061" stroke-width="3"/>
+<text x="466.1320754716981" y="449" font-size="15" font-weight="700" text-anchor="start" fill="#087061">20.8–30.2%</text>
+<text x="32" y="495" font-size="16" font-weight="400" text-anchor="start" fill="#162941">Ranges reflect unknown overlap within each group. They exclude sampling uncertainty.</text>
+<text x="32" y="523" font-size="14" font-weight="400" text-anchor="start" fill="#43556B">AI-assisted exploratory calculation using Banno et al. 2017, Figure 1A–B • W13k</text>
+</g>
+</svg>
