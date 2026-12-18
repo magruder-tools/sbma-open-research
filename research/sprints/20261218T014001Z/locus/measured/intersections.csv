@@ -1,0 +1,11 @@
+endpoint,identifier,fem,masc,joint,nominal,restricted,all_three,fem_only_nominal,masc_only_nominal,nominal_only
+mGFR,probe,49,356,12,385,36,0,16,20,349
+mGFR,UniProt,41,340,11,354,34,1,12,21,320
+mGFR,Target,42,340,10,356,35,1,13,21,321
+mGFR,TargetFullName,42,340,10,356,35,1,13,21,321
+mGFR,EntrezGeneSymbol,41,340,11,354,34,1,12,21,320
+ERPF,probe,49,356,12,265,44,4,8,32,221
+ERPF,UniProt,41,340,11,257,41,5,4,32,216
+ERPF,Target,42,340,10,259,42,4,6,32,217
+ERPF,TargetFullName,42,340,10,259,42,4,6,32,217
+ERPF,EntrezGeneSymbol,41,340,11,255,41,5,4,32,214
