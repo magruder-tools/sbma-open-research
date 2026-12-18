@@ -1,0 +1,3 @@
+mode,upper_limit_on_minimum_T,minimum_cov_if_T_at_least_10,Cauchy_max_cov,largest_LH_SD_if_between_1_and_8,conservative_unconditional_LH_SD_bound,lowest_allowed_printed_LH_SD
+printed,9.997304307749188,155.08806451612912,155.052,3.4875079733825385,3.529536388627275,3.6
+rounding,10.638474535780121,144.89268333333337,153.07304166666665,3.511844365494807,3.529536388627275,3.55
