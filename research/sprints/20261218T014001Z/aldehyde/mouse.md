@@ -49,3 +49,5 @@ Uchl1 is in our prior [denervation panel](../muscle/results/features.csv), and S
 * [M01–03 study map](../muscle/METHODS.md) gives GSE296707, GSE305395, GSE329198, GSE217928 and GSE240814 matrix columns and unit definitions. [M06](../muscle/M06-methods.md) covers GSE221480. Average the two BAC regions within each animal.
 * [M09 study map](../muscle/M09bc-methods.md) identifies SRP196460, GSE136627, GSE261089 (stage sheets, shared controls), GSE272083 and their public inputs. These are reused studies. Timed samples are cross-sectional between ages or days. Matched limbs provide within-animal contrasts where their keys are known.
 * [P57k.3](ubr4/transfer.md) lists the broader 48-contrast screen and sensitivity tests. Many observations entered prior analyses. The extreme ranks were selected post hoc. There is no calibration of individual prognosis.
+
+[How much of the change could one mouse explain? Nuclear proportions and detection constraints, P59d/g/h](uchl1/)

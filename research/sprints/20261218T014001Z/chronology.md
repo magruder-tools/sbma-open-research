@@ -294,6 +294,8 @@
 
 - [A treatment divergence and a failed diaphragm prediction](aldehyde/mouse.md) · P57b/i/j, P59 · [RNA changes in large and wasting fibers](aldehyde/ubr4/transfer.md) · P57k.2–3
 
+- [How much could one mouse explain?](aldehyde/uchl1/) · P59d/g/h · Published statistics check out, one junctional estimate varies sharply, nuclear input files differ.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
