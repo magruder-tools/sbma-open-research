@@ -62,3 +62,5 @@ This calculation needs no independence to sum fixed marginal expectations. The l
 ## Reproduction
 
 Run `python -B src/gate.py` from this directory, optionally appending a path to the original XLSX file. Tested with Python 3.12, requests 2.34.2, openpyxl 3.1.5, pandas 2.2.3, NumPy 2.5.5 and SciPy 1.17.0. [Input validation](src/data.py) checks SHA-256 and relevant workbook identities. [Calculations](src/gate.py) cross-check every selected tail against integer combinatorial sums. [Aggregate outputs](results/direction.csv) · [Selected contrasts and row locators](results/contrasts.csv). No biological samples, personal data, linked records or source files are distributed. Analyses are our own, based on the cited v1 aggregate supplement (article licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+
+[Case volume, equal-size comparisons and reporting opportunities](burden.md)

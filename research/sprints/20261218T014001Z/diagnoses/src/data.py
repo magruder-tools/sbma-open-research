@@ -48,5 +48,7 @@ def raw():
     assert (ar.iloc[1],ar.iloc[4])==(484215,106)
     assert list(frame('S2').iloc[1,[0,3,4]])==['AR',40,107]
     assert list(frame('S3').iloc[14,:4])==['AR',40,60500,3670]
+    carriers={r[0]:int(r[4]) for r in frame('S2').values if r[0] in set(g.gene) and not pd.isna(r[4])}
+    g.attrs['full']=carriers
     f.close()
     return g,K
