@@ -1,0 +1,4 @@
+group	enrolled	survived	events	event_weeks	observed_mean_survival_weeks_through_52	grip_n	weight_n	snrna_n	snrna_ids_in_3D	numeric_labels	numeric_min	numeric_max
+WT	15	15	0		26	7	7	3	0	15	3861	3966
+mutant	11	5	6	27.0,28.5,28.86,30.0,30.43,34.0	13.89	8	7	3	0	11	3863	3964
+ASO	15	14	1	27.29	24.35266667	8	8	6	5	13	4025	4590

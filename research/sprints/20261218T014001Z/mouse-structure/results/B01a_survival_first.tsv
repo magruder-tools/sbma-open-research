@@ -1,0 +1,5 @@
+rule	pairs	known_win_equivalents	joint_survivors	low	high
+tie_deaths	165	87	70	0.5272727273	0.9515151515
+order_deaths	165	85	70	0.5151515152	0.9393939394
+one_more_vehicle_survivor	165	72.5	84	0.4393939394	0.9484848485
+one_fewer_treated_survivor	165	84	65	0.5090909091	0.903030303

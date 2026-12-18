@@ -1,0 +1,20 @@
+{
+  "survival_difference": 0.47878787878787876,
+  "Newcombe_Wilson_95_lower": 0.12663856004707047,
+  "Newcombe_Wilson_95_upper": 0.7267517637478077,
+  "three_group_logrank_chi2": 16.06779414147537,
+  "df": 2,
+  "three_group_p": 0.00032428199339001147,
+  "two_group_logrank_chi2": 6.98011557523843,
+  "two_group_logrank_p": 0.008242028598615983,
+  "two_group_logrank_bonferroni_three": 0.024726085795847952,
+  "fisher_p": 0.020819397993311037,
+  "one_fewer_mutant_death_Fisher_p": 0.05384615384615385,
+  "one_more_treated_death_Fisher_p": 0.03844393592677345,
+  "mean_restricted_weeks_gained": 10.462666666666664,
+  "rmst_exact": {
+    "permutations": 7726160,
+    "as_or_more_extreme": 149226,
+    "two_sided_p": 0.01931438127090301
+  }
+}
