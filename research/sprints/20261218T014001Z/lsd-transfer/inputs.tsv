@@ -1,0 +1,5 @@
+name	url	bytes	sha256
+GSE230546_S22186_read_counts.txt.gz	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE230nnn/GSE230546/suppl/GSE230546_S22186_read_counts.txt.gz	278455	4c4dc655a46bc22f1c9f5c5bb106b609a46ddb560a7a8f27187470cca36792fc
+GSE230545.samples.txt	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE230545&targ=gsm&form=text&view=full	39448	272a299cfc582c98f6480790e2c6506a5e52c574aa8463893fa0cefeb2cfc665
+GSM7226643_GR.bed.gz	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7226nnn/GSM7226643/suppl/GSM7226643_GR.bed.gz	359985	efb3645a54b605181b7e0972cc7d6a724c0dea4bf437ce65617b54a714ae1c01
+GSM7226644_Lsd1.bed.gz	https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM7226nnn/GSM7226644/suppl/GSM7226644_Lsd1.bed.gz	407060	29d1163e103775bf67e14cc8d3f14b5f1b7c76e40ad173520f3022ce7792616f
