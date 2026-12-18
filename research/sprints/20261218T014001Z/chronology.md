@@ -120,6 +120,8 @@
 
 - [Mouse genetic background in the RNA](strain/forecast.md) · X10a–f, X11a. Early observation, failed calibration and a chromosome prediction before testing a direct MN1 reference.
 
+- [Direct MN1 expression comparison](strain/expression.md) · X11b. Both reference dates rank ahead of the earlier neural line controls.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
