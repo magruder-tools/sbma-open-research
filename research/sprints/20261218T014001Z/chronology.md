@@ -288,6 +288,8 @@
 
 - [ALDH3A1 in human muscle RNA](aldehyde/human.md) · P57e. Three ALS biopsy contrasts, a culture comparison, an unavailable SBMA group and a direct count-model check.
 
+- [Which parts of muscle express Aldh3a1?](aldehyde/spatial.md) · P57h. Five mouse sections, a weak age gradient, and two conflicting day-three injury profiles.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
