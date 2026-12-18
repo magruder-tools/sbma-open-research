@@ -1,6 +1,10 @@
-# Two muscle RNA responses after AR lowering in mouse SBMA
+# Muscle RNA in SBMA and its comparators
 
 **Preliminary, AI-assisted public-data reanalysis · 18 December 2026 UTC.** No clinical or treatment inference. [Forecasts](forecasts.md) · [Methods and replay](METHODS.md) · [Input URLs and hashes](data.csv) · [Aggregate results](results/)
+
+## M04 · Human muscle troponin
+
+[What can the biopsy figure support?](M04.md) The plotted TNNT2 difference remains large after a worst-case subset check. The relation of sixteen points to nine people needs clarification. Independent human aging cohorts and an ALS scale discrepancy provide context.
 
 ## M02 · A partial fall in denervation-like RNA can coexist with an AR-deletion-like pattern
 

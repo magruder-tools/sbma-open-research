@@ -1,0 +1,16 @@
+quantity,method,q1,median,q3
+case_age,linear,58,64,71
+case_age,weibull,57.5,64,73
+case_age,hazen,57.75,64,72
+case_age,median_unbiased,57.666667,64,72.333333
+case_age,averaged_inverted_cdf,58,64,71
+reference_age,linear,44.75,46.5,48
+reference_age,weibull,42.25,46.5,50
+reference_age,hazen,43.5,46.5,49
+reference_age,median_unbiased,43.083333,46.5,49.333333
+reference_age,averaged_inverted_cdf,43.5,46.5,49
+case_CAG,linear,45,46,47
+case_CAG,weibull,44.5,46,48
+case_CAG,hazen,44.75,46,47.5
+case_CAG,median_unbiased,44.666667,46,47.666667
+case_CAG,averaged_inverted_cdf,45,46,47

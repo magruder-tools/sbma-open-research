@@ -33,6 +33,8 @@
 
 - [Why coefficients and tests can change sign](partial/) · P10–P12, P16 · A one-variable adjustment accounts for 59 sign changes. It leaves the opposed EDA2R–creatinine results intact. The covariate remains unidentified.
 
+- [How many measurements went into a muscle plot?](muscle/M04.md) · M04 · Extra points leave the TNNT2 RNA direction intact under one replication scenario. Contributions from age, site and blood source are unresolved.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

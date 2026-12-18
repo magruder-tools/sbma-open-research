@@ -1,0 +1,17 @@
+key,filename,sha256,bytes,url,role
+GSE164471,GSE164471.txt,a5fbe1d7a507c5e1480d2b7cbedf2b7e474e7f53d02d3d7072090b414c47300c,165486,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164471&targ=gsm&form=text&view=quick,agingmeta
+ages164471,GSE164471_GESTALT_Muscle_ENSG_counts_annotated.csv.gz,a4b67022a144210e6b862b65559237144aac377c1c4819c505c2104659fb77c3,5381098,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE164nnn/GSE164471/suppl/GSE164471_GESTALT_Muscle_ENSG_counts_annotated.csv.gz,age
+GSE167186,GSE167186.txt,fbde17e5a1592c8bcbfb24239da1932881fe287b77bc9de8aad0497d1c081220,356760,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE167186&targ=gsm&form=text&view=quick,agingmeta
+sheet167186,GSE167186_SimplifiedMetadataSheet.xlsx,561c0c5d5ebbfcd4ec4a938d0121955aa25ca1a911bc795a23925cfaaa9130ba,10124,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE167nnn/GSE167186/suppl/GSE167186_SimplifiedMetadataSheet.xlsx,age
+ages167186,GSE167186_counts.csv.gz,50e42a02981dc991845e3ee124eb653a64557811bc369b1e691799cf030f5a67,1335795,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE167nnn/GSE167186/suppl/GSE167186_counts.csv.gz,age
+GSE144304,GSE144304.txt,3315f0b0853fa6a43f35bbb016918b2ec6ea1cd51f5b20bbc5f1bbb8a3b0204c,772629,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144304&targ=gsm&form=text&view=quick,agingmeta
+ages144304,GSE144304_JoinedCounts.txt.gz,a0867af116e23ea5d3aa5b84f20e6d0770d832f754c1fa6839753c823b2601ac,2541951,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE144nnn/GSE144304/suppl/GSE144304_JoinedCounts.txt.gz,age
+GSE242202,GSE242202.txt,a9b8c3bd857426d69d85eba50a7e3418a1d49d89516441e351e13130944e81d1,162590,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE242202&targ=gsm&form=text&view=quick,agingmeta
+ages242202,GSE242202_Read_counts.txt.gz,b208cec7e5087538a4693a7920df29e6e722af88fd02b5a07cad5cd023ba52c3,2897253,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE242nnn/GSE242202/suppl/GSE242202_Read_counts.txt.gz,age
+forouhan,401_2022_2428_MOESM1_ESM.docx,0db621ebc4b695ceda151f5e907b002dc4a2e3f39e63220926da4012f7ac2c37,27935,https://pmc-oa-opendata.s3.amazonaws.com/PMC9107400.1/401_2022_2428_MOESM1_ESM.docx,age
+ctntfig,ACN3-9999-0-g003.webp,cd95f9704cc6cca916613c988a52ac7e4049f39eaf565f535c96e52d45df7e94,37190,https://pmc-oa-opendata.s3.amazonaws.com/PMC13842239.1/ACN3-9999-0-g003.webp,age
+ctntpdf,ctnt.pdf,779549c676ae72cce77f3d623bebd17e555e4f079af80f504e208d622fd0162b,857190,https://pmc-oa-opendata.s3.amazonaws.com/PMC13842239.1/PMC13842239.1.pdf,age
+hijikata,ACN3-3-537-s001.docx,6d20301adabeae181fb4ba26e0dd621575275fc9852ad41f528eaf97020b46bd,236518,https://pmc-oa-opendata.s3.amazonaws.com/PMC4931718.1/ACN3-3-537-s001.docx,age
+alsfig,als_fig.webp,b0300f23658cb7f65b3f19661fb0876c5573cb5971c1ba3146dff51121855c5b,57776,https://pmc-oa-opendata.s3.amazonaws.com/PMC13648872.1/fcag358f4.webp,age
+alssupp,als_supp.docx,1640cbb03b20af0332a835a23d775e5adc858ab2cba67c40a16d35d3aa8d4a51,212448,https://pmc-oa-opendata.s3.amazonaws.com/PMC13648872.1/fcag358_supplementary_data.docx,age
+alspdf,als.pdf,f07cc96950e6966a58577580833369d7a3c42f0e55db4e67a390e644f5e5b24d,1400911,https://pmc-oa-opendata.s3.amazonaws.com/PMC13648872.1/PMC13648872.1.pdf,age

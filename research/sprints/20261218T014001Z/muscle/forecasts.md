@@ -39,3 +39,31 @@ After the primary normalization reversal and reading [Hijikata Supporting Method
 ### M04 visual audit · 2026-12-18T02:03:18Z
 
 After inspecting [Figure 3](https://pmc-oa-opendata.s3.amazonaws.com/PMC13842239.1/ACN3-9999-0-g003.webp), the SBMA side appears to have more open circles around each bar than the ALS side. This hypothesis is post hoc. The prose reports nine SBMA and twelve ALS biopsies with four controls. Count distinct centers per isoform, verify panel and labels, check the PDF or native graphic, and do not treat dots as donor counts without the plotting rule. Dense overlap and shared controls can change visual counts. Estimate TNNT2 bar magnitude separately. External aging contrasts are still unseen.
+
+### M04 external comparison plan · 2026-12-18T02:05:41Z
+
+Before inspecting external RNA outcomes, after checking design fields, ages, sex and column names. Use male vastus lateralis GSE164471 (≥60 vs <40), GSE144304 (Fit vs Young), GSE167186 (Old Healthy vs Young Healthy, paper describes 72 men in Results but also mentions both sexes in Methods, so sex not confirmed) as aging cohorts. Secondary contrasts include frail and sarcopenia groups versus older comparators, and osteoarthritis older versus younger male patients in GSE242202. For TNNT2 use log2(count/median-ratio size factor + 0.5), sensitivity CPM and normalized arithmetic means, count floor and influence. For scale only, linearly project age association onto the reported difference in median ages of 17.5 years. ±2 log2 per 17.5 years would reach roughly half the nominal Figure 3A signal of +3.93. Examine all other eight figure genes plus SLC6A8, B2M, GAPDH, MYH3, MYH8, CHRNG, CHRNE. These additional checks are exploratory. No inference on patient-level relationships or adjustment of the SBMA cohort.
+
+### M04 comparator units · 2026-12-18T02:09:53Z
+
+An independent ALS paper [doi:10.1093/braincomms/fcag358](https://doi.org/10.1093/braincomms/fcag358) reports 2.4-fold and 2.62-fold TNNT2 changes for two pipelines. Figure 4 and supplementary figure 2 captions describe log2 units. Before reading annotations or project code, I predict at least one number is actually on the log2 scale, equivalent to ~5–6-fold. If the plotted labels are near log2(2.4) and log2(2.62), the text is consistent and there is no scale issue. Adjacent context only, a separate cohort from the SBMA article.
+
+### M04 post hoc bound · 2026-12-18T02:13:53Z
+
+The large mean relative to dispersion already guarantees the sign of the TNNT2 mean for any nine of sixteen points. I expect the lowest nine-point mean still exceeds +2.5 log2. This is an arithmetic stress test motivated by the observed graphic. It also bounds the equal-person mean if every point belongs to exactly one of nine people and each person contributed at least one point on a common scale. It places no bound on the authors' actual statistical estimate or its uncertainty.
+
+### M04 metadata sensitivity · 2026-12-18T02:15:01Z
+
+Independent source parsing found GSE164471 title-versus-characteristic age mismatch in 3 of 53 libraries (all within decade), sex field mismatch in 2. Primary estimates used GEO characteristics. Before recalculation I predict the male TNNT2 contrast remains small (absolute difference <1 log2) using age and sex from the titles or excluding all discrepancies. Check both. GSE242202 also has 59 count columns versus 60 study participants described in the series summary. Use the sample-level characteristics, report the shortfall.
+
+### M04 protein table follow-up · 2026-12-18T02:18:06Z
+
+Reading ALS Supplementary Table 4 after the scale check, both biceps troponins appear higher in every mutant than every wild-type mouse. This is post hoc. I predict rank-based and log-scale tests will differ from the reported P values. Check stated methods, arithmetic and log means, magnitude after omission, and six-row multiplicity. Keep these mouse protein rows separate from SBMA patient evidence. Do not infer a specific error until the statistical model is known.
+
+### M04 protein correction refinement · 2026-12-18T02:18:29Z
+
+After reading Methods §2.6 and before running tests, the two-sided Mann–Whitney exact probability with complete separation at 4 versus 4 is 2 of 70. Benjamini–Hochberg adjustment for the five quantifiable rows should give 0.071 for both biceps rows. The displayed 0.71 for biceps cTnI may be a decimal typo. Predict the other four reported values reconstruct to shown precision. A different family or underlying values could matter but cannot split equal raw P values under the same adjustment.
+
+### M04 tissue gradient · 2026-12-18T02:18:47Z
+
+After the rank reconstruction, the biceps and gastrocnemius protein means go in opposite directions relative to controls. By inspection of extrema, I expect a biceps/gastrocnemius ratio larger in all four mutants than all four controls for both troponins, under every possible pairing of the two tissues within genotype. Check every pairing. This exploratory observation assumes each tissue is represented once for each of the same mice. Do not infer a matched biological effect unless the design warrants it or count the two troponins as separate replications.

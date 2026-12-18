@@ -1,0 +1,3 @@
+metric,paired_assignments,complete_separations,minimum_pair_gap,log2_ratio_of_ratios,ratio_of_geometric_means
+cTnT,576,576,0.16145345,2.2338165,4.7037668
+cTnI,576,576,0.6085226,2.5272449,5.7646974

@@ -1,0 +1,3 @@
+site,n_case,n_control,mean_case,mean_control,median_case,median_control,sd_case,sd_control,age_difference,older_case_pairs,n_pairs,cases_in_control_span
+any,9,4,65.111111,46.25,64,46.5,11.623731,4.1129876,18.861111,33,36,1
+vastus lateralis,4,4,62.25,46.25,60.5,46.5,16.580611,4.1129876,16,13,16,1
