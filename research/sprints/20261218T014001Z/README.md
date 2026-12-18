@@ -21,6 +21,8 @@
 
 - [Protein detection and repeat specimens](assay/) · P06, P13–P14 · An apparent 14 × 49 ROC grid at UCL. The NIH ranking and detection fraction jointly constrain how many people with SBMA could be above a shared RGMA threshold.
 
+- [One walk versus an average of two](T05/) · T01, T05 · The published repeatability calculation fits the average better. The choice can change the number of people crossing a decline threshold.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

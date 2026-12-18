@@ -1,0 +1,6 @@
+scenario,decline_m,three_visit_n,crossed_decline,crossed_and_walking_item_worsened
+printed_symmetric_MDD95,36.9,9,4,2
+single_ICC_pooled_formula,50.668458,9,3,2
+centered_agreement_halfwidth,45.668,9,3,2
+bias_aware_lower_agreement_limit,31.668,9,4,2
+new_pair_lower_prediction_limit,38.68272,9,4,2

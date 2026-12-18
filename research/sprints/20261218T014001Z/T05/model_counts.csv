@@ -1,0 +1,9 @@
+formula,subset,rows,center_match,direct_rounding_compatible,joint_pooled_3dec,joint_pooled_full,joint_rms_3dec
+absolute_single,SBMA,2,0,0,0,0,0
+absolute_single,other,14,4,4,0,0,0
+absolute_average,SBMA,2,2,2,2,0,0
+absolute_average,other,14,10,11,12,4,0
+consistency_single,SBMA,2,0,0,0,0,0
+consistency_single,other,14,6,6,0,0,0
+consistency_average,SBMA,2,1,1,0,0,0
+consistency_average,other,14,10,10,4,1,0

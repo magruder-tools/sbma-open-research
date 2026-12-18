@@ -1,0 +1,9 @@
+subset,unit,rows,tolerance,lower_matching,upper_matching
+SBMA,single,2,0.005000,0,0
+SBMA,single,2,0.010000,0,1
+SBMA,average,2,0.005000,2,2
+SBMA,average,2,0.010000,2,2
+other,single,14,0.005000,1,7
+other,single,14,0.010000,2,10
+other,average,14,0.005000,11,12
+other,average,14,0.010000,13,13
