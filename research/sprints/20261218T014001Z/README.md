@@ -9,6 +9,7 @@
 | Question | Working conclusion | Evidence |
 |---|---|---|
 | Which targets belong on a muscle rescue list? | Pause use of one 674-gene list until the sample map is verified. External references change its interpretation. | [M05](muscle/M05.md) · [M06](muscle/M06.md) · [Read audit](archive-check/) · [X01](comparator/cells.md) · [X02–04](comparator/robustness.md) |
+| Could a urine marker help distinguish SBMA from ALS? | A Japanese report shows an AUC of 0.976. Check the groups, creatinine denominator and performance in new referrals. | [P25 and P42–45](titin/) |
 | What might a shorter scale miss? | Small changes noticed by patients can appear only on the full scale. Marked changes show a different pattern. | [W12](bulbar/anchors.md) · [W07](bulbar/challenge.md) |
 | Can previous trials supply expected change? | Two Japanese placebo groups differed in both gains and losses. A similar proportion crossing a threshold can obscure this. | [T04](T04/) · [T05](T05/) · [T07](T07/) |
 | How specific are the blood signals? | Check assay limits, adjustment and the unit of observation before treating cross-sectional associations as progression markers. | [P01–04](traits/) · [P13–14](assay/) · [UCL](ucl_design/) · [ALS](als_progression/) · [M03](muscle/M03.md) |

@@ -98,6 +98,8 @@
 
 - [Extension visit timing](T11/) and [fatigue before a walk](T16/) · T11, T16 · The same 98 people changed in different directions in successive intervals. Most of the added post-walk fatigue at week 144 was already present before the test.
 
+- [A direct urinary titin comparison](titin/) · P25, P42–45 · A Japanese primary report shows a strong signal against ALS. Empirical operating points and a possible sex restriction need independent confirmation.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
