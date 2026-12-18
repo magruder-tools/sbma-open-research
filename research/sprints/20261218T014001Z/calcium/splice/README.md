@@ -1,7 +1,7 @@
 # A developmental splice form separates a muscle response from a pump claim
 
 **P65b,c,f · 18 December 2026, 20:14–20:46 UTC · Preliminary AI-assisted reanalysis**  
-[SBMA test and earlier null](sbma.md) · [Mouse series and source files](../../ligand/segments/atlas.md) · [Injury comparisons](../../muscle/M09bc-methods.md) · [The human SLN question](../README.md)
+[SBMA test and earlier null](sbma.md) · [Why 72 hours is insufficient](channel.md) · [Mouse series and source files](../../ligand/segments/atlas.md) · [Injury comparisons](../../muscle/M09bc-methods.md) · [The human SLN question](../README.md)
 
 A muscle lab can ask two questions of the same calcium pump. How much *Atp2a1* RNA is present? How much uses the developmental ending? After a nerve is cut, **total gene coverage and the developmental junction move in opposite directions**. In that setting, the splice signal also changes with two interventions affecting histone deacetylases (HDACs). A treatment-associated shift of this RNA toward adult controls in SBMA could reflect an altered muscle response even without restoration of motor input.
 

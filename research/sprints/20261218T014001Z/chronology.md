@@ -340,6 +340,8 @@
 
 - [A rare SERCA1 splice event in AR113Q and a directly relevant earlier null](calcium/splice/sbma.md) · P65d. First read prefixes, sparse events and denominator checks.
 
+- [Do 72-hour surgical controls rule out later Clcn1 changes?](calcium/splice/channel.md) · P65h,j,k. Time course, 90 local coverage tracks, all pairings and a conflicting study.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
