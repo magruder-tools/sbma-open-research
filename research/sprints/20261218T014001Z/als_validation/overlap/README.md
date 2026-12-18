@@ -46,3 +46,5 @@ Any nonzero positive combination of the nine signed measures other than MEGF10 h
 **Judgment.** P55a/b 6/10 for selecting disease controls and extracting conditional limits from public data. P55c 5/10 for benchmark choice. High confidence in the arithmetic and moderate in the assumed NIH model. Low confidence that the calibration transfers. Potential 7/10 if a new, harmonized lower motor neuron cohort confirms substantial false positives or a clinically useful improvement over NEFL with the same covariates at fixed specificity. The earlier [direct study, Fig. 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6511101/) already supports a blood neurofilament difference. The opportunity here is to test the consequences of adding shared proteins.
 
 [Data, proof and rerun instructions](bound.md). The scripts recreate the detailed aggregate tables locally.
+
+[Follow-up using fitted ALS models and ALS-only marker selection](transfer.md)
