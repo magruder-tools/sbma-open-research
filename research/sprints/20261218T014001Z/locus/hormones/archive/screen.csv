@@ -1,0 +1,10 @@
+contrast,subset,n,below_zero,bh,p05,bh_below_zero,published_bh,common
+CPA,all,5277,3721,263,876,251,245,244
+CPA,exact,5260,3709,261,873,249,243,242
+CPA,panel,38,34,2,12,2,2,2
+SPIRO,all,5277,4050,126,900,124,91,91
+SPIRO,exact,5260,4040,125,898,123,90,90
+SPIRO,panel,38,34,1,6,1,1,1
+CPA_minus_SPIRO,all,5277,2257,10,308,6,,
+CPA_minus_SPIRO,exact,5260,2248,10,308,6,,
+CPA_minus_SPIRO,panel,38,21,0,1,0,,

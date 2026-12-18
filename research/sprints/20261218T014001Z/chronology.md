@@ -264,6 +264,8 @@
 
 - [Hormone treatment lowers two SBMA markers](locus/hormones/) · L12a/b/e/f/g · independent intervention, negative panel comparison, assay checks
 
+- [Visit labels and paired analysis](locus/hormones/archive/) · L12h–k · Balanced totals obscure four broken pairs. No arm contrast survives multiplicity among the 38 shared SBMA hits.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
