@@ -292,6 +292,8 @@
 
 - [A shifted UBR4 RNA comparison and an intact figure](aldehyde/ubr4/) · P57k.1. A two-language check of a muscle comparator. Recompute the table before using a gene intersection.
 
+- [A treatment divergence and a failed diaphragm prediction](aldehyde/mouse.md) · P57b/i/j, P59 · [RNA changes in large and wasting fibers](aldehyde/ubr4/transfer.md) · P57k.2–3
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

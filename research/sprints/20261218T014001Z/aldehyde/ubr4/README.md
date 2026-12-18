@@ -42,3 +42,5 @@ The [primary-data workbook](https://pmc-oa-opendata.s3.amazonaws.com/PMC6697171.
 **What is unresolved.** The deposit contains numerical values and does not tell us how the ranges were chosen. This analysis cannot establish the authors’ software, underlying sample identities or source of a discrepancy. No correction was evident in the PubMed record, PMC manuscript or Crossref metadata on inspection. The publisher’s separate spreadsheet was inaccessible. These statements apply specifically to the hashed NIH files. A versioned author export with the animal map and code is the smallest useful next check.
 
 **Current impact 5/10** for analysts selecting a comparison signature. High confidence about the archived arithmetic. Substantially lower confidence about biological specificity. The change is consequential for intersecting gene lists and limited for the broader interpretation of this paper. The growth study is a comparator, with no evidence here for manipulating UBR4 in SBMA.
+
+[Young vs old knockout, transfer to SBMA and other conditions, P57k.2–3](transfer.md)

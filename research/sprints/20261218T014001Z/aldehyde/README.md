@@ -41,3 +41,5 @@ In logistic regression alongside NEFL, age, sex and tube, adding ALDH3A1 increas
 [Mouse tissue neighborhoods and conflicting injury readouts, P57h](spatial.md)
 
 [UBR4 study, RNA column alignment and what Fig 5A actually shows, P57k.1](ubr4/)
+
+[What persists after treatment, P57b/i/j and P59](mouse.md) · [Muscle size and RNA, P57k.2–3](ubr4/transfer.md)
