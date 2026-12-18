@@ -1,0 +1,5 @@
+"feature_set","setting","variables","requested","selected","metric_max","has_accuracy","max_accuracy","train_folds","smallest_train","largest_train","smallest_test","largest_test","appearances_per_training_row","final_rows","ntree","mtry"
+"signal","literal",8,"Accuracy","ROC",0.988467594933515,FALSE,"-Inf",5,98,99,393,394,1,492,500,2
+"noise","literal",8,"Accuracy","ROC",0.491300289171112,FALSE,"-Inf",5,98,99,393,394,1,492,500,8
+"signal","explicit_ROC",8,"ROC","ROC",0.991302776864649,FALSE,"-Inf",50,393,395,97,99,40,492,500,2
+"signal","explicit_accuracy",8,"Accuracy","Accuracy",0.965678603837661,TRUE,"0.965678603837661",50,393,395,97,99,40,492,500,2
