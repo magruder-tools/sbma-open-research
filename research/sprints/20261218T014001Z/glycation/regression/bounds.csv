@@ -1,0 +1,15 @@
+quantity,bound
+minimum_log_difference_if_raw_gap_1.79_or_less,0.084747746561
+simple_bound_crossing,1.8002819914
+V_min,3.9523158924
+V_max,3.9584524027
+se_D_max,0.073559776477
+diabetes_norm_squared,7.0566037736
+other_term_norm_upper,0.60401352983
+diabetes_residual_norm_squared_lower,6.3432675381
+centered_diabetes_sum_lower,-1.1639748284
+sbma_log_mean_lower,6.1432601611
+arithmetic_gap_lower,11.255762446
+log_gap_lower,0.019170119488
+geometric_ratio_lower,1.019355046
+coarsened_gap_lower,11.224741983

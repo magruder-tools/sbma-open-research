@@ -61,3 +61,5 @@ Tables 3–4, pp. 18–19, report −0.08459 unadjusted and −0.09300 adjusted 
 ## Reproduction
 
 Run `python3 src/diabetes.py` with Python 3.9+ to regenerate six CSVs under [results](results). [Source code](src/diabetes.py) includes checks on categorical p-values and the exact no-tie distribution. [Initial forecasts](forecasts.md), [follow-up timing](new_forecasts.md) and [outcomes](outcomes.md) separate preread expectations from post hoc calculations. All data inputs are cited public summaries transcribed for this analysis. The package contains no source PDFs or reconstructed participant records.
+
+[Conditional check using Tables 3–4](regression/) · B07b, 18 December 2026. A natural-log interpretation would give stronger bounds. The fitted scale remains unconfirmed.
