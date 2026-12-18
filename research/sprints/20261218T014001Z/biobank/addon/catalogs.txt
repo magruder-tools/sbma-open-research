@@ -1,0 +1,11 @@
+G10  EH v4.0.2 and v5.0.0 AR, 0-based half-open ('chrX', 67545316, 67545385) 23
+Tang et al. Table 1, inclusive 22
+v13 total, chrX 832380 41930
+v13 near AR, row / start / end / period [(802610, 67543668, 67543679, 4), (802611, 67548215, 67548226, 4)]
+No match within 0 bp, of 24 7 AFF2,AR,ATN1,NOTCH2NL,PABPN1,PHOX2B,TCF4
+No match within 1 bp, of 24 7 AFF2,AR,ATN1,NOTCH2NL,PABPN1,PHOX2B,TCF4
+No match within 1000 bp, of 24 2 AR,TCF4
+AR EH4 region ('chrX', 67545316, 67545385) nearest distance, row, start, end, period (1637, 802610, 67543668, 67543679, 4)
+FMR1 EH4 region ('chrX', 147912050, 147912110) nearest distance, row, start, end, period (0, 824328, 147912051, 147912110, 3)
+DMPK EH4 region ('chr19', 45770204, 45770264) nearest distance, row, start, end, period (0, 738656, 45770205, 45770264, 3)
+ATXN2 EH4 region ('chr12', 111598949, 111599018) nearest distance, row, start, end, period (0, 565513, 111598951, 111599019, 3)
