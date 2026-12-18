@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 696" width="1120" height="696">
+<title>Uchl1 RNA and slow muscle markers differ in opposite directions</title>
+<desc>On the intact side, between-strain differences in Uchl1 are small. On the injured side C57BL/6 expression is much higher. Slow muscle markers are higher in BALB/c on both sides. Three libraries per group, with no identified causal source.</desc>
+<rect width="1120" height="696" fill="white"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="40" y="45" text-anchor="start" fill="#103653" font-size="31" font-weight="700">The Uchl1 difference appears on the denervated side</text>
+<text x="40" y="79" text-anchor="start" fill="#466476" font-size="20" font-weight="400">C57BL/6 minus BALB/c in mouse gastrocnemius, two weeks after unilateral nerve injury</text>
+<text x="40" y="117" text-anchor="start" fill="#466476" font-size="16" font-weight="400">GSE253469     /     3 libraries per strain and side     /     log₂ of deposited RNA abundance + 0.5</text>
+<text x="208" y="168" text-anchor="start" fill="#103653" font-size="16" font-weight="700">Higher in BALB/c</text>
+<text x="928" y="168" text-anchor="end" fill="#103653" font-size="16" font-weight="700">Higher in C57BL/6</text>
+<text x="1018" y="168" text-anchor="middle" fill="#103653" font-size="16" font-weight="700">Difference</text>
+<line x1="208" x2="208" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="208" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">−7</text>
+<line x1="268" x2="268" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="268" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">−6</text>
+<line x1="328" x2="328" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="328" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">−5</text>
+<line x1="388" x2="388" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="388" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">−4</text>
+<line x1="448" x2="448" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="448" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">−3</text>
+<line x1="508" x2="508" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="508" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">−2</text>
+<line x1="568" x2="568" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="568" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">−1</text>
+<line x1="628" x2="628" y1="180" y2="600" stroke="#103653" stroke-width="1.6"/>
+<text x="628" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">0</text>
+<line x1="688" x2="688" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="688" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">1</text>
+<line x1="748" x2="748" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="748" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">2</text>
+<line x1="808" x2="808" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="808" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">3</text>
+<line x1="868" x2="868" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="868" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">4</text>
+<line x1="928" x2="928" y1="180" y2="600" stroke="#dce6eb" stroke-width="1"/>
+<text x="928" y="624" text-anchor="middle" fill="#466476" font-size="15" font-weight="400">5</text>
+<text x="42" y="208" text-anchor="start" fill="#103653" font-size="18" font-weight="700">Uchl1</text>
+<line x1="643.66427365" x2="893.4423241" y1="202" y2="202" stroke="#a3b8c4" stroke-width="3"/>
+<rect x="637.66427365" y="196" width="12" height="12" fill="#00776a"/>
+<text x="985" y="208" text-anchor="middle" fill="#00776a" font-size="16" font-weight="600">+0.26</text>
+<circle cx="893.4423241" cy="202" r="6.9" fill="#a74817"/>
+<text x="1054" y="208" text-anchor="middle" fill="#a74817" font-size="16" font-weight="600">+4.42</text>
+<text x="42" y="250" text-anchor="start" fill="#103653" font-size="18" font-weight="500">Scn5a</text>
+<line x1="631.3624776862" x2="771.01285654" y1="244" y2="244" stroke="#a3b8c4" stroke-width="3"/>
+<rect x="625.3624776862" y="238" width="12" height="12" fill="#00776a"/>
+<text x="985" y="250" text-anchor="middle" fill="#00776a" font-size="16" font-weight="600">+0.06</text>
+<circle cx="771.01285654" cy="244" r="6.9" fill="#a74817"/>
+<text x="1054" y="250" text-anchor="middle" fill="#a74817" font-size="16" font-weight="600">+2.38</text>
+<text x="42" y="292" text-anchor="start" fill="#103653" font-size="18" font-weight="500">Ankrd1</text>
+<line x1="622.760714152" x2="723.92087542" y1="286" y2="286" stroke="#a3b8c4" stroke-width="3"/>
+<rect x="616.760714152" y="280" width="12" height="12" fill="#00776a"/>
+<text x="985" y="292" text-anchor="middle" fill="#00776a" font-size="16" font-weight="600">−0.09</text>
+<circle cx="723.92087542" cy="286" r="6.9" fill="#a74817"/>
+<text x="1054" y="292" text-anchor="middle" fill="#a74817" font-size="16" font-weight="600">+1.60</text>
+<text x="42" y="334" text-anchor="start" fill="#103653" font-size="18" font-weight="500">Chrng</text>
+<line x1="629.5006001512" x2="666.336486364" y1="328" y2="328" stroke="#a3b8c4" stroke-width="3"/>
+<rect x="623.5006001512" y="322" width="12" height="12" fill="#00776a"/>
+<text x="985" y="334" text-anchor="middle" fill="#00776a" font-size="16" font-weight="600">+0.03</text>
+<circle cx="666.336486364" cy="328" r="6.9" fill="#a74817"/>
+<text x="1054" y="334" text-anchor="middle" fill="#a74817" font-size="16" font-weight="600">+0.64</text>
+<text x="42" y="376" text-anchor="start" fill="#103653" font-size="18" font-weight="500">Eda2r</text>
+<line x1="671.322881986" x2="650.59567018" y1="370" y2="370" stroke="#a3b8c4" stroke-width="3"/>
+<rect x="665.322881986" y="364" width="12" height="12" fill="#00776a"/>
+<text x="985" y="376" text-anchor="middle" fill="#00776a" font-size="16" font-weight="600">+0.72</text>
+<circle cx="650.59567018" cy="370" r="6.9" fill="#a74817"/>
+<text x="1054" y="376" text-anchor="middle" fill="#a74817" font-size="16" font-weight="600">+0.38</text>
+<text x="42" y="418" text-anchor="start" fill="#103653" font-size="18" font-weight="500">Sln</text>
+<line x1="495.65221954000003" x2="600.482010046" y1="412" y2="412" stroke="#a3b8c4" stroke-width="3"/>
+<rect x="489.65221954000003" y="406" width="12" height="12" fill="#00776a"/>
+<text x="985" y="418" text-anchor="middle" fill="#00776a" font-size="16" font-weight="600">−2.21</text>
+<circle cx="600.482010046" cy="412" r="6.9" fill="#a74817"/>
+<text x="1054" y="418" text-anchor="middle" fill="#a74817" font-size="16" font-weight="600">−0.46</text>
+<text x="42" y="460" text-anchor="start" fill="#103653" font-size="18" font-weight="500">Atp2a2</text>
+<line x1="456.33221536" x2="657.656110618" y1="454" y2="454" stroke="#a3b8c4" stroke-width="3"/>
+<rect x="450.33221536" y="448" width="12" height="12" fill="#00776a"/>
+<text x="985" y="460" text-anchor="middle" fill="#00776a" font-size="16" font-weight="600">−2.86</text>
+<circle cx="657.656110618" cy="454" r="6.9" fill="#a74817"/>
+<text x="1054" y="460" text-anchor="middle" fill="#a74817" font-size="16" font-weight="600">+0.49</text>
+<text x="42" y="502" text-anchor="start" fill="#103653" font-size="18" font-weight="500">Myh7</text>
+<line x1="264.69930028" x2="510.00574684000003" y1="496" y2="496" stroke="#a3b8c4" stroke-width="3"/>
+<rect x="258.69930028" y="490" width="12" height="12" fill="#00776a"/>
+<text x="985" y="502" text-anchor="middle" fill="#00776a" font-size="16" font-weight="600">−6.06</text>
+<circle cx="510.00574684000003" cy="496" r="6.9" fill="#a74817"/>
+<text x="1054" y="502" text-anchor="middle" fill="#a74817" font-size="16" font-weight="600">−1.97</text>
+<text x="42" y="544" text-anchor="start" fill="#103653" font-size="18" font-weight="500">Tnnc1</text>
+<line x1="240.08100351999997" x2="476.32189534" y1="538" y2="538" stroke="#a3b8c4" stroke-width="3"/>
+<rect x="234.08100351999997" y="532" width="12" height="12" fill="#00776a"/>
+<text x="985" y="544" text-anchor="middle" fill="#00776a" font-size="16" font-weight="600">−6.47</text>
+<circle cx="476.32189534" cy="538" r="6.9" fill="#a74817"/>
+<text x="1054" y="544" text-anchor="middle" fill="#a74817" font-size="16" font-weight="600">−2.53</text>
+<text x="42" y="586" text-anchor="start" fill="#103653" font-size="18" font-weight="500">Tnni1</text>
+<line x1="262.01142604" x2="498.20397676000005" y1="580" y2="580" stroke="#a3b8c4" stroke-width="3"/>
+<rect x="256.01142604" y="574" width="12" height="12" fill="#00776a"/>
+<text x="985" y="586" text-anchor="middle" fill="#00776a" font-size="16" font-weight="600">−6.10</text>
+<circle cx="498.20397676000005" cy="580" r="6.9" fill="#a74817"/>
+<text x="1054" y="586" text-anchor="middle" fill="#a74817" font-size="16" font-weight="600">−2.16</text>
+<text x="40" y="663" text-anchor="start" fill="#00776a" font-size="18" font-weight="700">■  Intact side</text>
+<text x="215" y="663" text-anchor="start" fill="#a74817" font-size="18" font-weight="700">●  Denervated side</text>
+<text x="465" y="663" text-anchor="start" fill="#466476" font-size="16" font-weight="400">The data cannot separate genetic and technical effects.</text>
+</g></svg>

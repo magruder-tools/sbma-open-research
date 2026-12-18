@@ -324,6 +324,8 @@
 
 - [Pln depends on the denominator](calcium/controls/) · P63b,i,j. SBMA, denervation, opposite regulator changes and a two-build test of all 12 genome tracks.
 
+- [Uchl1 and slow-muscle markers after denervation](calcium/controls/strain.md) · P63k–m. Separate effects by side, all-gene ranks and an overlapping RNA check.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
