@@ -312,6 +312,8 @@
 
 - [Could muscle composition alone produce the SLN and SERCA1 findings?](calcium/mixture.md) · P61o–s · A conditional order test without specimen identities, a contrary human fiber comparison and a historical source check
 
+- [SLN and the calcium pumps in human muscle](calcium/reference.md) · P61t–u. Paired fiber pools and a separate histology comparison support shared fast enrichment, with different ratio behavior.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

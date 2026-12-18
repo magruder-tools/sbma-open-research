@@ -56,3 +56,5 @@ This does not nominate SLN suppression as therapy. [Fajardo et al.](https://pubm
 | P61s | 4/10, historical qualification. High for source content. Cite the original pathology as descriptive. |
 
 All analyses here were developed after the SBMA group summaries were known. Direction expectations, matching and comparator tests were recorded before their respective calculations. The historical precedent was found afterward. No individual-level linkage or population inference was attempted.
+
+**18:46 UTC follow-up.** [P61t–u](reference.md) confirm that SLN and ATP2A1 *RNA* are both enriched in healthy human fast fibers, with appreciably different magnitudes. This strengthens the direction check and further weakens numerical extrapolation of a common ratio. A relative increase can occur when both components fall.
