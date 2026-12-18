@@ -1,0 +1,2 @@
+minimum_abs_adjusted,reference_p,pos_low,pos_high,neg_low,neg_high,required_abs_D_count,required_abs_D_history,count_p_adjusted_at_zero,negative_D_count_abs_at_nominal_05,binary_max_continuous,abs_adjusted_continuous
+0.2612219927,0.00769419213,11.76920413,14.63079587,14.64496839,16.40290698,0.6344262295,0.4459016393,0.03936539909,0.03119186667,0.146562236,0.2588114101

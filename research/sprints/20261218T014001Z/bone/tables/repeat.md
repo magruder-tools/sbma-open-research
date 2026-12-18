@@ -39,3 +39,5 @@ The pentosidine coefficient of −.23 corresponds to p ≈ .0188, or .471 after 
 **Impact 5/10** for fracture endpoint selection. High confidence in the conditional arithmetic, low in the time window and clinical interpretation. Request the exact count definition, number of contributors with a second event, count correlation with repeat events capped at one, and the identity of the group test. A prospective recurrent-event analysis should distinguish injuries from coded sites and include observed time, mobility and falls.
 
 **Reproduction.** Python 3.10+, NumPy, SciPy and requests. Run `python3 -B src/repeat.py` and `python3 -B src/synthetic.py` in this directory. See [B08c](README.md) for the same source files and additional table checks. The illustrations are generated from scratch and export only aggregate test statistics.
+
+[B08k · What fracture history can explain about vitamin D](vitamin.md)
