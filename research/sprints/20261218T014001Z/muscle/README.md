@@ -10,6 +10,10 @@
 
 [M05b and M05a](M05.md) examine a large discrepancy between nominal WT quadriceps and other muscle samples, opposite assay directions under treatment, nine rescue classifications and a separate archive label conflict. [Methods](M05-methods.md)
 
+## M03 · A pooled human protein–creatine association
+
+[The autopsy study’s Figure S3](M03.md) gives a pooled correlation of 0.776. Removing diagnosis means gives about −0.022. Among 216 possible within-diagnosis pairings, 208 still give a nominally significant pooled correlation. The three SBMA points alone show a positive trend. The mechanism within SBMA remains unresolved.
+
 ## M04 · Human muscle troponin
 
 [What can the biopsy figure support?](M04.md) The plotted TNNT2 difference remains large after a worst-case subset check. The relation of sixteen points to nine people needs clarification. Independent human aging cohorts and an ALS scale discrepancy provide context.
@@ -45,7 +49,7 @@ ASO is an AR-directed antisense oligonucleotide administered from weeks 26 to 52
 
 ## M03 · Creatine-transporter RNA depends on the reference
 
-**Follow-up · 03:09 UTC.** The [published cluster tables](M02-challenge.md#m03-reference-genes-and-m02-cell-composition) show that both reference genes have markers in multiple tissue compartments. The transporter itself is unlisted, leaving its source uncertain.
+**Follow-up · 03:09 UTC.** The [published cluster tables](M02-challenge.md#m03-reference-genes-and-m02-cell-composition) show that both reference genes appear in several compartment-specific marker lists. The transporter itself is unlisted, leaving its source uncertain.
 
 **Strong prediction failed · 01:56 UTC, reference check 01:59 UTC.** In [Hijikata et al., Figure 3](https://doi.org/10.1002/acn3.324), autopsy muscle from three people with SBMA showed lower SLC6A8 expression than ALS and other disease comparators. The [supplemental methods](https://pmc-oa-opendata.s3.amazonaws.com/PMC4931718.1/ACN3-3-537-s001.docx) used beta-2 microglobulin for RNA and GAPDH for immunoblots. A transporter change could make serum creatinine harder to interpret as a pure marker of muscle quantity. The available mouse RNA does not show a consistent reversal by ASO.
 

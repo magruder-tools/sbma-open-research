@@ -1,0 +1,4 @@
+pixel_radius,r_within_lower,r_within_upper,between_share_lower,between_share_upper,n_extreme_min,n_extreme_max,p_within_lower,p_within_upper
+0.5,-0.05178971,0.0065955611,0.99838405,1.0126888,159,216,0.73611111,1
+1,-0.083885066,0.036889573,0.99111943,1.020194,145,216,0.6712963,1
+2,-0.15515257,0.10370999,0.97592795,1.0360124,131,216,0.60648148,1

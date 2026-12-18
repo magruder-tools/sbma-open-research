@@ -1,0 +1,2 @@
+template_r,template_adjusted,template_p,max_template_pixel_shift,allocations,min_pooled_r,mean_pooled_r,max_pooled_r,pooled_r05_threshold,n_pass_pooled_threshold,spearman_control,spearman_ALS,spearman_SBMA,exact_rank_control,exact_rank_ALS,exact_rank_SBMA
+0.77664185,-0.022393442,0.89814815,0.30722718,216,0.65232939,0.78114862,0.90941678,0.66638361,208,0.5,-1,1,1,0.33333333,0.33333333
