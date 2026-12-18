@@ -1,0 +1,54 @@
+Published group size 41
+All 9 continuous summaries: squared divisor [34.58654, 37.81832], integers [35, 36, 37]
+means common n [41] | rows passing at group n 9 of 9
+ignoreSE common n [41] | rows passing at group n 9 of 9
+usual common n [] | rows passing at group n 1 of 9
+A common n [41] | rows passing at group n 9 of 9
+B common n [41] | rows passing at group n 9 of 9
+Ignoring SE | step 1/2 SD degrees removed 1 common n [40, 41]
+Ignoring SE | step 1/4 SD degrees removed 1 common n [20, 22, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+Ignoring SE | step 1 SD degrees removed 0 common n [41]
+At stated n | common integer squared divisors for integer scales [36]
+Scenario A: active divisor 6
+  bulbar | change sums [9] | square totals [95] | bounded change moments feasible True | visit means compatible False
+  upper | change sums [11] | square totals [37] | bounded change moments feasible True | visit means compatible True
+  trunk | change sums [27] | square totals [89] | bounded change moments feasible True | visit means compatible True
+  lower | change sums [4] | square totals [32, 34] | bounded change moments feasible True | visit means compatible True
+  breathing | change sums [1] | square totals [11] | bounded change moments feasible True | visit means compatible True
+  SBMAFRS | change sums [52] | square totals [340, 342, 344, 346, 348, 350] | bounded change moments feasible True | visit means compatible True
+  ALSFRS-R | change sums [30] | square totals [160, 162, 164] | bounded change moments feasible True | visit means compatible True
+  limb Norris | change sums [23] | square totals [217, 219, 221] | bounded change moments feasible True | visit means compatible True
+  bulbar Norris | change sums [30] | square totals [270, 272, 274, 276, 278, 280, 282] | bounded change moments feasible True | visit means compatible True
+Published group size 54
+All 8 continuous summaries: squared divisor [48.26509, 49.11889], integers [49]
+means common n [34, 38, 42, 46, 50, 54] | rows passing at group n 2 of 2
+ignoreSE common n [54] | rows passing at group n 2 of 2
+Individual measures [('SBMAFRS', [34, 51, 54]), ('ALSFRS-R', [47, 54])]
+usual common n [] | rows passing at group n 0 of 2
+A common n [54] | rows passing at group n 2 of 2
+B common n [46] | rows passing at group n 0 of 2
+Ignoring SE | step 1/2 SD degrees removed 1 common n [45, 47, 54]
+Ignoring SE | step 1/4 SD degrees removed 1 common n [18, 20, 22, 23, 24, 25, 27, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54]
+Ignoring SE | step 1 SD degrees removed 0 common n []
+At stated n | common integer squared divisors for integer scales [49, 50]
+Scenario A: active divisor 7
+  SBMAFRS | change sums [67] | square totals [715] | bounded change moments feasible True | visit means compatible True
+  SD 3.452837 | SRM 0.359340 | SE by sqrt(n) 0.469872 | SE by 7 0.493262
+  ALSFRS-R | change sums [40] | square totals [318] | bounded change moments feasible True | visit means compatible True
+  SD 2.332584 | SRM 0.317562 | SE by sqrt(n) 0.317425 | SE by 7 0.333226
+Figure 3 n 41 | planned per arm at 50% effect
+ SBMAFRS | by SRM 272.5 | adjusted SRM 310.4 | visual 267.1
+ ALSFRS-R | by SRM 412.8 | adjusted SRM 470.2 | visual 407.6
+ NBS | by SRM 746.6 | adjusted SRM 850.3 | visual 745.8
+Figure 3 n 54 | planned per arm at 50% effect
+ SBMAFC | by SRM 305.7 | adjusted SRM 336.9 | visual 308.2
+ SBMAFRS | by SRM 486.4 | adjusted SRM 536.0 | visual 480.8
+ ALSFRS-R | by SRM 622.5 | adjusted SRM 686.0 | visual 622.3
+Composite approximate SE with ordinary n=54 0.14623 | using 7 0.15351
+Tongue pressure SD lower by visits 3.700 | upper by SRM 3.418
+Ataxia paper n 30 sqrt(n) paired P bands consistent 14 of 14
+Ataxia paper n 30 nearest paired P bands consistent 1 of 14
+Ataxia paper n 30 sqrt(n-5) paired P bands consistent 1 of 14
+Ataxia paper n 16 sqrt(n) paired P bands consistent 14 of 14
+Ataxia paper n 16 nearest paired P bands consistent 14 of 14
+Ataxia paper n 16 sqrt(n-5) paired P bands consistent 0 of 14
