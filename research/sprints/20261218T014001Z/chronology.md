@@ -350,6 +350,8 @@
 
 - [When a large expression ratio disappears in raw reads](sumo/) · H10a–e. Verify run balance, flags, assignment and RNA estimates before using a mechanistic list.
 
+- [G](register/G.md), [H](register/H.md), [M](register/M.md), [T](register/T.md) · [Decision register](register/) · Reconcile carrier, endocrine, muscle and trial evidence with current decision ratings
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

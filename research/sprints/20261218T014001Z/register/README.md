@@ -9,5 +9,9 @@ A row groups related steps that support the same decision. IDs include early hyp
 | Decision area | IDs | Grouped decisions |
 |---|---:|---:|
 | [Independent priorities, endocrine tests, falls and bone](B.md) | 36 | 28 |
+| [Repeat counts, carrier estimates and mosaicism](G.md) | 30 | 12 |
+| [Hormones, receptor function and SUMO-site models](H.md) | 59 | 14 |
+| [Muscle biology, treatment comparisons and archived samples](M.md) | 64 | 15 |
+| [Trial controls, visit timing and endpoint definitions](T.md) | 25 | 13 |
 
-36 IDs indexed here. The chronology also tracks the sequence of work.
+214 IDs indexed here. The chronology also tracks the sequence of work.
