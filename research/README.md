@@ -1,5 +1,12 @@
 # Research index
 
+> [!IMPORTANT]
+> **17 December 2026 · Read before using the snapshot**
+>
+> The [review notes](review-notes.md) flag 13 questions for clarification and provide a next check for every ID. Use [reviewed labels](prism-table-audit/rows-reviewed.csv) for CO-16. For CO-17, 49 is an arithmetic possibility under a continuous model. The paired counts remain unresolved. For TE-10, 45 is the enrollment target.
+>
+> For automated use, join [review_register.jsonl](review_register.jsonl) to [evidence_index.csv](evidence_index.csv) by ID using the [field guide](methods/evidence_index_README.md).
+
 ## Research snapshot v0.4.0 · 1 December 2026
 
 57 source-linked research findings and open questions across five domains, with a separate reproducibility workbench. This is an evolving public secondary-research collection. No external scientific review has been documented. Independent review is invited.

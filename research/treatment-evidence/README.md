@@ -70,6 +70,17 @@ Source: [KAKEN 18K07523 final report](https://kaken.nii.ac.jp/file/KAKENHI-PROJE
 ## TE-10 — The CRECKET clinical outcome report remains a discoverability gap
 **Status: source-search result, unresolved.**
 
+> [!IMPORTANT]
+> **Review · 17 December 2026**
+>
+> Read “45-person enrollment” below as **a target of 45**. [UMIN000012503](https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014611) specifies the target sample size. The actual enrollment field in the Results section was blank when reviewed. The [protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC5859194/) describes the plan. We could not confirm actual enrollment, the analysis population or the primary treatment effect from those records.
+
 The registered creatine study CRECKET had a stated 45-person enrollment and follow-up ending in 2015. Japanese conference abstracts document operations, and the public protocol is identifiable. The numerical primary clinical outcome and actual analysis population were not located in the targeted source review. A distinct 52-person observational biomarker study cannot substitute for it. Missing public results do not imply a negative or positive trial.
 
 Sources: [UMIN000012503 registry](https://center6.umin.ac.jp/cgi-open-bin/ctr_e/ctr_view.cgi?recptno=R000014611), [2016 Japanese conference supplement MSP-18-3/4](https://neurology-jp.org/Journal/public_pdf/56_supplement_03.pdf).
+
+## Further interpretation notes · 17 December 2026
+
+- **TE-04 and TE-05.** The [sponsor’s walking chart](https://www.ajpharm.com/uploads/ckeditor/files/2026-04-08_170612_704.pdf#page=15) suggests 11 of 15 apparent responders received active treatment. The within-arm readings are 11/17 and 4/6. The relation of six plotted placebo observations to the eight on the previous slide remains unclear. Here “missing” means unaccounted for in this chart comparison. [Sensitivity check](../review-notes.md#what-the-numbers-can-support)
+- **TE-08 and TE-09.** Reconcile serious-event definitions and reporting windows before comparing counts. Treat pooled records as potentially overlapping. [TE-08](../review-notes.md#te-08) · [TE-09](../review-notes.md#te-09)
+- **TE-11.** The [adjusted treatment-by-time estimand](https://cdn.clinicaltrials.gov/large-docs/12/NCT06411912/Prot_SAP_000.pdf#page=54) and the [unadjusted last-visit reconstruction](../pioneer-endpoint-audit/README.md) answer different questions. The latter cannot establish equivalence or replace the trial analysis.

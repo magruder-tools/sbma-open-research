@@ -1,5 +1,7 @@
 # Priority independent-validation questions
 
+**17 December 2026** · The [13 open clarification requests](review-notes.md#clarification-needed) complement this earlier priority list. The three corrected CO-16 employment labels are separate from the three outstanding numerical questions. The [review register](review_register.jsonl) also records challenges for entries outside this list.
+
 These are scoped opportunities to turn preliminary secondary work into stronger evidence. Ranked by clarity of the unresolved question, potential use to existing studies, and feasibility of independent source/data verification. Ranking is an editorial judgment, not a clinical priority ranking. No individual-level data are requested here.
 
 | Priority | Evidence | What would resolve the question? | Why it matters |

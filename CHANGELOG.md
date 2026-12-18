@@ -1,5 +1,12 @@
 # Research correction and release history
 
+## 2026-12-17 · Review of the public research register
+
+- Added [dated qualifications and follow-up questions](research/review-notes.md) for 57 evidence IDs. The 13 items marked for clarification remain open.
+- Published separate [CO-16 employment labels](research/prism-table-audit/rows-reviewed.csv) and [recalculated audit](research/prism-table-audit/audit-reviewed.csv). All counts and all three numerical flags are unchanged.
+- Clarified the CRECKET enrollment target, PRISM fatigue test assumptions, SBMAFC denominator, sponsor chart, biomarker interpretation and repeated use of study material. Added [machine-readable review notes](research/review_register.jsonl) and [verification instructions](research/review-notes.md#reproduce-the-checks).
+- The original files, calculations and historical releases remain available. This is an annotation to the working branch. It does not change the archived v0.4.0 release.
+
 ## v0.4.0 — 2026-12-01
 
 - Five new entries: CO-18/19, TE-13, DE-11, ME-09 across natural history, patient-reported outcome coverage, human exercise trial evidence, survey ascertainment and published human biomarker interpretation.

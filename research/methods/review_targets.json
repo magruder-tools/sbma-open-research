@@ -1,0 +1,56 @@
+{
+  "research/bvs857-missingness-audit/reproduce.py": [
+    "research/bvs857-missingness-audit/results.csv"
+  ],
+  "research/clinical-ascertainment/reproduce.py": [
+    "research/clinical-ascertainment/results.csv"
+  ],
+  "research/clinical-evidence/prism_fatigue_check.py": [
+    "research/clinical-evidence/prism_fatigue_results.csv"
+  ],
+  "research/exercise-pilot-audit/reproduce.py": [
+    "research/exercise-pilot-audit/results.csv"
+  ],
+  "research/functional-composite-audit/analysis.py": [
+    "research/functional-composite-audit/results.csv"
+  ],
+  "research/japan-certificate-demography/reproduce.py": [
+    "research/japan-certificate-demography/annual_summary.csv",
+    "research/japan-certificate-demography/decomposition_by_age.csv",
+    "research/japan-certificate-demography/decomposition_summary.csv"
+  ],
+  "research/methods/recompute_aggregates.py": [
+    "research/methods/aggregate_results.csv"
+  ],
+  "research/natural-history-missingness/analysis.py": [
+    "research/natural-history-missingness/results.csv"
+  ],
+  "research/participation-survey-audit/reproduce.py": [
+    "research/participation-survey-audit/difference_bounds.csv",
+    "research/participation-survey-audit/invitation_bounds.csv",
+    "research/participation-survey-audit/item_solutions.csv",
+    "research/participation-survey-audit/item_compatibility.csv"
+  ],
+  "research/patient-priority-coverage/analysis.py": [
+    "research/patient-priority-coverage/conditional_overlap_bounds.csv",
+    "research/patient-priority-coverage/coverage_summary.csv"
+  ],
+  "research/pioneer-endpoint-audit/analysis.py": [
+    "research/pioneer-endpoint-audit/results.csv"
+  ],
+  "research/prism-table-audit/analysis.py": [
+    "research/prism-table-audit/audit.csv",
+    "research/prism-table-audit/results.txt"
+  ],
+  "research/sleep-outcomes/reproduce_sleep.py": [
+    "research/sleep-outcomes/sleep-results.txt"
+  ],
+  "research/urinary-biomarker-audit/reproduce.py": [
+    "research/urinary-biomarker-audit/multiplicity_summary.csv",
+    "research/urinary-biomarker-audit/urinary_mean_profile.csv",
+    "research/urinary-biomarker-audit/walking_correlations.csv"
+  ],
+  "research/methods/build_evidence_index.py": [
+    "research/evidence_index.csv"
+  ]
+}

@@ -52,3 +52,9 @@ Sources: [Ni et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC4374859/), Table 1
 The 2024 Slovak report covering December 2023 describes 72 male patients, with 29 female carriers in the English abstract and 31 in the article body. Using 5,424,687 residents, the former total gives 18.6 per million; the latter gives 19.0 per million. The 72 male patients alone give 13.27 per million total residents. These arithmetic ratios are not confirmed point prevalence of living affected residents. Population date, status and carrier denominator require clarification.
 
 Sources: [Slovak report](https://nmo.sk/files/7publikacia_2025-P.Spalek-H.Zelinkova-K.Lexov.pdf), [national population source](https://slovak.statistics.sk/ExportPdf2/PdfExportSrvlt?Document=0b6312c8-bb82-4d54-aaa3-891c5b6deb1b).
+
+## Interpretation notes · 17 December 2026
+
+- **DE-04.** Check which records have direct provider entries before using a broader inclusion count to evaluate coding accuracy. [Case definition](../review-notes.md#de-04)
+- **DE-06.** Interpret the headline narrowly. The selected-cohort errors describe one fixed model of recalled weakness onset. They cannot rule out better prediction with other data or models. [Calibration check](../review-notes.md#de-06)
+- **DE-07.** Keep carrier status, clinical status, residence and index date separate. A ratio from the reported totals alone cannot establish point prevalence. [Registry question](../review-notes.md#de-07)

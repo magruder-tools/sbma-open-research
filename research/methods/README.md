@@ -1,5 +1,7 @@
 # Reproducibility, evidence provenance and research operations
 
+The [17 December review](../review-notes.md#reproduce-the-checks) includes an offline verifier, a rerun of 15 programs on temporary copies and a separate check of public mouse expression data. Read the [field guide](evidence_index_README.md) before importing results. Historical checksum files remain in place, including five entries sensitive to line endings.
+
 SBMA Open Research · v0.4.0 · 1 December 2026
 
 These are preliminary secondary analyses and research questions. Evidence labels are defined in the [index](../README.md). Sources are public, and no participant-level clinical files are redistributed.

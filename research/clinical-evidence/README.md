@@ -1,5 +1,10 @@
 # Two reproducibility questions in published SBMA clinical evidence
 
+> [!IMPORTANT]
+> **CO-01 · 17 December 2026**
+>
+> Treat 232 as total enrollment. The [reported fatigue percentage](https://kennedysdisease.org/file_download/d1574975-3418-4b79-ae29-14887a0ca1fa#page=6) does not by itself establish the item denominator. The paper describes Fisher exact tests and adjustment for multiple comparisons. We assumed a binary comparison and the probability-ordered two-sided convention. The [reconstruction](prism_fatigue_check.py) requires confirmation of the actual counts, outcome, tail definition and multiplicity procedure. [Review note](../review-notes.md#co-01)
+
 SBMA Open Research | research snapshot v0.1.0 | 30 November 2026
 
 ## Summary

@@ -1,5 +1,10 @@
 # SBMA Open Research
 
+> [!IMPORTANT]
+> **Before citing · 17 December 2026**
+>
+> Read the [corrections and open questions](research/review-notes.md) alongside the original snapshot. Three PRISM employment labels were corrected in a [separate transcription](research/prism-table-audit/rows-reviewed.csv). CRECKET lists a target of 45. The functional composite analysis does not establish a paired sample of 49. The [review register](research/review_register.jsonl) gives a source location, challenge and next check for each of the 57 IDs.
+
 An independent research initiative supporting open, reproducible research into spinal and bulbar muscular atrophy (SBMA), also known as Kennedy's disease.
 
 ## Research snapshot v0.4.0

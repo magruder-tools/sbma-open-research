@@ -6,6 +6,11 @@ SBMA Open Research · 1 December 2026
 
 **Status: conditional aggregate reproducibility check; actual estimator and endpoint-specific denominators unresolved.**
 
+> [!IMPORTANT]
+> **Review · 17 December 2026**
+>
+> A compatible calculation cannot identify the estimator used in the trial. The [crossover design](https://clinicaltrials.gov/study/NCT02156141) makes sequence, carryover, missing outcomes and the participant as the unit of analysis important. Seek endpoint-specific counts, paired estimates and the randomized first-period contrast. [Review note](../review-notes.md#te-13)
+
 Heje et al. (2019) randomized ten people with SBMA (five to each of two sequences). In the abstract, the training-period results summarize eight completers and two fitness measures. One withdrawal was attributed to personal reasons and the other to lack of adherence. The trial's registry identifies both maximum oxygen consumption (VO2max) and maximum workload (Wmax) as components of its incremental-test primary outcome. The publisher abstract reports:
 
 | Fitness measure | Mean change and plus-minus value | Printed p-value |

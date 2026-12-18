@@ -92,3 +92,10 @@ Source: [Araki et al.](https://doi.org/10.1212/WNL.0000000000000434), [full stud
 Six of 14 retained symptom themes in the PRISM study have no dedicated SBMAFRS item, including fatigue, pain and social satisfaction. Related broad domains appear in the SBMA Health Index; development cohorts may share participants. This is a content mapping, and responsiveness and independent validation require outcome studies.
 
 Sources: [PRISM-SBMA](https://doi.org/10.1212/CPJ.0000000000200213); [SBMAFRS Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC5608513/); [SBMA Health Index domains](https://www.urmc.rochester.edu/chet/our-expertise/outcomes/spinal-bulbar-muscular-atrophy-health-index).
+
+## Interpretation notes · 17 December 2026
+
+- **CO-01.** The probability-ordered two-sided Fisher convention is a project assumption. For fatigue, distinguish the study total from the item denominator. See [method qualification](../clinical-evidence/README.md) and [PRISM Table 3](https://kennedysdisease.org/file_download/d1574975-3418-4b79-ae29-14887a0ca1fa#page=6).
+- **CO-05 and CO-09.** Repeated intervals from one participant can be correlated. Group trajectories cannot identify the order of change in individuals. [CO-05](../review-notes.md#co-05) · [CO-09](../review-notes.md#co-09)
+- **CO-10.** The [reported discovery mean AUC](https://insight.jci.org/articles/view/176383) of 0.94 summarizes individual proteins. It gives no estimate of the out-of-sample accuracy of a combined 40-protein classifier. Check the [supplement, Figures 1–2](https://df6sxcketz7bb.cloudfront.net/manuscripts/176000/176383/jci.insight.176383.sd.pdf) and the controls used for each comparison.
+- **CO-11.** The cited series does not establish which cardiac MRI findings, if any, were present. Trace any such claim to a study using that modality. [Citation check](../review-notes.md#co-11)

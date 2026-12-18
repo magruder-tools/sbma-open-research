@@ -6,6 +6,11 @@
 
 **Status: Reproducible aggregate cross-check; source-author clarification outstanding.**
 
+> [!IMPORTANT]
+> **Review · 17 December 2026**
+>
+> Use the [reviewed rows](rows-reviewed.csv) and [reviewed audit](audit-reviewed.csv) for employment categories. [Table 1, p. 3](https://kennedysdisease.org/file_download/d1574975-3418-4b79-ae29-14887a0ca1fa#page=3) identifies 47 on disability, 4 neither working nor on disability and 83 retired. The [original rows](rows.csv) and [original audit](audit.csv) preserve our earlier label errors. This update leaves every numeric field intact. The three separate arithmetic questions below remain open. See [reproduction instructions](../review-notes.md#reproduce-the-checks).
+
 PRISM-SBMA [1] reports patient-reported disease impact in an international sample of 232 people. We independently transcribed 41 printed count–percentage pairs from eight blocks in Tables 1 and 2 and tested whether the counts could yield the printed percentages at plausible block denominators. Three pairs cannot be reconciled with any tested denominator, even allowing either standard rounding or truncation at the displayed precision.
 
 | Source locator | Printed count | Printed percentage | Percentage implied by count and plausible denominator |

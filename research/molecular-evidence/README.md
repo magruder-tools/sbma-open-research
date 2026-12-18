@@ -61,3 +61,9 @@ Sources: [GSE297069](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE29706
 GSE220080 has four control and three affected mouse samples in the focused comparison. Array-chip identifiers appear partly confounded with group, and source filtering affects which probes can be observed. Report this as a descriptive comparison; apparent agreement across models is not independent replication or a calibrated estimate.
 
 Source: [GSE220080](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220080).
+
+## Interpretation notes · 17 December 2026
+
+For **ME-01 and ME-02**, the comparator for the higher Eda2r finding is wild type. In the [52-week mouse muscle data](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305395) from [Kuo et al.](https://doi.org/10.1172/jci.insight.203215), the treated-mutant to wild-type ratios are approximately 3.001 and 2.228 under counts per million and median-ratio scaling, respectively. Against mutant vehicle, the corresponding ratios are 0.929 and 1.104. The apparent direction therefore depends on normalization. The [authors’ Supplemental Table 4](https://df6sxcketz7bb.cloudfront.net/manuscripts/203000/203215/jci.insight.203215.sdt4.xlsx), ASO vs. vehicle sheet, row 8894, reports log2 fold change +0.142 and adjusted P ≈ 0.516. These estimates leave the treatment effect uncertain. No inference of pathway activity or human benefit follows.
+
+The [recheck script](recheck_counts.py) uses four animals per group. See [input files and instructions](../review-notes.md#mouse-expression-check) to repeat the comparison. For other entries, check [prior work before proposing novelty](../review-notes.md#me-05) and [donor identities before counting clones](../review-notes.md#me-06).

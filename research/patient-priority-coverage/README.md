@@ -6,6 +6,11 @@ SBMA Open Research · 1 December 2026 · exploratory secondary evidence analysis
 
 **Status: Reproducible descriptive concept crosswalk and conditional aggregate overlap bounds; not a validation study.**
 
+> [!IMPORTANT]
+> **Review · 17 December 2026**
+>
+> “Independent” describes two coding passes on the [same themes and scale items](theme_mapping.csv). Their agreement cannot establish independent cohort replication, patient endorsement, or sensitivity to change. Patient and clinician adjudication remains an [open check](../review-notes.md#co-19).
+
 The original SBMA Functional Rating Scale (SBMAFRS) measures functional impairment through 14 items. The 2023 PRISM-SBMA study of 232 survey participants describes 18 themes, of which 14 were selected for the main subgroup analysis. The 2026 SBMA Health Index (SBMA-HI) development paper and University of Rochester instrument description document a patient-reported measure with 14 named symptom subscales. These instruments address different constructs. The present analysis asks whether the published concepts align, not whether one instrument performs better clinically.
 
 ### Explicit theme mapping

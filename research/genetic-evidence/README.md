@@ -51,3 +51,7 @@ Sources: [Ibañez et al.](https://doi.org/10.1038/s41591-024-03190-5), supplemen
 - Can the underlying biobank report matched aggregate calls by workflow and sex, separating missing and quality-filtered records?
 - How well do calls near the cutoff agree with independent reference sizing?
 - What is the calibration against independently ascertained clinical outcomes?
+
+## Interpretation notes · 17 December 2026
+
+The different eligible totals in GE-01 cannot reveal the extent of participant overlap, paired discordance or which assay is more accurate. The 5.66-fold bound in GE-02 applies to one threshold exercise with the exome criterion fixed. Comparing harmonized workflows would require paired classifications and consistent allele, sex and eligibility rules. [GE-01](../review-notes.md#ge-01) · [GE-02](../review-notes.md#ge-02) · [Boundary validation request](../review-notes.md#ge-04)

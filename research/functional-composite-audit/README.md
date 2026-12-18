@@ -6,6 +6,11 @@ SBMA Open Research · December 2026
 
 **Status: aggregate consistency audit conditional on conventional standard-error, standardized-response-mean and rounding definitions; clarification outstanding.**
 
+> [!IMPORTANT]
+> **Review · 17 December 2026**
+>
+> The actual paired sample sizes are unknown. [Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9581920/#Tab2) labels both visits with 54. The value 49 below comes from treating the printed summaries as continuous and assuming conventional formulas. For example, if 49 people each contributed an integer ALSFRS-R change with equal weight, rounding their mean to −0.74 would require an integer sum between −36.505 and −36.015. None exists. Check scoring, weighting, imputation and endpoint-specific denominators before interpreting the result. [Review note](../review-notes.md#co-17)
+
 Inagaki et al. (2022) developed the SBMA functional composite (SBMAFC), combining quantitative measurements from several physical-function domains. The study enrolled 97 people with SBMA; 54 reached the 48-week follow-up, after 43 entered other interventional studies. Table 2 gives baseline and 48-week column headers of 54 and reports mean changes, their standard errors (SE), and standardized response means (SRMs). These are sufficient to check several internal arithmetic identities without patient-level data.
 
 ### Main finding: all eight rows are inconsistent with a simple 54-person calculation
@@ -36,6 +41,12 @@ This is not evidence that five specified participants were excluded, nor proof t
 If the baseline and follow-up means use exactly the same equally weighted paired participants, then mean within-person change must equal follow-up mean minus baseline mean. For tongue pressure, the printed means of 18.8 and 17.9 kPa imply a difference of −0.90 kPa. Allowing both marginal means ordinary one-decimal rounding yields a conservative interval of −1.000 through −0.800 kPa. The reported mean change of −0.57 kPa allows an interval of −0.575 through −0.565 kPa. These intervals are disjoint. The remaining seven rows pass this conservative marginal-mean check.
 
 Different marginal and paired observation sets, weighting or another change estimator could reconcile this. Do not infer a correction to the clinical outcome.
+
+**Open check · 17 December 2026**
+
+An earlier project reading suggested 18.4 kPa in [Supplementary Table 1](https://pmc.ncbi.nlm.nih.gov/articles/instance/9581920/bin/41598_2022_22322_MOESM1_ESM.pdf). The supplement could not be reopened for this update. Check the value and population before using it. If 18.4 and 17.9 were the appropriate rounded means, their difference could accommodate −0.57 kPa. We retain the 18.8 printed in [Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC9581920/#Tab2) in the original input.
+
+There is a separate check using Table 2 alone. If the same people contributed both visits with equal weights and ordinary sample SDs, the SD of paired changes must be at least the absolute difference of the two marginal SDs. This follows because the correlation cannot exceed one. Allowing rounding, the printed 7.2 and 3.4 imply a lower bound of 7.15 − 3.45 = 3.70 kPa. The printed change and SRM under the conventional formula imply at most 0.575 / 0.16825 ≈ 3.42 kPa. Check the observation sets, estimators and reporting conventions before interpreting the difference. The [review verifier](../methods/verify_review.py) shows the arithmetic.
 
 ### Interpretation of responsiveness
 
