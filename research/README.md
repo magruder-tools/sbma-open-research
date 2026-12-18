@@ -7,6 +7,10 @@
 >
 > For automated use, join [review_register.jsonl](review_register.jsonl) to [evidence_index.csv](evidence_index.csv) by ID using the [field guide](methods/evidence_index_README.md).
 
+## Working supplement · 17 December 2026
+
+[Read the biomarker and muscle RNA cross-checks](biomarker-cross-checks/README.md). The reported EDA2R–creatinine correlation changes direction between the NIH and UCL cohorts. The supplement includes eight exploratory notes, a follow-up to BP-02 and code to reproduce 17 aggregate tables. The 57-entry release below remains a separate snapshot.
+
 ## Research snapshot v0.4.0 · 1 December 2026
 
 57 source-linked research findings and open questions across five domains, with a separate reproducibility workbench. This is an evolving public secondary-research collection. No external scientific review has been documented. Independent review is invited.

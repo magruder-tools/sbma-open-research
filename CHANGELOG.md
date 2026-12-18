@@ -1,5 +1,9 @@
 # Research correction and release history
 
+## 2026-12-17 · Working supplement on blood biomarkers and muscle RNA
+
+- Added [eight exploratory notes and a follow-up to BP-02](research/biomarker-cross-checks/README.md), with reproducibility checks for 17 aggregate tables. These are outside the 57-entry v0.4.0 register.
+
 ## 2026-12-17 · Review of the public research register
 
 - Added [dated qualifications and follow-up questions](research/review-notes.md) for 57 evidence IDs. The 13 items marked for clarification remain open.

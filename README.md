@@ -7,6 +7,10 @@
 
 An independent research initiative supporting open, reproducible research into spinal and bulbar muscular atrophy (SBMA), also known as Kennedy's disease.
 
+## Working supplement · 17 December 2026
+
+[Read the biomarker and muscle RNA cross-checks](research/biomarker-cross-checks/README.md). The reported EDA2R–creatinine correlation changes direction between the NIH and UCL cohorts. The supplement includes eight exploratory notes, a follow-up to BP-02 and code to reproduce 17 aggregate tables. The 57-entry release below remains a separate snapshot.
+
 ## Research snapshot v0.4.0
 
 **Current release:** [v0.4.0](https://github.com/magruder-tools/sbma-open-research/releases/tag/v0.4.0). All-version archive: [Zenodo concept DOI 10.5281/zenodo.24697868](https://doi.org/10.5281/zenodo.24697868). Prior verified archive: [v0.3.0 · DOI 10.5281/zenodo.24728354](https://zenodo.org/records/24728354).

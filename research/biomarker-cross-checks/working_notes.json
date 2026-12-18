@@ -1,0 +1,206 @@
+[
+  {
+    "id": "BP-10",
+    "title": "EDA2R and creatinine point in opposite directions across cohorts",
+    "method": "Exploratory",
+    "finding": "Blood EDA2R was higher in SBMA than in controls in both cohorts. Within SBMA, its reported correlation with creatinine was −0.721 at NIH and +0.718 at UCL. This was the largest shift among 40 proteins.",
+    "limit": "Thirty creatinine associations switched signs. The two EDA2R P values adjusted across 40 comparisons were 0.0075 and 0.122. The cohorts may differ in visits, composition and modeling.",
+    "next": "Compare one baseline visit per person, then separate differences between participants from changes within participants.",
+    "refs": [
+      [
+        "Tebbenkamp et al. • Figures 2, 4 and 5",
+        "https://insight.jci.org/articles/view/176383"
+      ],
+      [
+        "Tebbenkamp • supporting workbook",
+        "https://df6sxcketz7bb.cloudfront.net/manuscripts/176000/176383/jci.insight.176383.sdval.xlsx"
+      ]
+    ],
+    "topic": "Blood biomarkers"
+  },
+  {
+    "id": "BP-11",
+    "title": "Does starting S1P track later functional decline?",
+    "method": "Conditional bound",
+    "finding": "In 21 people, the approximate correlation of initial S1P with three-year ALSFRS-R change lies between −0.048 and +0.085 under a ±5 ng/mL plot-reading assumption. The percentage change differed between outcome-defined groups.",
+    "limit": "The bounds require the same people and scales in all four panels and correct score readings. They describe this sample only.",
+    "next": "Check continuous changes against baseline S1P and absolute S1P change on the original paired observations.",
+    "refs": [
+      [
+        "Jung et al. • Table 2 and Figure 5A",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13161591/"
+      ],
+      [
+        "Jung • Figure S3A",
+        "https://pmc-oa-opendata.s3.amazonaws.com/PMC13161591.1/jcn-22-327-s003.pdf"
+      ]
+    ],
+    "topic": "Blood biomarkers"
+  },
+  {
+    "id": "ME-10",
+    "title": "Fn14 as a comparison for Eda2r",
+    "method": "Exploratory",
+    "finding": "Of 92 mouse plasma proteins, 67 matched the 52-week RNA table. Eda2r and Fn14 passed an exploratory screen that also required higher muscle RNA in two other disease models.",
+    "limit": "Both survival P values became 0.073 after adjustment across 92 tests. Human Fn14 evidence was stronger at NIH than UCL.",
+    "next": "Compare both receptors in independent, tissue-matched datasets with measures of muscle injury.",
+    "refs": [
+      [
+        "Tebbenkamp et al. • Figures 2, 4 and 5",
+        "https://insight.jci.org/articles/view/176383"
+      ],
+      [
+        "Tebbenkamp • supporting workbook",
+        "https://df6sxcketz7bb.cloudfront.net/manuscripts/176000/176383/jci.insight.176383.sdval.xlsx"
+      ],
+      [
+        "Kuo et al. • methods and supplements",
+        "https://insight.jci.org/articles/view/203215"
+      ],
+      [
+        "Kuo • Table S7",
+        "https://df6sxcketz7bb.cloudfront.net/manuscripts/203000/203215/jci.insight.203215.sdt7.xlsx"
+      ],
+      [
+        "Fn14 and denervation",
+        "https://pubmed.ncbi.nlm.nih.gov/20308426/"
+      ]
+    ],
+    "topic": "Genetics and muscle biology"
+  },
+  {
+    "id": "ME-11",
+    "title": "Lower Eda drives the late RNA contrast",
+    "method": "Exploratory",
+    "finding": "In 52-week mutant mice, total Eda was 0.566× after AR lowering versus vehicle. Eda2r was 1.104× with adjusted P = 0.516. The Eda2r/Eda RNA ratio rose 1.97×, mainly because Eda fell.",
+    "limit": "Four animals per group. Denervation and unloading also increased the ratio. Two affected human lines responded in opposite directions to a different drug.",
+    "next": "Check cell composition and separately measured ligand forms before inferring receptor activity.",
+    "refs": [
+      [
+        "Kuo • Table S4",
+        "https://df6sxcketz7bb.cloudfront.net/manuscripts/203000/203215/jci.insight.203215.sdt4.xlsx"
+      ],
+      [
+        "GSE305395",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305395"
+      ],
+      [
+        "GSE297069",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297069"
+      ],
+      [
+        "GSE217928",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217928"
+      ],
+      [
+        "GSE240814",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE240814"
+      ]
+    ],
+    "topic": "Genetics and muscle biology"
+  },
+  {
+    "id": "ME-12",
+    "title": "An AR100Q test challenges a proposed distinction",
+    "method": "Exploratory",
+    "finding": "In two-month AR100Q quadriceps the Eda2r/Fn14 ratio rose 2.20× versus wild type. A twofold shift can occur in this SBMA model as well as after loss of nerve supply.",
+    "limit": "Omitting one library gave 1.64–3.11×. Of nine Eda translations in Ensembl 102, none exactly matched curated A2. This does not establish absence of A2 in tissue.",
+    "next": "Confirm the transcript reference, isoform-specific support and age-matched replication.",
+    "refs": [
+      [
+        "GSE221480",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221480"
+      ],
+      [
+        "Marchioretti et al.",
+        "https://pubmed.ncbi.nlm.nih.gov/36746942/"
+      ],
+      [
+        "Mouse Eda • O54693",
+        "https://www.uniprot.org/uniprotkb/O54693/entry"
+      ],
+      [
+        "Receptor selectivity",
+        "https://pubmed.ncbi.nlm.nih.gov/11039935/"
+      ],
+      [
+        "Ehmsen et al. • paired denervation",
+        "https://doi.org/10.1038/s41597-019-0185-4"
+      ]
+    ],
+    "topic": "Genetics and muscle biology"
+  },
+  {
+    "id": "ME-13",
+    "title": "Where Eda2r is detected in mouse muscle",
+    "method": "Conditional bound",
+    "finding": "Published cluster frequencies and rounded detection fractions place 55.2–55.6% of Eda2r-positive nuclei outside the 113Q-myo and myotendinous junction groups, assuming each group was compared with its complement.",
+    "limit": "Pooled positive nuclei do not measure total RNA or prove a cellular origin. There is no treated group in these matrices.",
+    "next": "Confirm denominators and obtain per-mouse cluster counts and detection rates.",
+    "refs": [
+      [
+        "Kuo et al. • methods and supplements",
+        "https://insight.jci.org/articles/view/203215"
+      ],
+      [
+        "Kuo • Table S2",
+        "https://df6sxcketz7bb.cloudfront.net/manuscripts/203000/203215/jci.insight.203215.sdt2.xlsx"
+      ],
+      [
+        "Kuo • Table S3",
+        "https://df6sxcketz7bb.cloudfront.net/manuscripts/203000/203215/jci.insight.203215.sdt3.xlsx"
+      ],
+      [
+        "GSE305396",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305396"
+      ]
+    ],
+    "topic": "Genetics and muscle biology"
+  },
+  {
+    "id": "QA-05",
+    "title": "The deposited nucleus counts need reconciliation",
+    "method": "Source audit",
+    "finding": "Two matrix readers counted 36,007 columns. At most 27,033 meet the stated mitochondrial cutoff, 183 fewer than the reported 27,216. Mutant Eda2r remained higher across all five filter settings.",
+    "limit": "The paper used HDF5 and GEO provides text matrices. Different upstream versions or feature lists may explain the difference.",
+    "next": "Confirm the source files, retained barcodes and counts at each filter.",
+    "refs": [
+      [
+        "GSE305396",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305396"
+      ],
+      [
+        "Kuo et al. • methods and supplements",
+        "https://insight.jci.org/articles/view/203215"
+      ],
+      [
+        "Kuo • Table S1",
+        "https://df6sxcketz7bb.cloudfront.net/manuscripts/203000/203215/jci.insight.203215.sdt1.xlsx"
+      ]
+    ],
+    "topic": "Evidence verification"
+  },
+  {
+    "id": "QA-06",
+    "title": "Two mouse study descriptions conflict with sample labels",
+    "method": "Source audit",
+    "finding": "For GSE221480, two-month records and archive names indicate three mutants and four controls, reversing the summary. For GSE305395, the design assigns treatment to mutants despite recurring wild-type protocol text.",
+    "limit": "The analysis follows the individual records. These differences do not establish sample swaps.",
+    "next": "Ask the data submitters to confirm the final design matrices.",
+    "refs": [
+      [
+        "GSE221480",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221480"
+      ],
+      [
+        "GSE305395",
+        "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305395"
+      ],
+      [
+        "Kuo et al. • methods and supplements",
+        "https://insight.jci.org/articles/view/203215"
+      ]
+    ],
+    "topic": "Evidence verification"
+  }
+]

@@ -1,0 +1,6 @@
+lab,n,NIH_positive,UCL_positive,same_r,same_t,UCL_constant_best,marginal_random_expected,spearman_r
+ALT,40,37,36,39,40,36,33.6,0.18986866792
+AST,40,37,37,36,36,37,34.45,0.15440900563
+CK,40,38,38,40,39,38,36.2,0.48236397749
+Creatinine,40,4,30,10,14,30,12,-0.39230769231
+Glucose,40,35,3,6,6,37,7.25,0.20581613508
