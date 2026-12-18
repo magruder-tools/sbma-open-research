@@ -42,3 +42,5 @@ Let a and b now be retained D means for the 18 and 86. U and V are their within-
 **Impact 4/10** for researchers separating a blood association from a skeletal outcome. Confidence high in the conditional algebra, low in a metabolic explanation and uncertain for the unreported ceiling. Potential 6/10 if an independent cohort reproduces the adjusted association after accounting for diet, supplementation, season, body composition, mobility and age. Obtain the time definition for the fracture count and correlations on a common sample before any mediation interpretation. The actual 104-person covariance matrix would supersede these limits.
 
 **Forecasts.** At 07:26 after seeing marginal associations, we expected a negative history-adjusted CAG–D correlation. The missing-value ceiling was developed subsequently to probe the reverse comparison. [Primary calculations](results/vitamin_primary.csv) · [Ceiling sensitivity](results/vitamin_sensitivity.csv) · [Code](src/vitamin.py). Run `python3 -B src/vitamin.py` with the same environment as [B08j](repeat.md).
+
+[B08l · Testing the reported group comparisons](test-choice.md)
