@@ -1,0 +1,7 @@
+arm,possible_universe_n,walk_change_at_most_m,min_also_post_ge1
+A,100,-2.5,10
+A,98,-2.5,12
+A,88,-2.5,22
+P,99,-25.0,11
+P,98,-25.0,12
+P,88,-25.0,22

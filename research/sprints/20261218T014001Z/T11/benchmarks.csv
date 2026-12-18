@@ -1,0 +1,3 @@
+arm,score48_min,score48_max,baseline_min,frs_early_end,walk_early_end,walk_n144,walk_change144,walk_baseline_sd
+A,27,47,31,-0.4,-24.2,88,-46.9,141.90
+P,29,47,31,-0.1,-14.0,88,-53.3,132.01

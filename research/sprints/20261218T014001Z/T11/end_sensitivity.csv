@@ -1,0 +1,7 @@
+metric,arm,n144,not_at144,implied_last_change_lo,implied_last_change_hi
+FRS,A,90,10,-3.1,-2.7
+FRS,P,92,7,-4.28571429,-3.71428571
+QMG,A,90,10,0.1,0.1
+QMG,P,91,8,0.375,0.625
+QOL,A,90,10,1.0,1.0
+QOL,P,92,7,3.28571429,3.28571429

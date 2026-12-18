@@ -1,0 +1,7 @@
+metric,k_per_100m,stage,estimate,lo95_with_rounding
+increment,0.6,baseline,1.1427,0.713951
+increment,0.6,change,0.4806,0.05148
+increment,0.6,distance_loss,50.1,40.18405
+pulse_increment,5.0,baseline,0.3475,-2.76403
+pulse_increment,5.0,change,2.805,0.053947
+pulse_increment,5.0,distance_loss,50.1,40.18405
