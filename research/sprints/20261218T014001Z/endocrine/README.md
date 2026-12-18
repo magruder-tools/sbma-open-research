@@ -1,0 +1,9 @@
+# H01–03 | How often is the androgen sensitivity index high in the community?
+
+AI-assisted preliminary research · 18 December 2026 · Forecasts recorded at 08:47 UTC, before the paired LH analysis. Exposure to testosterone and several other summaries in T19 preceded these forecasts.
+
+Use [NHANES August 2021–August 2023, TST_L](https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2021/DataFiles/TST_L.htm) linked to the examination data. First use men ages 27–78 with the phlebotomy weights, calibrated to age 57.3 ± 10.2 in [Querin et al., Results and Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4975824/#JNNP2015311305TB2). Their Italian study has its own 60 age-matched controls. Use the US survey to check how portable the threshold is. It cannot replace a contemporaneous clinical comparison. [B06](../hormones/) describes another cohort's unit problem.
+
+- **H01.** For LH in IU/L times testosterone in nmol/L, predict a mean of 65–90 and 8–18% above 138. Expect a rise of at least 10 percentage points from the 30s to the 70s. A reference proportion near the Italian 26/73 would weaken the case for using this threshold out of context. Compare 120, collection conditions, healthy restrictions and alternative age targets.
+- **H02.** Predict marginal shifts of the two hormones account for most of the Italian group mean gap. Reweighting community measurements to the reported component means and spreads could give at least half the observed fraction of high products without specifying any disease-related correlation. Check support and concentration of weights before drawing conclusions.
+- **H03.** Test associations with sex hormone-binding globulin and age. Assess whether both components being high conveys different information from a high product. Neither association tests receptor function directly. Treat these as research questions, without recommending a diagnostic rule.

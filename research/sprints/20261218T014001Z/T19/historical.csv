@@ -1,0 +1,6 @@
+test,units,n,mean,se,ci_lo,ci_hi,min,max,normal_lo,normal_hi,below_pct,above_pct,control,control_se,control_se_precision,mark_below
+TST,ng/dL,57,621,35,553,689,187,1570,240,950,4,9,520,4,1,0.0001
+FREE,ng/dL,57,14,1,12,15,4,26.7,9,30,14,0,10,0.1,0.1,0.0001
+DHT,ng/dL,57,45,3,38,51,4,157,30,85,28,4,26,0.4,0.1,0.0001
+AND,ng/dL,57,100,9,82,118,41,518,40,150,0,5,121,3,1,0.05
+EST,pg/mL,57,60,4,52,68,25,163,,56,0,39,38,1,1,0.0001
