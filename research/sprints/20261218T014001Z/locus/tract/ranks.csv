@@ -1,0 +1,776 @@
+protein,group,n_incl,other_down,other_male_min,other_male_max,ndelta_rank,udelta_rank,nt_rank,ut_rank,total_rank,worst_delta_rank,worst_t_rank
+SPINT3,all,2914,400,-1.38027,1.573654,1.0,144.0,2.0,674.0,5.0,2.0,16.0
+SPINT3,tract,25,6,-0.80002527,1.56167,1.0,1.0,1.0,4.0,1.0,1.0,2.0
+SPINT3,principal,21,3,-0.80002527,1.5391651,1.0,2.0,1.0,4.0,1.0,1.0,2.0
+SPINT3,epididymis,16,5,-0.80002527,1.5391651,1.0,1.0,1.0,3.0,1.0,1.0,2.0
+SPINT3,top_male_100,100,27,0.49036028,1.573654,1.0,2.0,2.0,16.0,3.0,2.0,6.0
+SPINT3,arm_hits,10,2,-0.20952511,1.573654,1.0,1.0,1.0,2.0,1.0,1.0,2.0
+SPINT3,trial_both_down,33,10,-0.42465198,1.573654,1.0,1.0,1.0,5.0,2.0,1.0,3.0
+SPINT3,sex_same_30,31,9,0.17578703,0.92236679,1.0,1.0,1.0,8.0,1.0,1.0,3.0
+SPINT3,sex_30,31,8,0.71145243,1.56167,1.0,2.0,2.0,7.0,3.0,2.0,4.0
+SPINT3,detect_same_30,31,5,-0.3817767,0.51610262,1.0,1.0,1.0,6.0,1.0,1.0,3.0
+SPINT3,detect_30,31,11,-0.72547498,0.56684797,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+SPINT3,joint_same_30,31,9,0.11870897,0.92236679,1.0,1.0,1.0,8.0,1.0,1.0,3.0
+SPINT3,joint_30,31,10,0.61238466,1.56167,1.0,2.0,2.0,6.0,3.0,2.0,5.0
+SPINT3,full_same_30,31,9,-0.015840814,0.92236679,1.0,7.0,1.0,13.0,1.0,1.0,2.0
+SPINT3,full_30,31,7,0.36061055,1.56167,1.0,1.0,1.0,4.0,2.0,1.0,2.0
+SPINT3,sex_same_100,101,14,0.047018041,0.92236679,1.0,8.0,1.0,36.0,1.0,1.0,3.0
+SPINT3,sex_100,101,26,0.48840121,1.56167,1.0,2.0,2.0,15.0,3.0,2.0,5.0
+SPINT3,detect_same_100,101,15,-0.39729359,0.92236679,1.0,9.0,1.0,37.0,1.0,1.0,3.0
+SPINT3,detect_100,101,22,-0.81651588,0.84591309,1.0,4.0,2.0,10.0,3.0,2.0,3.0
+SPINT3,joint_same_100,101,13,0.0046274368,0.92236679,1.0,13.0,1.0,50.0,1.0,1.0,3.0
+SPINT3,joint_100,101,33,0.31186034,1.56167,1.0,3.0,2.0,18.0,3.0,2.0,8.0
+SPINT3,full_same_100,101,18,-0.10831651,0.92236679,1.0,21.0,1.0,48.0,1.0,1.0,3.0
+SPINT3,full_100,101,28,-0.0046283552,1.56167,1.0,6.0,2.0,18.0,3.0,2.0,5.0
+EDDM3B,all,2914,400,-1.38027,1.576283,7.0,477.0,5.0,614.0,6.0,10.0,12.0
+EDDM3B,tract,25,6,-0.80002527,1.576283,2.0,3.0,2.0,3.0,2.0,2.0,1.0
+EDDM3B,principal,21,3,-0.80002527,1.576283,2.0,3.0,2.0,3.0,2.0,2.0,1.0
+EDDM3B,epididymis,16,5,-0.80002527,1.576283,2.0,2.0,2.0,2.0,2.0,2.0,1.0
+EDDM3B,top_male_100,100,27,0.49036028,1.576283,4.0,7.0,3.0,15.0,4.0,5.0,5.0
+EDDM3B,arm_hits,10,2,-0.20952511,1.576283,2.0,2.0,2.0,1.0,2.0,2.0,1.0
+EDDM3B,trial_both_down,33,10,-0.42465198,1.576283,3.0,4.0,2.0,4.0,3.0,3.0,2.0
+EDDM3B,sex_same_30,31,9,0.17578703,0.92236679,1.0,4.0,1.0,7.0,1.0,1.0,2.0
+EDDM3B,sex_30,31,8,0.71145243,1.56167,3.0,5.0,2.0,7.0,3.0,3.0,4.0
+EDDM3B,detect_same_30,31,3,-0.34638828,0.92236679,1.0,4.0,1.0,6.0,1.0,1.0,1.0
+EDDM3B,detect_30,31,2,-0.80002527,0.61596911,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+EDDM3B,joint_same_30,31,9,0.14821877,0.92236679,1.0,5.0,1.0,7.0,1.0,1.0,2.0
+EDDM3B,joint_30,31,7,0.60953078,1.56167,3.0,5.0,2.0,7.0,3.0,3.0,5.0
+EDDM3B,full_same_30,31,9,0.11870897,0.92236679,1.0,4.0,1.0,6.0,1.0,1.0,2.0
+EDDM3B,full_30,31,10,0.59119368,1.5319822,3.0,5.0,2.0,7.0,3.0,3.0,5.0
+EDDM3B,sex_same_100,101,14,0.047018041,0.92236679,1.0,23.0,1.0,35.0,1.0,1.0,2.0
+EDDM3B,sex_100,101,26,0.48840121,1.56167,3.0,6.0,2.0,15.0,3.0,4.0,5.0
+EDDM3B,detect_same_100,101,14,-0.3817767,0.92236679,1.0,28.0,1.0,35.0,1.0,1.0,2.0
+EDDM3B,detect_100,101,11,-0.89494813,0.61596911,2.0,6.0,1.0,7.0,1.0,1.0,1.0
+EDDM3B,joint_same_100,101,15,0.0046274368,0.92236679,1.0,35.0,1.0,46.0,1.0,1.0,2.0
+EDDM3B,joint_100,101,32,0.36061055,1.56167,3.0,9.0,2.0,17.0,3.0,4.0,6.0
+EDDM3B,full_same_100,101,15,-0.0058473413,0.92236679,1.0,36.0,1.0,47.0,1.0,1.0,2.0
+EDDM3B,full_100,101,33,0.34914616,1.56167,3.0,7.0,2.0,17.0,3.0,4.0,6.0
+INSL3,all,2914,401,-1.38027,1.576283,1937.0,2721.0,1725.0,2380.0,2351.0,1970.0,1580.0
+INSL3,top_male_100,100,28,0.49036028,1.576283,64.0,80.0,61.0,71.0,66.0,62.0,55.0
+INSL3,arm_hits,10,3,-0.20952511,1.576283,7.0,9.0,7.0,8.0,8.0,7.0,6.0
+INSL3,trial_both_down,33,11,-0.42465198,1.576283,27.0,31.0,27.0,22.0,27.0,26.0,23.0
+INSL3,sex_same_30,31,3,0.19067629,1.4364997,10.0,24.0,8.0,23.0,17.0,9.0,7.0
+INSL3,sex_30,31,8,0.71145243,1.56167,23.0,24.0,21.0,21.0,21.0,20.0,18.0
+INSL3,detect_same_30,31,5,-0.26216297,0.84221372,17.0,25.0,16.0,21.0,20.0,16.0,14.0
+INSL3,detect_30,31,3,-0.36481053,1.56167,16.0,21.0,12.0,20.0,18.0,15.0,10.0
+INSL3,joint_same_30,31,3,0.12146775,1.4364997,11.0,23.0,9.0,22.0,19.0,10.0,8.0
+INSL3,joint_30,31,6,0.60953078,1.56167,21.0,23.0,20.0,20.0,19.0,18.0,17.0
+INSL3,full_same_30,31,4,0.066083563,1.4364997,11.0,25.0,10.0,25.0,21.0,10.0,9.0
+INSL3,full_30,31,8,0.54287682,1.56167,20.0,23.0,21.0,21.0,20.0,17.0,18.0
+INSL3,sex_same_100,101,8,0.053883764,1.4364997,48.0,88.0,41.0,82.0,79.0,45.0,40.0
+INSL3,sex_100,101,26,0.48840121,1.56167,64.0,80.0,61.0,71.0,66.0,61.0,55.0
+INSL3,detect_same_100,101,13,-0.41904833,1.4364997,46.0,89.0,44.0,78.0,70.0,49.0,41.0
+INSL3,detect_100,101,11,-0.47673656,1.56167,59.0,87.0,48.0,78.0,72.0,63.0,42.0
+INSL3,joint_same_100,101,14,0.0089204686,1.4364997,47.0,90.0,41.0,84.0,78.0,48.0,40.0
+INSL3,joint_100,101,30,0.34618767,1.56167,63.0,79.0,62.0,72.0,71.0,60.0,55.0
+INSL3,full_same_100,101,11,-0.04276694,1.4364997,45.0,89.0,39.0,84.0,79.0,45.0,38.0
+INSL3,full_100,101,30,0.31774338,1.56167,63.0,80.0,63.0,72.0,68.0,60.0,56.0
+KLK3,all,2914,401,-1.38027,1.576283,29.0,2753.0,124.0,2122.0,657.0,2111.0,770.0
+KLK3,tract,25,7,-0.80002527,1.576283,3.0,25.0,6.0,18.0,11.0,19.0,9.0
+KLK3,top_male_100,100,28,0.49036028,1.576283,8.0,83.0,15.0,59.0,30.0,67.0,38.0
+KLK3,sex_same_30,31,4,0.34712326,1.0504439,"name
+KLK3    1.5
+KLK3    1.5
+Name: ndelta, dtype: float64","name
+KLK3    19.5
+KLK3    19.5
+Name: udelta, dtype: float64","name
+KLK3    2.5
+KLK3    2.5
+Name: nt, dtype: float64","name
+KLK3    15.5
+KLK3    15.5
+Name: ut, dtype: float64","name
+KLK3    6.5
+KLK3    6.5
+Name: total, dtype: float64","name
+KLK3    16.5
+KLK3    16.5
+Name: worst_delta, dtype: float64","name
+KLK3    8.5
+KLK3    8.5
+Name: worst_t, dtype: float64"
+KLK3,sex_30,31,8,0.71145243,1.5319822,"name
+KLK3    3.5
+KLK3    3.5
+Name: ndelta, dtype: float64","name
+KLK3    24.5
+KLK3    24.5
+Name: udelta, dtype: float64","name
+KLK3    5.5
+KLK3    5.5
+Name: nt, dtype: float64","name
+KLK3    16.5
+KLK3    16.5
+Name: ut, dtype: float64","name
+KLK3    9.5
+KLK3    9.5
+Name: total, dtype: float64","name
+KLK3    22.5
+KLK3    22.5
+Name: worst_delta, dtype: float64","name
+KLK3    11.5
+KLK3    11.5
+Name: worst_t, dtype: float64"
+KLK3,detect_same_30,31,2,-0.36481053,0.80514208,"name
+KLK3    1.5
+KLK3    1.5
+Name: ndelta, dtype: float64","name
+KLK3    23.5
+KLK3    23.5
+Name: udelta, dtype: float64","name
+KLK3    1.5
+KLK3    1.5
+Name: nt, dtype: float64","name
+KLK3    17.5
+KLK3    17.5
+Name: ut, dtype: float64","name
+KLK3    5.5
+KLK3    5.5
+Name: total, dtype: float64","name
+KLK3    19.5
+KLK3    19.5
+Name: worst_delta, dtype: float64","name
+KLK3    6.5
+KLK3    6.5
+Name: worst_t, dtype: float64"
+KLK3,detect_30,31,3,-0.30949741,1.5319822,"name
+KLK3    1.5
+KLK3    1.5
+Name: ndelta, dtype: float64","name
+KLK3    22.5
+KLK3    22.5
+Name: udelta, dtype: float64","name
+KLK3    1.5
+KLK3    1.5
+Name: nt, dtype: float64","name
+KLK3    15.5
+KLK3    15.5
+Name: ut, dtype: float64","name
+KLK3    3.5
+KLK3    3.5
+Name: total, dtype: float64","name
+KLK3    16.5
+KLK3    16.5
+Name: worst_delta, dtype: float64","name
+KLK3    5.5
+KLK3    5.5
+Name: worst_t, dtype: float64"
+KLK3,joint_same_30,31,4,0.25589047,1.0504439,"name
+KLK3    1.5
+KLK3    1.5
+Name: ndelta, dtype: float64","name
+KLK3    18.5
+KLK3    18.5
+Name: udelta, dtype: float64","name
+KLK3    2.5
+KLK3    2.5
+Name: nt, dtype: float64","name
+KLK3    14.5
+KLK3    14.5
+Name: ut, dtype: float64","name
+KLK3    6.5
+KLK3    6.5
+Name: total, dtype: float64","name
+KLK3    16.5
+KLK3    16.5
+Name: worst_delta, dtype: float64","name
+KLK3    8.5
+KLK3    8.5
+Name: worst_t, dtype: float64"
+KLK3,joint_30,31,6,0.60953078,1.5319822,"name
+KLK3    3.5
+KLK3    3.5
+Name: ndelta, dtype: float64","name
+KLK3    22.5
+KLK3    22.5
+Name: udelta, dtype: float64","name
+KLK3    5.5
+KLK3    5.5
+Name: nt, dtype: float64","name
+KLK3    13.5
+KLK3    13.5
+Name: ut, dtype: float64","name
+KLK3    8.5
+KLK3    8.5
+Name: total, dtype: float64","name
+KLK3    19.5
+KLK3    19.5
+Name: worst_delta, dtype: float64","name
+KLK3    9.5
+KLK3    9.5
+Name: worst_t, dtype: float64"
+KLK3,full_same_30,31,1,-0.044178381,1.0504439,"name
+KLK3    1.5
+KLK3    1.5
+Name: ndelta, dtype: float64","name
+KLK3    15.5
+KLK3    15.5
+Name: udelta, dtype: float64","name
+KLK3    2.5
+KLK3    2.5
+Name: nt, dtype: float64","name
+KLK3    12.5
+KLK3    12.5
+Name: ut, dtype: float64","name
+KLK3    4.5
+KLK3    4.5
+Name: total, dtype: float64","name
+KLK3    10.5
+KLK3    10.5
+Name: worst_delta, dtype: float64","name
+KLK3    5.5
+KLK3    5.5
+Name: worst_t, dtype: float64"
+KLK3,full_30,31,8,0.29777224,1.5319822,"name
+KLK3    3.5
+KLK3    3.5
+Name: ndelta, dtype: float64","name
+KLK3    20.5
+KLK3    20.5
+Name: udelta, dtype: float64","name
+KLK3    4.5
+KLK3    4.5
+Name: nt, dtype: float64","name
+KLK3    15.5
+KLK3    15.5
+Name: ut, dtype: float64","name
+KLK3    9.5
+KLK3    9.5
+Name: total, dtype: float64","name
+KLK3    16.5
+KLK3    16.5
+Name: worst_delta, dtype: float64","name
+KLK3    11.5
+KLK3    11.5
+Name: worst_t, dtype: float64"
+KLK3,sex_same_100,101,8,0.10902982,1.0504439,"name
+KLK3    1.5
+KLK3    1.5
+Name: ndelta, dtype: float64","name
+KLK3    81.5
+KLK3    81.5
+Name: udelta, dtype: float64","name
+KLK3    5.5
+KLK3    5.5
+Name: nt, dtype: float64","name
+KLK3    62.5
+KLK3    62.5
+Name: ut, dtype: float64","name
+KLK3    16.5
+KLK3    16.5
+Name: total, dtype: float64","name
+KLK3    57.5
+KLK3    57.5
+Name: worst_delta, dtype: float64","name
+KLK3    18.5
+KLK3    18.5
+Name: worst_t, dtype: float64"
+KLK3,sex_100,101,26,0.48840121,1.5319822,"name
+KLK3    6.5
+KLK3    6.5
+Name: ndelta, dtype: float64","name
+KLK3    82.5
+KLK3    82.5
+Name: udelta, dtype: float64","name
+KLK3    13.5
+KLK3    13.5
+Name: nt, dtype: float64","name
+KLK3    59.5
+KLK3    59.5
+Name: ut, dtype: float64","name
+KLK3    28.5
+KLK3    28.5
+Name: total, dtype: float64","name
+KLK3    65.5
+KLK3    65.5
+Name: worst_delta, dtype: float64","name
+KLK3    37.5
+KLK3    37.5
+Name: worst_t, dtype: float64"
+KLK3,detect_same_100,101,11,-0.4383094,1.0504439,"name
+KLK3    1.5
+KLK3    1.5
+Name: ndelta, dtype: float64","name
+KLK3    90.5
+KLK3    90.5
+Name: udelta, dtype: float64","name
+KLK3    6.5
+KLK3    6.5
+Name: nt, dtype: float64","name
+KLK3    67.5
+KLK3    67.5
+Name: ut, dtype: float64","name
+KLK3    19.5
+KLK3    19.5
+Name: total, dtype: float64","name
+KLK3    73.5
+KLK3    73.5
+Name: worst_delta, dtype: float64","name
+KLK3    21.5
+KLK3    21.5
+Name: worst_t, dtype: float64"
+KLK3,detect_100,101,12,-0.47673656,1.5319822,"name
+KLK3    1.5
+KLK3    1.5
+Name: ndelta, dtype: float64","name
+KLK3    83.5
+KLK3    83.5
+Name: udelta, dtype: float64","name
+KLK3    2.5
+KLK3    2.5
+Name: nt, dtype: float64","name
+KLK3    60.5
+KLK3    60.5
+Name: ut, dtype: float64","name
+KLK3    12.5
+KLK3    12.5
+Name: total, dtype: float64","name
+KLK3    65.5
+KLK3    65.5
+Name: worst_delta, dtype: float64","name
+KLK3    23.5
+KLK3    23.5
+Name: worst_t, dtype: float64"
+KLK3,joint_same_100,101,8,0.033424118,1.0504439,"name
+KLK3    1.5
+KLK3    1.5
+Name: ndelta, dtype: float64","name
+KLK3    82.5
+KLK3    82.5
+Name: udelta, dtype: float64","name
+KLK3    4.5
+KLK3    4.5
+Name: nt, dtype: float64","name
+KLK3    64.5
+KLK3    64.5
+Name: ut, dtype: float64","name
+KLK3    19.5
+KLK3    19.5
+Name: total, dtype: float64","name
+KLK3    61.5
+KLK3    61.5
+Name: worst_delta, dtype: float64","name
+KLK3    20.5
+KLK3    20.5
+Name: worst_t, dtype: float64"
+KLK3,joint_100,101,28,0.35695378,1.5319822,"name
+KLK3    5.5
+KLK3    5.5
+Name: ndelta, dtype: float64","name
+KLK3    81.5
+KLK3    81.5
+Name: udelta, dtype: float64","name
+KLK3    14.5
+KLK3    14.5
+Name: nt, dtype: float64","name
+KLK3    63.5
+KLK3    63.5
+Name: ut, dtype: float64","name
+KLK3    31.5
+KLK3    31.5
+Name: total, dtype: float64","name
+KLK3    64.5
+KLK3    64.5
+Name: worst_delta, dtype: float64","name
+KLK3    37.5
+KLK3    37.5
+Name: worst_t, dtype: float64"
+KLK3,full_same_100,101,7,-0.17975417,1.0504439,"name
+KLK3    1.5
+KLK3    1.5
+Name: ndelta, dtype: float64","name
+KLK3    78.5
+KLK3    78.5
+Name: udelta, dtype: float64","name
+KLK3    3.5
+KLK3    3.5
+Name: nt, dtype: float64","name
+KLK3    66.5
+KLK3    66.5
+Name: ut, dtype: float64","name
+KLK3    22.5
+KLK3    22.5
+Name: total, dtype: float64","name
+KLK3    54.5
+KLK3    54.5
+Name: worst_delta, dtype: float64","name
+KLK3    23.5
+KLK3    23.5
+Name: worst_t, dtype: float64"
+KLK3,full_100,101,19,-0.044178381,1.5319822,"name
+KLK3    4.5
+KLK3    4.5
+Name: ndelta, dtype: float64","name
+KLK3    73.5
+KLK3    73.5
+Name: udelta, dtype: float64","name
+KLK3    8.5
+KLK3    8.5
+Name: nt, dtype: float64","name
+KLK3    59.5
+KLK3    59.5
+Name: ut, dtype: float64","name
+KLK3    23.5
+KLK3    23.5
+Name: total, dtype: float64","name
+KLK3    47.5
+KLK3    47.5
+Name: worst_delta, dtype: float64","name
+KLK3    29.5
+KLK3    29.5
+Name: worst_t, dtype: float64"
+ART3,all,2914,400,-1.38027,1.576283,4.0,90.0,1.0,1.0,1.0,1.0,1.0
+ART3,top_male_100,100,27,0.49036028,1.576283,3.0,1.0,1.0,1.0,1.0,1.0,1.0
+ART3,sex_same_30,31,7,0.3650922,0.89554975,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,sex_30,31,14,0.63884911,1.0504439,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,detect_same_30,31,5,-1.1917247,0.62120858,"name
+ART3    1.5
+ART3    1.5
+Name: ndelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,detect_30,31,3,-0.60703983,0.43888843,"name
+ART3    1.5
+ART3    1.5
+Name: ndelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,joint_same_30,31,10,0.012475768,0.82895816,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    2.5
+ART3    2.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,joint_30,31,15,0.28868664,1.1336005,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,full_same_30,31,9,0.012475768,0.82895816,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,full_30,31,13,0.24074527,1.1336005,"name
+ART3    1.5
+ART3    1.5
+Name: ndelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,sex_same_100,101,15,0.15369481,0.89554975,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    2.5
+ART3    2.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,sex_100,101,27,0.4744741,1.1336005,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,detect_same_100,101,12,-1.2677023,0.62120858,"name
+ART3    1.5
+ART3    1.5
+Name: ndelta, dtype: float64","name
+ART3    2.5
+ART3    2.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,detect_100,101,21,-0.81651588,0.88775162,"name
+ART3    1.5
+ART3    1.5
+Name: ndelta, dtype: float64","name
+ART3    3.5
+ART3    3.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,joint_same_100,101,21,-0.15810763,0.89554975,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    3.5
+ART3    3.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,joint_100,101,34,0.049900092,1.2547886,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    2.5
+ART3    2.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,full_same_100,101,21,-0.2141873,0.89554975,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
+ART3,full_100,101,36,0.07112864,1.2547886,"name
+ART3    2.5
+ART3    2.5
+Name: ndelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: udelta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: nt, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: ut, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: total, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_delta, dtype: float64","name
+ART3    1.5
+ART3    1.5
+Name: worst_t, dtype: float64"
