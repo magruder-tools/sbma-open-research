@@ -110,6 +110,8 @@
 
 - [Comparing swallowing signs](bulbar/patterns.md) · W13. [Repetition](bulbar/count.md), [eating](bulbar/eating.md) and [sensitivity](bulbar/patterns_checks.md). A difference within the residue group is forced by aggregate counts. Multiplicity limits statistical claims.
 
+- [An independent muscle control needs a corrected sample map](lsd-control/) · X08a–b, X09a–d. Two blocks of public RNA reads, a second marker and a published figure support a three-by-three grouping. Original differential-expression totals remain unmatched.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
