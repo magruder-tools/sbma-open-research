@@ -65,3 +65,6 @@ Rscript check.R cache results
 ```
 
 [Report and statistics](report.py) · [Independent geometry check](geometry.py) · [Group contrast](contrast.py) · [Independent R workbook check](check.R). The second reader found 46 circles, one more than the numeric observations, and reproduced coordinates within .00011 plotted units. R verified the ten means and twenty P values. Do not match rows across assays or assume that nominal ranks represent diagnostic accuracy.
+
+
+**Follow-up 18 Dec 19:15 UTC.** [P62](single/) suggests a specific design change. Include a continuous measure of fast myosin subtypes in addition to fast versus slow counts.

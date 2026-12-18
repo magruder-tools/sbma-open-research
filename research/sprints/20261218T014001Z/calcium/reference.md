@@ -5,6 +5,8 @@
 
 **A practical control for the next SBMA biopsy study.** In 15 trained men, the RNA for both sarcolipin (SLN) and the fast calcium pump (ATP2A1) was higher in the fast pool of fibers from each man's biopsy. The pump difference was larger in all 15. That matters because losing fast fibers can raise a ratio of these RNAs even as **both** fall. A credible claim that a pump regulator is selectively elevated requires the two separate abundances, the basis of normalization, and fiber typing. Include the slow pump and phospholamban too.
 
+**Follow-up 18 Dec 19:15 UTC.** [P62a–f](single/) replicate the fast versus slow RNA directions, then find an important exception within fast fibers. SLN peaks in IIa-like fibers, while ATP2A1 continues to rise toward IIx. Their ratio can reverse direction depending on which fast fibers change. The inhibitor gradient did not carry over to whole tissue at a given fast percentage in P61u.
+
 ## P61t · A within-biopsy test
 
 **What was already known.** [Rubenstein et al., Table 1 and Methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC6959232/) report SLN and ATP2A1 as human fast markers (+1.56 and +2.65 in log₂ units), and ATP2A2 as a slow marker. That comparison is nine older men. It is independent of the [small young male protein study, Fig. 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC3865254/) to the best of our knowledge. We found the RNA table after proposing the check but before examining counts. We predicted higher SLN and ATP2A1 and a lower SLN/ATP2A1 ratio in additional trained men's fast pools. The unit is a **person**. The two RNA pools at each time are from a common vastus lateralis biopsy, sorted by myosin heavy chain using SDS-PAGE.

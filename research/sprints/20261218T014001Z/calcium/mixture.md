@@ -5,6 +5,8 @@
 
 **A useful reason to measure two proteins together.** In a small human SBMA panel, normalized sarcolipin (SLN) was higher and the calcium pump SERCA1 lower. A healthy human single-fiber study found *both* more abundant in faster type IIa than in type I fibers. A simple loss of IIa in favor of I predicts the wrong direction for SLN under fixed profiles. The hard question is whether the assays, sampled tissue and reference data permit even this simple comparison.
 
+**Revision 18 Dec 19:15 UTC.** [P62c](single/) shows that a change **within** the fast class can indeed produce both RNA directions in healthy human single-fiber profiles. The two-profile mathematics below stands. Opposite orders alone cannot exclude a mixture explanation when IIx-like and hybrid states can shift too. The new analysis gives no protein bound for SBMA.
+
 ## P61p · The comparison that changes the question
 
 [Marchioretti et al., Fig. 8a and source sheet](https://pmc.ncbi.nlm.nih.gov/articles/PMC9902403/) give measured SBMA/control mean ratios of 5.149 for SLN (4 and 4) and .287 for SERCA1 (5 and 4). The same people need not contribute to both. The [data check](README.md) explains why we prefer the workbook for this analysis, with a separate figure sensitivity. A common reference or a shared denominator for these two measurements is absent.

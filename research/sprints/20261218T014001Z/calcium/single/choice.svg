@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="640" viewBox="0 0 1060 640">
+<title>The ATP2A1 and SLN to ATP2A1 ratio differences change sign with the reference fiber</title>
+<desc>Mean RNA differences within people. IIa-like fibers have higher SLN and ATP2A1 than I-like fibers. IIa-like fibers have higher SLN but lower ATP2A1 than IIx-like fibers.</desc>
+<rect width="1060" height="640" fill="white"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="38" y="47" text-anchor="start" font-size="26" font-weight="700" fill="#122d43">SLN peaks in IIa-like fibers. ATP2A1 rises further in IIx-like fibers.</text>
+<text x="38" y="82" text-anchor="start" font-size="19" font-weight="400" fill="#49606d">Mean paired log₂ RNA difference in human vastus lateralis, with 95% t intervals</text>
+<line x1="236" y1="130" x2="236" y2="496" stroke="#e2e8eb" stroke-width="1"/>
+<text x="236" y="521" text-anchor="middle" font-size="16" font-weight="400" fill="#49606d">−4</text>
+<line x1="307" y1="130" x2="307" y2="496" stroke="#e2e8eb" stroke-width="1"/>
+<text x="307" y="521" text-anchor="middle" font-size="16" font-weight="400" fill="#49606d">−3</text>
+<line x1="378" y1="130" x2="378" y2="496" stroke="#e2e8eb" stroke-width="1"/>
+<text x="378" y="521" text-anchor="middle" font-size="16" font-weight="400" fill="#49606d">−2</text>
+<line x1="449" y1="130" x2="449" y2="496" stroke="#e2e8eb" stroke-width="1"/>
+<text x="449" y="521" text-anchor="middle" font-size="16" font-weight="400" fill="#49606d">−1</text>
+<line x1="520" y1="130" x2="520" y2="496" stroke="#122d43" stroke-width="1.5"/>
+<text x="520" y="521" text-anchor="middle" font-size="16" font-weight="400" fill="#49606d">0</text>
+<line x1="591" y1="130" x2="591" y2="496" stroke="#e2e8eb" stroke-width="1"/>
+<text x="591" y="521" text-anchor="middle" font-size="16" font-weight="400" fill="#49606d">1</text>
+<line x1="662" y1="130" x2="662" y2="496" stroke="#e2e8eb" stroke-width="1"/>
+<text x="662" y="521" text-anchor="middle" font-size="16" font-weight="400" fill="#49606d">2</text>
+<line x1="733" y1="130" x2="733" y2="496" stroke="#e2e8eb" stroke-width="1"/>
+<text x="733" y="521" text-anchor="middle" font-size="16" font-weight="400" fill="#49606d">3</text>
+<line x1="804" y1="130" x2="804" y2="496" stroke="#e2e8eb" stroke-width="1"/>
+<text x="804" y="521" text-anchor="middle" font-size="16" font-weight="400" fill="#49606d">4</text>
+<line x1="875" y1="130" x2="875" y2="496" stroke="#e2e8eb" stroke-width="1"/>
+<text x="875" y="521" text-anchor="middle" font-size="16" font-weight="400" fill="#49606d">5</text>
+<rect x="32" y="114" width="993" height="38" fill="#eef4f6"/>
+<text x="44" y="140" text-anchor="start" font-size="18" font-weight="700" fill="#122d43">IIa-like compared with I-like fibers</text>
+<text x="1013" y="140" text-anchor="end" font-size="17" font-weight="400" fill="#49606d">14 participants</text>
+<text x="43" y="185" text-anchor="start" font-size="17" font-weight="700" fill="#122d43">SLN</text>
+<line x1="613.604895155" y1="179" x2="629.309492791" y2="179" stroke="#096756" stroke-width="4"/>
+<line x1="613.604895155" y1="173" x2="613.604895155" y2="185" stroke="#096756" stroke-width="2"/>
+<line x1="629.309492791" y1="173" x2="629.309492791" y2="185" stroke="#096756" stroke-width="2"/>
+<circle cx="621.4571939729999" cy="179" r="6.5" fill="#096756"/>
+<text x="1009" y="185" text-anchor="end" font-size="18" font-weight="700" fill="#096756">+1.43</text>
+<text x="43" y="221" text-anchor="start" font-size="17" font-weight="700" fill="#122d43">ATP2A1</text>
+<line x1="826.8658928589999" y1="215" x2="875.553422422" y2="215" stroke="#096756" stroke-width="4"/>
+<line x1="826.8658928589999" y1="209" x2="826.8658928589999" y2="221" stroke="#096756" stroke-width="2"/>
+<line x1="875.553422422" y1="209" x2="875.553422422" y2="221" stroke="#096756" stroke-width="2"/>
+<circle cx="851.2096576050001" cy="215" r="6.5" fill="#096756"/>
+<text x="1009" y="221" text-anchor="end" font-size="18" font-weight="700" fill="#096756">+4.66</text>
+<text x="43" y="257" text-anchor="start" font-size="17" font-weight="700" fill="#122d43">PLN</text>
+<line x1="413.868184203" y1="251" x2="439.632110758" y2="251" stroke="#a14317" stroke-width="4"/>
+<line x1="413.868184203" y1="245" x2="413.868184203" y2="257" stroke="#a14317" stroke-width="2"/>
+<line x1="439.632110758" y1="245" x2="439.632110758" y2="257" stroke="#a14317" stroke-width="2"/>
+<circle cx="426.75014751599997" cy="251" r="6.5" fill="#a14317"/>
+<text x="1009" y="257" text-anchor="end" font-size="18" font-weight="700" fill="#a14317">−1.31</text>
+<text x="43" y="293" text-anchor="start" font-size="17" font-weight="700" fill="#122d43">SLN/ATP2A1</text>
+<line x1="262.565951998" y1="287" x2="317.929120667" y2="287" stroke="#a14317" stroke-width="4"/>
+<line x1="262.565951998" y1="281" x2="262.565951998" y2="293" stroke="#a14317" stroke-width="2"/>
+<line x1="317.929120667" y1="281" x2="317.929120667" y2="293" stroke="#a14317" stroke-width="2"/>
+<circle cx="290.247536368" cy="287" r="6.5" fill="#a14317"/>
+<text x="1009" y="293" text-anchor="end" font-size="18" font-weight="700" fill="#a14317">−3.24</text>
+<rect x="32" y="312" width="993" height="38" fill="#eef4f6"/>
+<text x="44" y="338" text-anchor="start" font-size="18" font-weight="700" fill="#122d43">IIa-like compared with IIx-like fibers</text>
+<text x="1013" y="338" text-anchor="end" font-size="17" font-weight="400" fill="#49606d">11 participants</text>
+<text x="43" y="383" text-anchor="start" font-size="17" font-weight="700" fill="#122d43">SLN</text>
+<line x1="548.3694800252" y1="377" x2="577.4044377609" y2="377" stroke="#096756" stroke-width="4"/>
+<line x1="548.3694800252" y1="371" x2="548.3694800252" y2="383" stroke="#096756" stroke-width="2"/>
+<line x1="577.4044377609" y1="371" x2="577.4044377609" y2="383" stroke="#096756" stroke-width="2"/>
+<circle cx="562.8869588966" cy="377" r="6.5" fill="#096756"/>
+<text x="1009" y="383" text-anchor="end" font-size="18" font-weight="700" fill="#096756">+0.60</text>
+<text x="43" y="419" text-anchor="start" font-size="17" font-weight="700" fill="#122d43">ATP2A1</text>
+<line x1="480.6453625223" y1="413" x2="493.54700105" y2="413" stroke="#a14317" stroke-width="4"/>
+<line x1="480.6453625223" y1="407" x2="480.6453625223" y2="419" stroke="#a14317" stroke-width="2"/>
+<line x1="493.54700105" y1="407" x2="493.54700105" y2="419" stroke="#a14317" stroke-width="2"/>
+<circle cx="487.09618178970004" cy="413" r="6.5" fill="#a14317"/>
+<text x="1009" y="419" text-anchor="end" font-size="18" font-weight="700" fill="#a14317">−0.46</text>
+<text x="43" y="455" text-anchor="start" font-size="17" font-weight="700" fill="#122d43">PLN</text>
+<line x1="572.3703750573" y1="449" x2="777.52545255" y2="449" stroke="#096756" stroke-width="4"/>
+<line x1="572.3703750573" y1="443" x2="572.3703750573" y2="455" stroke="#096756" stroke-width="2"/>
+<line x1="777.52545255" y1="443" x2="777.52545255" y2="455" stroke="#096756" stroke-width="2"/>
+<circle cx="674.947913793" cy="449" r="6.5" fill="#096756"/>
+<text x="1009" y="455" text-anchor="end" font-size="18" font-weight="700" fill="#096756">+2.18</text>
+<text x="43" y="491" text-anchor="start" font-size="17" font-weight="700" fill="#122d43">SLN/ATP2A1</text>
+<line x1="581.0532992898" y1="485" x2="610.5282549240001" y2="485" stroke="#096756" stroke-width="4"/>
+<line x1="581.0532992898" y1="479" x2="581.0532992898" y2="491" stroke="#096756" stroke-width="2"/>
+<line x1="610.5282549240001" y1="479" x2="610.5282549240001" y2="491" stroke="#096756" stroke-width="2"/>
+<circle cx="595.7907771140001" cy="485" r="6.5" fill="#096756"/>
+<text x="1009" y="491" text-anchor="end" font-size="18" font-weight="700" fill="#096756">+1.07</text>
+<text x="238" y="550" text-anchor="start" font-size="15" font-weight="700" fill="#a14317">Lower in IIa-like</text>
+<text x="591" y="550" text-anchor="start" font-size="15" font-weight="700" fill="#096756">Higher in IIa-like</text>
+<line x1="36" y1="568" x2="1022" y2="568" stroke="#c9d6de" stroke-width="1"/>
+<text x="38" y="593" text-anchor="start" font-size="16" font-weight="400" fill="#49606d">Individual fibers typed by RNA. Neither panel includes SBMA. Protein abundance may differ.</text>
+<text x="38" y="619" text-anchor="start" font-size="15" font-weight="400" fill="#49606d">Reanalysis of Moreno-Justicia et al. (2025), Supplementary Datasets 3 and 28. P62b–c.</text>
+</g></svg>
