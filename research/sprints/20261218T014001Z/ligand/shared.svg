@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 925 460" width="925" height="460" role="img">
+<title>Using a different control for each response weakens three apparent similarities</title>
+<desc>Across 10,751 genes, three EDA-A2 associations shrink near zero with split controls. The LIF and OSM association remains strong.</desc>
+<rect width="925" height="460" fill="#ffffff"/>
+<text x="28" y="37" font-family="Arial, sans-serif" font-weight="700" font-size="27" fill="#132f46" text-anchor="start">A shared control changes which responses look alike</text>
+<text x="28" y="66" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#465c6c" text-anchor="start">Correlation of RNA changes across 10,751 genes in mouse myotubes</text>
+<circle cx="36.00" cy="99" r="6" fill="#ac4927" stroke="#ffffff" stroke-width="1"/>
+<text x="52" y="105" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ac4927" text-anchor="start">Two controls shared</text>
+<circle cx="268.00" cy="99" r="6" fill="#006c69" stroke="#ffffff" stroke-width="1"/>
+<text x="284" y="105" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#006c69" text-anchor="start">Separate controls, both assignments</text>
+<text x="893" y="105" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#465c6c" text-anchor="end">Pearson r</text>
+<path d="M208.00 123L208.00 346" stroke="#dce6e9" stroke-width="1"/>
+<text x="208.0" y="368" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#465c6c" text-anchor="middle">−0.1</text>
+<path d="M262.00 123L262.00 346" stroke="#96a7b0" stroke-width="1.4"/>
+<text x="262" y="368" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#465c6c" text-anchor="middle">0</text>
+<path d="M370.00 123L370.00 346" stroke="#dce6e9" stroke-width="1"/>
+<text x="370.0" y="368" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#465c6c" text-anchor="middle">0.2</text>
+<path d="M478.00 123L478.00 346" stroke="#dce6e9" stroke-width="1"/>
+<text x="478.0" y="368" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#465c6c" text-anchor="middle">0.4</text>
+<path d="M586.00 123L586.00 346" stroke="#dce6e9" stroke-width="1"/>
+<text x="586.0" y="368" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#465c6c" text-anchor="middle">0.6</text>
+<path d="M694.00 123L694.00 346" stroke="#dce6e9" stroke-width="1"/>
+<text x="694.0" y="368" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#465c6c" text-anchor="middle">0.8</text>
+<text x="28" y="154" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#132f46" text-anchor="start">IL-6 and EDA-A2</text>
+<path d="M272.56 148L424.19 148" stroke="#a3b3bd" stroke-width="2"/>
+<path d="M217.34 148L272.56 148" stroke="#006c69" stroke-width="2.7"/>
+<circle cx="217.34" cy="148" r="5.8" fill="#006c69" stroke="#ffffff" stroke-width="1"/>
+<circle cx="272.56" cy="148" r="5.8" fill="#006c69" stroke="#ffffff" stroke-width="1"/>
+<circle cx="424.19" cy="148" r="7" fill="#ac4927" stroke="#ffffff" stroke-width="1"/>
+<text x="725" y="153" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ac4927" text-anchor="start">0.30</text>
+<text x="779" y="153" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#006c69" text-anchor="start">−0.08 to +0.02</text>
+<text x="28" y="212" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#132f46" text-anchor="start">LIF and EDA-A2</text>
+<path d="M281.64 206L366.08 206" stroke="#a3b3bd" stroke-width="2"/>
+<path d="M261.92 206L281.64 206" stroke="#006c69" stroke-width="2.7"/>
+<circle cx="261.92" cy="206" r="5.8" fill="#006c69" stroke="#ffffff" stroke-width="1"/>
+<circle cx="281.64" cy="206" r="5.8" fill="#006c69" stroke="#ffffff" stroke-width="1"/>
+<circle cx="366.08" cy="206" r="7" fill="#ac4927" stroke="#ffffff" stroke-width="1"/>
+<text x="725" y="211" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ac4927" text-anchor="start">0.19</text>
+<text x="779" y="211" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#006c69" text-anchor="start">0.00 to +0.04</text>
+<text x="28" y="270" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#132f46" text-anchor="start">OSM and EDA-A2</text>
+<path d="M288.22 264L338.53 264" stroke="#a3b3bd" stroke-width="2"/>
+<path d="M273.47 264L288.22 264" stroke="#006c69" stroke-width="2.7"/>
+<circle cx="273.47" cy="264" r="5.8" fill="#006c69" stroke="#ffffff" stroke-width="1"/>
+<circle cx="288.22" cy="264" r="5.8" fill="#006c69" stroke="#ffffff" stroke-width="1"/>
+<circle cx="338.53" cy="264" r="7" fill="#ac4927" stroke="#ffffff" stroke-width="1"/>
+<text x="725" y="269" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ac4927" text-anchor="start">0.14</text>
+<text x="779" y="269" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#006c69" text-anchor="start">+0.02 to +0.05</text>
+<text x="28" y="328" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#132f46" text-anchor="start">LIF and OSM</text>
+<path d="M605.60 322L681.77 322" stroke="#a3b3bd" stroke-width="2"/>
+<path d="M601.78 322L605.60 322" stroke="#006c69" stroke-width="2.7"/>
+<circle cx="601.78" cy="322" r="5.8" fill="#006c69" stroke="#ffffff" stroke-width="1"/>
+<circle cx="605.60" cy="322" r="5.8" fill="#006c69" stroke="#ffffff" stroke-width="1"/>
+<circle cx="681.77" cy="322" r="7" fill="#ac4927" stroke="#ffffff" stroke-width="1"/>
+<text x="725" y="327" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#ac4927" text-anchor="start">0.78</text>
+<text x="779" y="327" font-family="Arial, sans-serif" font-weight="700" font-size="14" fill="#006c69" text-anchor="start">+0.63 to +0.64</text>
+<path d="M28.00 386L895.00 386" stroke="#c1d2d8" stroke-width="1"/>
+<text x="28" y="409" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#465c6c" text-anchor="start">Each exposure has two libraries. Splitting the shared pair leaves one control for each response.</text>
+<text x="28" y="433" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#465c6c" text-anchor="start">GSE245799 and GSE222208  ·  Mean log₂(CPM + 0.5) change  ·  Descriptive sensitivity check  ·  P60d</text>
+</svg>
