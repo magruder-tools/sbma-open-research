@@ -1,0 +1,79 @@
+# Which blood protein differences look larger in SBMA or ALS?
+
+AI-assisted exploratory analysis of published summaries. Times below are UTC, 18 December 2026. SBMA means spinal and bulbar muscular atrophy, ALS means amyotrophic lateral sclerosis.
+
+**Decision.** Take titin (TTN) forward as a muscle-damage comparator and neurofilament light (NEFL) as a neuronal-injury comparator in a matched study. The stronger statistical result for NEFL agrees with earlier direct evidence. TTN is a more tentative lead. Do not treat either as a stand-alone diagnostic, or infer that an individual can be classified from their ratio. Similar EDA2R and RGMA effects in ALS caution against interpreting them as SBMA-specific. [Functional evidence in ALS](../als_progression/README.md) reinforces that caution.
+
+## P18 · Does a change differ across diseases?
+
+**Forecast 02:26:44, first full result 02:45:32.** Compare each site's case-minus-control log₂ change with each ALS split. All four differences must point the same way and meet the test criterion. Consider both directions. Adjust across all 2,857 common, unambiguous assay names, including the 40 SBMA markers. The columns at right are Holm-adjusted tests for this directional difference across the four pairs. Smaller values provide more support. The three methods make different assumptions described below.
+
+| Protein | SBMA NIH | SBMA UCL | ALS discovery | ALS replication | Welch | Minimum df | Marginal bounds |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| TTN | +3.349 | +2.693 | +0.521 | +0.322 | 0.00074 | 0.00141 | 0.138 |
+| MYL3 | +2.831 | +2.681 | +0.854 | +0.357 | 0.00310 | 0.00709 | 0.267 |
+| TPM3 | +2.336 | +2.171 | +0.540 | +0.289 | 0.00664 | 0.01342 | 1 |
+| FABP3 | +2.287 | +2.391 | +0.492 | +0.222 | 0.02947 | 0.04123 | 0.886 |
+| ART3 | −1.514 | −1.240 | −0.529 | −0.451 | 0.07626 | 0.18687 | 1 |
+| EDA2R | +1.210 | +0.872 | +0.773 | +0.836 | 1 | 1 | 1 |
+| RGMA | −0.999 | −0.508 | −0.301 | −0.257 | 1 | 1 | 1 |
+| NEFL | −0.225 | −0.372 | +2.340 | +2.359 | <10⁻⁹ | 0.0000034 | 0.000865 |
+
+TTN has the strongest evidence for a greater increase in SBMA among the 40, with 90% of NIH and 95.24% of UCL readings above the limit of detection. Only NEFL survives the test allowing arbitrary dependence. That test fails the forecast of a clear difference among the 40. The NEFL result reflects a large positive shift in ALS and no significant individual SBMA case–control result after adjustment. NEFL does not belong to the 40. A different disease subtype, disease stage or sample compartment may give a different result. An earlier [direct comparison by Lombardi et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6511101/) found the blood NEFL distinction in Figure 1.
+
+The first two methods select seven proteins, four among the 40. Two additional hits warrant caution. ALDH3A1 was 0% above detection in UCL. ENPP2 was exactly 50% above detection at NIH and thus missed the strict selection cutoff. Data for the 40 and these additional hits are in [contrasts](results/contrasts.csv) and [source locators](results/focal_inputs.csv). Each row gives the original workbook row or text line. A value of 1 in a corrected test does not establish similar effect sizes.
+
+**Current impact 4/10, potential 6/10.** High confidence in reproducing the table arithmetic, moderate to low confidence that the TTN difference will transfer. The common platform and similar directions are useful. A direct comparison should use the same matrix, collection conditions and assay version across contemporaneous cases and controls. Match or adjust for sex, age, activity, time since onset, muscle loss and measured renal function. Compare typical ALS, SBMA and non-neurogenic myopathy. Include an independent assay specifying which titin fragment it recognizes. Test within-person change separately. Differences between studies can survive every statistical sensitivity check here.
+
+## P17 and P26 · Does a shared direction conceal a small ALS change?
+
+**Forecast 02:26:02, first result 02:27:51.** Prior project analysis BP-01 had already established strong sign agreement. The checks here reproduce 40/40 in ALS discovery and 38/40 in replication. CAPN3 and NGRN differ in replication. Eleven pass both ALS Benjamini–Hochberg (BH) thresholds. All 19 proteins that passed the [P14 assay and repeated-sample sensitivity analysis](../assay/README.md) agree in direction in both splits, and eight of the 19 pass both ALS BH thresholds. The other 21 give 19 and three, respectively. These are selected and correlated groups.
+
+We also tested whether both ALS effects fall within each of two prespecified descriptive bands. At ±0.5 log₂ units, CHCHD10, NGRN, PHOSPHO1, THOP1 and USP28 pass after Holm over 40 and over both families combined (80 tests). None belong to the 19. The narrower band, from 1/1.2 to 1.2 on a fold scale, leaves only PHOSPHO1 with Holm over 40 (0.0302) and no marker after Holm over 80 (PHOSPHO1 0.0565). Its ALS discovery estimate of +0.127 is small but significant at BH 0.0136. Other platforms and cohorts challenge generalization. None of these bands is a validated clinical threshold.
+
+For margin m, estimate β, standard error s and effective degrees of freedom d, the worse of the two one-sided tests has P = Pr(t_d ≥ (m−|β|)/s). Use the larger of the two study P values. This requires both intervals to fit and needs no independence between splits. The family of 40 was selected on SBMA. Nominal inference for this smaller family assumes that selection was independent of the ALS errors. See [equivalence tests](results/equivalence.csv).
+
+**Threshold audit 02:51:06–02:52:03.** The Chia discovery file has 203 BH values below 0.05. Adding |β| > 0.5 yields exactly the 33 names in Table 1, 22 of them in the SBMA panel. A literal 1.4-fold cutoff gives 35, adding FABP3 and NOS1. RGMA has discovery BH 1.20×10⁻⁸ with β = −0.301 and misses the magnitude cutoff. In replication it has β = −0.257 and BH 0.256. All 33 retain their sign in replication. Fourteen pass replication BH and 11 also pass the magnitude filter. ART3, HSPB6 and MB account for the difference. A count of 14 in the full replication file after applying both filters includes three different names outside Table 1. This matters when choosing the comparison list. See [threshold counts](results/ALS_cutoffs.csv).
+
+**Current impact 3/10.** The ALS table and full file answer different screening questions. A short list of large effects can miss a technically plausible assay comparator.
+
+## P19 · Why do three detection percentages miss the sample grid?
+
+**Forecast 02:27:51, result 02:28:34.** All three unexplained fractions in P06 occur among six proteins measured on four panels in both public ALS files. They are CXCL8, IDO1, IL6, LMOD1, SCRIB and TNF. [Sun et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10567551/) list those six in the Methods paragraph beginning “To ensure reproducibility of the analysis protocol.” The published SBMA fractions are compatible with pooling four panel readings per specimen or averaging four panel percentages.
+
+| Site | Protein | Workbook row | Above detection | Compatible count | Smallest matching denominator |
+|---|---|---:|---:|---:|---:|
+| NIH | SCRIB | 1519 | 99.1667% | 119/120 | 120 |
+| NIH | IL6 | 1541 | 52.5% | 63/120 | 40 |
+| UCL | TNF | 4416 | 97.6190% | 246/252 | 42 |
+
+The two NIH percentages cannot arise from dropping a few of 30 readings alone. TNF could be 41/42. Across all 5,848 site–protein rows the remaining percentages fit denominator 30 or 63. Six four-panel labels among 2,868 unique ALS names explain why there are 2,886 assay rows. The NIH coefficients for these labels still fit the same four-decimal input grid as other proteins. The percentages alone do not specify how the concentrations were combined, which assays were available or how missing readings were treated. This is a plausible resolution of the fractions, with no implication that extra independent people were studied. See [all twelve checks](results/four_panel_checks.csv).
+
+**Current impact 3/10.** High confidence in the numerical pattern and moderate confidence in the explanation. The missing confirmation is the SBMA per-panel detection denominator and rule for duplicate assays.
+
+## P18, P24 and P27 · Statistical assumptions and attempted falsifications
+
+The source files provide signed t statistics. Recover ALS standard errors from β/t. Infer effective d by inverting the two-sided t tail at the reported raw P, then recompute P and BH across each full file. The largest absolute BH discrepancy is below 3×10⁻¹⁴. See [checks](results/input_checks.csv). Degrees of freedom are effective values from the reported summaries, including moderated values in limma. They are not counts of independent people.
+
+For a direction and pair let Δ be the estimated log₂ difference oriented in that direction. Let a, b be its two study standard errors and d, e their degrees of freedom. For each direction take the largest one-sided P across all four study pairs. The null for that direction says at least one pair does not have a positive difference, so the largest P controls a false joint claim if each individual P is valid. Double the smaller directional value and cap at one. Use Holm over 2,857 shared names. The maximum over pairs and Holm steps allow dependence. The pairwise tests differ as follows.
+
+- **Welch approximation.** Use Δ / √(a²+b²) with degrees of freedom (a²+b²)² / (a⁴/d + b⁴/e). This treats cross-study estimates as independent and variances as approximately ordinary independent estimates.
+- **Marginal bounds.** At one-sided level α require Δ > a t_d(1−α/2) + b t_e(1−α/2), using positive t quantiles. By a union bound one of the two marginal confidence limits must have failed under the null. Invert this test by bisection. This needs valid marginal t confidence statements but no assumption about cross-study dependence.
+- **P24 minimum degrees of freedom, post hoc 02:46:09–02:47:11.** Replace the Welch degrees of freedom with min(d,e). For Gaussian estimation errors with nonnegative covariance, variance of the difference is at most the sum of marginal variances. Suppose the standardized numerator is independent of the variance estimates, with each estimated-to-true variance ratio marginally distributed as χ²/df. If X and Y are those ratios, w the true first variance share and c ≥ 0, the function f(u) = Φ(−c√u) is convex for u > 0. Thus E f(wX + (1−w)Y) ≤ w E f(X) + (1−w) E f(Y), bounded by the larger marginal t upper tail. This gives a variance-ratio bound under the stated model. Mixed and moderated models may violate those assumptions. A further inflation by √(1+ρ) allows estimation-error correlation down to −ρ under the same Gaussian and variance assumptions, by 2ab ≤ a²+b² for the true errors. Multipliers are also shown as generic sensitivity tests.
+
+The [NIH age sensitivity](../case_control/README.md) subtracts 0.437935 NIH standard errors from each oriented gap, increases the NIH standard error by √((28+0.437935²)/27) and uses d = 27, with full precision in code. This envelope applies if adding one ordinary linear age term to an unadjusted NIH comparison. For Welch, use the smaller degrees of freedom at the two possible variance endpoints. Repeating all comparisons keeps TTN significant under the minimum-df assumptions even with 20% additional standard error inflation (Holm 0.0258), but 30% gives 0.0803. The age check does not handle nonlinear confounding, different stability between specimen types or missingness. [Counts](results/contrast_counts.csv) and [sensitivity tests](results/contrast_sensitivity.csv) include Bonferroni as an independent multiplicity check.
+
+**P27, post hoc 02:52:36.** Even a favorable unequal split of the two marginal tail budgets cannot take TTN below 0.05 after Holm. For Δ > 0 minimize Pr(t_d > uΔ/a) + Pr(t_e > (1−u)Δ/b) over 0 ≤ u ≤ 1 separately for every pair. Each term has nonnegative second derivative on this interval. Bisection brackets the optimum and gives a lower bound by evaluating the two terms at their respective favorable endpoints. Apply the same monotone maximum, two-direction and Holm transformations to all 2,857 lower bounds. TTN still gives at least 0.1222, limited by UCL versus ALS replication. A separate scalar optimizer confirms [all four TTN results](results/TTN_splits.csv). These post hoc floors diagnose a limitation of this particular proof. They are not calibrated P values.
+
+## Sources, overlap and replay
+
+- [Tebbenkamp et al., JCI Insight 2024](https://insight.jci.org/articles/view/176383), Table 1, Table 2, Figure 2, Methods on p. 12, [supporting workbook](https://df6sxcketz7bb.cloudfront.net/manuscripts/176000/176383/jci.insight.176383.sdval.xlsx). Sheet `Fig2 B.D+Fig3` A3:H5864 gives the two discovery sites. Use `Fig4` A:B to identify the 40. The SBMA paper reports plasma and serum. The site-specific matrix assignment and equivalence of preparation cannot be established from these estimates. NIH has 15 cases and 15 controls. UCL reports 19 cases and 12 controls, with repeats modeled and [sample-count questions](../assay/README.md). No new participants are involved.
+- [Chia et al., Nature Medicine 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12532604/), Table 1, Figure 2 and Methods on cohort sampling and statistical analysis of individual analytes. [Table 1 XML](https://pmc-oa-opendata.s3.amazonaws.com/PMC12532604.1/PMC12532604.1.xml), table `Tab1`, first column. Plasma Olink Explore 3072 case-minus-control log₂ NPX. Discovery has 183 ALS, 172 healthy and 137 other neurological controls. Replication has 48 ALS, 42 healthy and 33 other neurological controls. Both are splits from the same Italy and US recruitment and processing framework. These are internal splits, with potential shared technical effects. Participant overlap with other NIH studies could not be resolved here. Neither technical exchangeability with SBMA nor identical residual confounding can be assumed.
+- [Zenodo release 18894683](https://doi.org/10.5281/zenodo.18894683). Use just the tab-delimited [discovery](https://zenodo.org/records/18894683/files/Differential_abundance_protein_analysis_DISCOVERY_ALS_vs_Healthy-and-Neuro-Controls_results.txt) and [replication](https://zenodo.org/records/18894683/files/Differential_abundance_protein_analysis_REPLICATION_ALS_vs_Healthy-and-Neuro-Controls_results.txt) summaries. Columns A and C:E give logFC, t, raw P and BH. G:H give assay and panel. Match unique exact labels across all four tables after dropping clinical tests and duplicated labels. Assay identifiers and epitopes are not verified by a name match.
+- The same record's `2025-03-10_Readme_02_Differential_analysis_FOR_PUBLICATION.ipynb` was inspected as code only. Counting cells from zero and source lines from one, cell 28 lines 220–245 and 362–387 fit diagnosis-group contrasts with age, sex, Cohort and two genetic UMAP coordinates in limma. The article calls the third adjustment collection tube. Whether that field always encodes the same distinction was not verified. Cell 29 lines 21–25, 34–38 and 47 apply the 0.5 cutoff. No analysis of records inside the notebook is needed.
+
+Download the two studies' three summaries and Table 1 XML from the links above. Keep the sibling assay results folder or pass `--detection path/to/detection_sensitivity.csv`. Run with Python 3.12, numpy 2.3.5, pandas 2.2.3, scipy 1.17.0 and openpyxl 3.1.5.
+
+    python analyze.py sbma.xlsx discovery.txt replication.txt PMC12532604.1.xml new-results
+
+The [script](analyze.py) verifies SHA-256 hashes of the four source files. It exports aggregate summaries and selected row locators. These analyses are exploratory, with several sensitivity choices made after reading the primary results. They cannot establish disease mechanisms, predictive value for individual patients or prospective validation.

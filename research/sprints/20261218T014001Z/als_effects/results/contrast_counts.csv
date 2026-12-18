@@ -1,0 +1,18 @@
+age_sensitivity,method,n,Holm_below_05,Bonf_below_05,Holm_SBMA40,proteins
+False,welch,2857,7,7,4,ALDH3A1 ENPP2 FABP3 MYL3 NEFL TPM3 TTN
+False,marginal,2857,1,1,0,NEFL
+False,optimistic_floor,2857,1,1,0,NEFL
+False,min_df_1.00,2857,7,7,4,ALDH3A1 ENPP2 FABP3 MYL3 NEFL TPM3 TTN
+False,min_df_1.05,2857,5,5,3,ALDH3A1 MYL3 NEFL TPM3 TTN
+False,min_df_1.10,2857,4,4,2,ALDH3A1 MYL3 NEFL TTN
+False,min_df_1.20,2857,2,2,1,NEFL TTN
+False,min_df_1.30,2857,1,1,0,NEFL
+False,min_df_sqrt2,2857,1,1,0,NEFL
+True,welch,2857,6,6,3,ALDH3A1 ENPP2 MYL3 NEFL TPM3 TTN
+True,marginal,2857,1,1,0,NEFL
+True,min_df_1.00,2857,5,5,2,ALDH3A1 ENPP2 MYL3 NEFL TTN
+True,min_df_1.05,2857,3,3,1,ALDH3A1 NEFL TTN
+True,min_df_1.10,2857,2,2,1,NEFL TTN
+True,min_df_1.20,2857,2,2,1,NEFL TTN
+True,min_df_1.30,2857,1,1,0,NEFL
+True,min_df_sqrt2,2857,1,1,0,NEFL

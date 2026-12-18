@@ -1,0 +1,3 @@
+synthetic,REML,rows,fixed_parameters,expected_df,numerical_df
+True,True,24,3,21,21.000002448
+True,False,24,3,24,23.9999998838
