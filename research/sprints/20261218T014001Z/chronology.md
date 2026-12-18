@@ -354,6 +354,8 @@
 
 - [L](register/L.md), [R](register/R.md), [U](register/U.md), [W](register/W.md) · [Decision register](register/) · Index blood, hormone, urine, swallowing and imaging results with source checks
 
+- [A](register/A.md), [P](register/P.md) · [Decision register](register/) · Reconcile diagnostic, muscle and calcium findings with forecasts and revisions
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

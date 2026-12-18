@@ -8,14 +8,16 @@ A row groups related steps that support the same decision. IDs include early hyp
 
 | Decision area | IDs | Grouped decisions |
 |---|---:|---:|
+| [Blood proteins, diagnostic tests and external comparisons](A.md) | 91 | 25 |
 | [Independent priorities, endocrine tests, falls and bone](B.md) | 36 | 28 |
 | [Repeat counts, carrier estimates and mosaicism](G.md) | 30 | 12 |
 | [Hormones, receptor function and SUMO-site models](H.md) | 59 | 14 |
 | [Genetic associations, assay behavior and hormone response](L.md) | 72 | 16 |
 | [Muscle biology, treatment comparisons and archived samples](M.md) | 64 | 15 |
+| [Muscle response, signaling, calcium regulation and splice evidence](P.md) | 105 | 37 |
 | [Blood assay limits, sample overlap, liver and processing](R.md) | 90 | 15 |
 | [Trial controls, visit timing and endpoint definitions](T.md) | 25 | 13 |
 | [Urinary titin and comparison groups](U.md) | 17 | 4 |
 | [Swallowing, change noticed by patients and quality of life](W.md) | 85 | 16 |
 
-478 IDs indexed here. The chronology also tracks the sequence of work.
+674 IDs indexed here. The chronology also tracks the sequence of work.
