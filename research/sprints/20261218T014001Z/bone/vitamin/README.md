@@ -37,3 +37,5 @@ Read the [NCHS data user agreement](https://www.cdc.gov/nchs/policy/data-user-ag
 - Solve least squares two ways. Sum linearized coefficient contributions by public sampling unit, center within each cycle and stratum, and multiply each stratum sum of outer products by m/(m−1) for m units, retaining zero contributions. Use a t reference with units minus strata degrees of freedom (62 total). Design intervals describe reference-sample variability under this working model. No adjustment for exploratory comparisons or missingness. Examination weights are a sensitivity check. The unweighted model describes the analyzed sample.
 
 Run `python -B src/fat.py` from this directory with Python, NumPy 2.5.5, pandas 2.2.3, SciPy 1.17.0 and requests 2.34.2, or append local directories holding the named XPTs. The script checks source size and digest and emits [sample flow](results/flow.csv), [comparisons](results/slopes.csv) and [support diagnostics](results/support.csv). The 12 model and sample variants are each reported with both weighting methods. Do not treat these as independent replications.
+
+[How sensitive are the contrasts to curvature and lean mass?](curvature.md)
