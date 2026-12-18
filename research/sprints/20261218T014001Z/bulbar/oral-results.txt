@@ -1,0 +1,11 @@
+Lower bound for rank 21 in each 42-person arm: 1.85
+count step 1.0 conditional lower count 46
+count step 0.5 conditional lower count 44
+each low >= 63 | pooled median only | repeat >= 42 | joint two >= 21 | joint three >= 0
+each low >= 63 | two arm medians and Q3 | repeat >= 44 | joint two >= 23 | joint three >= 2
+each low >= 63 | grid 1.0 | repeat >= 46 | joint two >= 25 | joint three >= 4
+each low >= 63 | grid 0.5 | repeat >= 44 | joint two >= 23 | joint three >= 2
+each low >= 62 | pooled median only | repeat >= 42 | joint two >= 20 | joint three >= 0
+each low >= 62 | two arm medians and Q3 | repeat >= 44 | joint two >= 22 | joint three >= 0
+each low >= 62 | grid 1.0 | repeat >= 46 | joint two >= 24 | joint three >= 2
+each low >= 62 | grid 0.5 | repeat >= 44 | joint two >= 22 | joint three >= 0

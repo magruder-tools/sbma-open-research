@@ -1,0 +1,8 @@
+filtered constraints True arm A cutoffs False fractionally feasible
+filtered constraints True arm A cutoffs True fractionally feasible
+filtered constraints True arm P cutoffs False infeasible
+filtered constraints True arm P cutoffs True infeasible
+filtered constraints False arm A cutoffs False fractional high D range [-47.264, -23.634]
+filtered constraints False arm A cutoffs True fractional high D range [-47.072, -23.766]
+filtered constraints False arm P cutoffs False fractional high D range [-26.098, -7.846]
+filtered constraints False arm P cutoffs True fractional high D range [-26.098, -7.847]

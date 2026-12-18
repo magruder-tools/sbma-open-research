@@ -1,0 +1,43 @@
+Full vs three bins: rounding ranges overlap for all sums and squared sums.
+A omitted X sum from paired end to fixed week 48: [23.79000, 26.69000]
+P omitted X sum from baseline to paired end: [8.95500, 10.88500]
+P omitted X sum from paired end to fixed week 48: [8.67000, 11.53000]
+A count removed at week 24 vs end: 20 19
+Sample SD two low bins | low S lower 329.765 Q lower 10498.07317
+ kept S upper 19.635 Q upper 3902.82518
+ k=0: Q upper -12127.2776 | incompatible: True
+ k=1: Q upper -3600.6475 | incompatible: True
+ k=2: Q upper 2794.3251 | incompatible: True
+ k=3: Q upper 7768.1926 | incompatible: True
+ k=4: Q upper 11747.2867 | incompatible: False
+ Necessary lower bound for change-only discrepancy norm, RMS: 7.61381 0.92331
+Sample SD full minus >=20 | low S lower 329.175 Q lower 10493.41486
+ kept S upper 19.635 Q upper 3902.82518
+ k=0: Q upper -12066.3434 | incompatible: True
+ k=1: Q upper -3556.5181 | incompatible: True
+ k=2: Q upper 2825.8510 | incompatible: True
+ k=3: Q upper 7789.9158 | incompatible: True
+ k=4: Q upper 11761.1676 | incompatible: False
+ Necessary lower bound for change-only discrepancy norm, RMS: 7.55384 0.91604
+Population SD two low bins | low S lower 329.765 Q lower 10745.86066
+ kept S upper 19.635 Q upper 3954.11226
+ k=0: Q upper -12075.9906 | incompatible: True
+ k=1: Q upper -3549.3604 | incompatible: True
+ k=2: Q upper 2845.6121 | incompatible: True
+ k=3: Q upper 7819.4797 | incompatible: True
+ k=4: Q upper 11798.5738 | incompatible: False
+ Necessary lower bound for change-only discrepancy norm, RMS: 8.17921 0.99188
+A >=50 X mean [76.95633, 77.07700] | linear prediction [-35.90334, -35.80306] | outer D mean [-48.50076, -23.20563]
+P >=50 X mean [75.24433, 75.36367] | linear prediction [-17.72893, -17.67954] | outer D mean [-28.01564, -7.39284]
+Unfiltered-only Cauchy change contrast: [-41.10792, 4.81001]
+WITHDRAWN combined-table exercise. Do not interpret as trial estimates.
+A omitted D total [-418.93500, -417.16500]
+P omitted D total [-2.83500, -1.10500]
+ minimum crossing count 1: high D upper -12.10333, high Y upper -10.27067, middle D lower -4.43033, high-minus-middle D upper -7.67300
+ minimum crossing count 2: high D upper -15.43667, high Y upper -13.60400, middle D lower -1.09700, high-minus-middle D upper -14.33967
+ minimum crossing count 3: high D upper -18.77000, high Y upper -16.93733, middle D lower 2.23633, high-minus-middle D upper -21.00633
+ minimum crossing count 4: high D upper -22.10333, high Y upper -20.27067, middle D lower 5.56967, high-minus-middle D upper -27.67300
+high X gap [1.59267, 1.83267] | expected D gap before common shift [-12.40192, 10.68926]
+middle X gap [1.26700, 1.61167] | expected D gap before common shift [-7.82123, 6.38189]
+Expected high-minus-middle D under the shrinkage model: [-18.78382, 18.51048]
+Illustrative common-SD SE of high-minus-middle D: 16.0284

@@ -52,6 +52,8 @@
 
 - [External controls for X01–02](comparator/plan.md) · baseline and cell comparison rules after M05–06, before these tests.
 
+- [A subgroup inference withdrawn](bulbar/nesting.md) · W09 · The filtered and inclusive placebo summaries fail a joint score check. [Oral residue](bulbar/oral.md) · W07c · The timing of this measurement still matters.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
