@@ -1,0 +1,15 @@
+term,people_all,events_all,people_possible,events_possible,events_other
+foot,13,15,2,2,13
+vertebral_compression,4,5,1,1,4
+ankle,3,5,1,2,3
+humerus,3,3,1,1,2
+tibia,3,3,3,3,0
+fibula,2,2,2,2,0
+hand,2,2,0,0,2
+rib,2,2,1,1,1
+femur,1,1,0,0,1
+ischium,1,1,0,0,1
+sacrum,1,1,0,0,1
+wrist,1,1,0,0,1
+avulsion,1,1,0,0,1
+pelvis,0,0,0,0,0

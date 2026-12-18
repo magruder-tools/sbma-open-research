@@ -1,0 +1,4 @@
+comparison,a,b,c,d,sample_OR,conditional_OR,ci_lower,ci_upper,Fisher_two_sided
+randomized_fracture,4,138,4,137,0.9927536,0.9927791,0.1810704,5.4432377,1.0
+randomized_broad,6,136,5,136,1.2,1.1992291,0.2970831,5.0928791,1.0
+fracture_by_osteoporosis_active,4,3,29,204,9.3793103,9.2260127,1.4810769,66.1939889,0.0077915

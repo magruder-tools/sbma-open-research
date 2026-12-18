@@ -1,0 +1,15 @@
+term,early_06,delayed_06,active_11,placebo_11,early_144,delayed_144,extension_early,extension_delayed,extension_from_pools,extension_from_arms
+foot,2,1,0,2,8,8,6,7,13,13
+vertebral_compression,0,0,0,0,3,2,3,2,5,5
+ankle,0,0,1,0,1,3,1,3,4,4
+humerus,0,0,0,0,2,1,2,1,3,3
+tibia,0,0,0,0,1,2,1,2,3,3
+fibula,0,0,0,0,0,2,0,2,2,2
+hand,0,0,0,0,1,1,1,1,2,2
+rib,0,0,0,0,1,1,1,1,2,2
+femur,0,0,0,0,0,1,0,1,1,1
+ischium,0,0,0,0,0,1,0,1,1,1
+sacrum,0,0,0,0,1,0,1,0,1,1
+wrist,0,0,0,0,1,0,1,0,1,1
+avulsion,0,0,1,0,0,0,0,0,0,0
+pelvis,0,1,0,0,0,1,0,0,0,0
