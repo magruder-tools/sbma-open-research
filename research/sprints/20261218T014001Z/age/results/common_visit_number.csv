@@ -1,0 +1,9 @@
+method,clinical_error_years,upper_V16_years2,minimum_whole_year_V16,excluded
+baseline,0,1573.605,1917.4375,True
+baseline,0.5,1736.2797616983,1917.4375,True
+pooled_one_return,0,1763.1979886938,1917.4375,True
+pooled_one_return,0.5,1935.1597933373,1917.4375,False
+pooled_two_returns,0,1844.8877004472,1917.4375,True
+pooled_two_returns,0.5,2020.696324233,1917.4375,False
+person_means_two_returns,0,1840.5836425233,1917.4375,True
+person_means_two_returns,0.5,2016.1917375549,1917.4375,False
