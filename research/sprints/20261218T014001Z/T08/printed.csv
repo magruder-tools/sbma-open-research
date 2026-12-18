@@ -1,0 +1,4 @@
+rule,sensitivity,specificity,auc,source
+TUG,0.67,0.63,0.71,Figure 1 green
+AMAT_endurance,0.69,0.67,0.73,Figure 1 red
+right_ankle_PF,0.69,0.50,0.67,Figure 1 blue

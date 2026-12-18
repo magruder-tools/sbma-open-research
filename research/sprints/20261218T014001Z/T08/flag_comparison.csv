@@ -1,0 +1,8 @@
+rule,tp,fp,min_w,max_w,ever_ties_or_beats_defaults
+TUG,12,12,,,0
+AMAT_endurance,12,10,0.75,1.2,1
+right_ankle_PF,9,10,,,0
+TUG_one_more_true_positive,13,12,1.0,1.083333,1
+TUG_one_less_true_positive,11,12,,,0
+TUG_one_more_false_positive,12,13,,,0
+TUG_one_less_false_positive,12,11,1.0,1.090909,1

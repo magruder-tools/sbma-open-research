@@ -1,0 +1,3 @@
+arm,n,severe,serious,both_min,both_max,severe_no_serious_min,severe_no_serious_max,serious_no_severe_min,serious_no_severe_max,severe_and_any_related_min,severe_and_any_related_max,sum_affected_across_terms,sum_grade_rows
+Placebo,26,2,3,0,2,0,2,1,3,0,2,94,94
+NIDO-361,28,10,3,0,3,7,10,0,3,1,10,144,144

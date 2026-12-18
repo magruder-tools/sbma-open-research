@@ -37,6 +37,9 @@
 
 - [A mixed comparator in a spinal RNA sheet](mouse-structure/B04.md) · B04 · Filtering 17,387 repeated rows recovers all 224 figure-source counts. Use the timepoint column.
 
+- [Fall counts](T06/) and [fall screening](T08/) · T06, T08 · Two reports of the same trial count 39 vs 29 episodes. Ankle sensitivity may refer to nonfallers.
+- [Severity and seriousness in PIONEER-KD](T10/) · T10 · The two safety classifications yield different comparisons. Neither alone establishes causality.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
