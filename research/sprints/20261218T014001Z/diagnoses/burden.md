@@ -72,3 +72,5 @@ A multiplier of 1.19 would be required to match the 265 pairs exactly in expecta
 ## Reproduction
 
 See [inputs and software](README.md#reproduction). Run `python -B src/compare.py` and `python -B src/exposure.py`, optionally followed by the path to the v1 workbook. [Subsampling and bounds](src/compare.py) · [Opportunity model](src/exposure.py). Cross-checks use direct integer hypergeometric sums. The full workbook is downloaded from the public source and is not redistributed.
+
+[What if some people accumulate many more diagnoses?](dependence.md)
