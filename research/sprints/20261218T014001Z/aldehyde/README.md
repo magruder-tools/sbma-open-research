@@ -35,3 +35,5 @@ In logistic regression alongside NEFL, age, sex and tube, adding ALDH3A1 increas
 **Current impact 5/10.** Moderate support for a blood-specific research question, low for a particular organ. Paired methods in the same samples and timed treatment histories are a higher priority than extrapolating the concentrations between studies.
 
 [Plasma code](plasma.py) · [Execution and limitations](stage.md)
+
+[Human biopsy evidence, P57e](human.md) · [Assay and inventory checks](human-method.md)
