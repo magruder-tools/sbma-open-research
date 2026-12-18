@@ -1,0 +1,9 @@
+W01b | Wilson 95% for PAS 1 records, illustrative only
+Residue grade >= 2 3/5 (0.231 to 0.882)
+Residue grade >= 3 2/5 (0.118 to 0.769)
+W04 | Severe (grade 3) vs grades 1-2. Two-sided absolute-distance permutation tests.
+Region AUC   leave-one-out    rank-r(grade)   p(AUC)  p(max 3 CT regions)
+Middle 0.6875   0.5833..0.9167    0.1800   34/70    52/70
+Upper 0.8125   0.7500..1.0000    0.4372   14/70    34/70
+Lower 0.4375   0.2500..0.5833    -0.1286   62/70    70/70
+Age 0.6562   0.5417..0.7917    0.2458   36/70    —
