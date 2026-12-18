@@ -5,6 +5,8 @@
 
 **The main disease-associated nuclear population holds up. The size of a second change depends heavily on one animal.** This distinction matters when selecting markers to track after treatment. [Kuo et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13461168/) studied tibialis anterior from three wild-type (WT) and three AR113Q male mice at 52 weeks. The single-nucleus experiment includes no antisense-treated group. The paper's bulk treatment comparison used different mice.
 
+**18 December 2026, 16:59 UTC · Correction to attribution and impact.** The starting project's [ME-13 and QA-05](../../../../biomarker-cross-checks/README.md#me-13--where-eda2r-is-detected-in-mouse-muscle) already reported the Eda2r outside-cluster bound, the matrix discrepancy and higher mutant Eda2r under five filters. Its [input audit](../../../../biomarker-cross-checks/results/qc_audit.csv) includes the component counts, including the two-cell feature filter. Its [methods](../../../../biomarker-cross-checks/METHODS.md#5-public-nucleus-matrices) already account for blank barcode lines. Our first account undercredited these checks. P59d is a replication with additional limits, revised from 5 to **3/10** for incremental value. P59g answers the outstanding question about counts by mouse. P59h adds genotype and equal-animal limits across markers.
+
 ## P59g · The published tables reveal how much the mice varied
 
 At 16:41 UTC we predicted that the two spreadsheets could recover animal-level variation. Each cluster has a single allocation compatible with the six sample sizes, two nine-decimal mean fractions and one rounded pooled fraction. **All 17 published test statistics then reproduced within 0.000000005.** We held those statistics out of the calculation. [Methods](methods.md) explain why a different set of starting files matters for independent RNA reanalysis.
@@ -30,7 +32,7 @@ Kuo Supplemental Table 3 lists **Uchl1** and **Eda2r** among the 25 highest-rank
 
 * **Uchl1.** The MTJ sheet, row 18, implies 137 positives among 625 MTJ nuclei. Across all clusters, 496–522 were positive. The lower limit for the fraction of positives outside MTJ rounds to **72.4%**.
 * **Sln.** At least **62.9%** lie outside Ckm-hi and NMJ together, despite enrichment in those groups.
-* **Eda2r.** At least **55.2%** lie outside 113Q-myo and MTJ together. For Map3k14 the analogous minimum outside its listed satellite, fibro-adipogenic and immune groups is **87.3%**.
+* **Eda2r.** [ME-13](../../../../biomarker-cross-checks/README.md#me-13--where-eda2r-is-detected-in-mouse-muscle) already established that at least **55.2%** lie outside 113Q-myo and MTJ together. We reproduce it. For Map3k14 the analogous minimum outside its listed satellite, fibro-adipogenic and immune groups is **87.3%**.
 
 ### A single choice of denominator changes what we can conclude
 
@@ -55,4 +57,4 @@ The [GSE305396](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305396) ar
 
 **Likely explanation to check first.** The paper describes reading raw H5 matrices. GEO supplies a different format and potentially a different barcode universe. One filename includes “RAW”, which on GEO describes an archive of individual files. It does not establish that the matrices include all droplets. Exact equivalence of the starting files is unverified. The summary-table recovery above is independent of this mismatch.
 
-**Impact 5/10.** High confidence in the arithmetic for the inspected files, low confidence about why the inputs differ. For replication one would want the original feature and barcode sets, exact per-sample thresholds, retained keys and cluster assignments. Potential 7/10 only if harmonizing those choices materially changes the interpretation of a biological result.
+**Original impact 5/10, revised to 3/10 as above.** High confidence in the arithmetic for the inspected files, low confidence about why the inputs differ. For replication one would want the original feature and barcode sets, exact per-sample thresholds, retained keys and cluster assignments. Potential 7/10 only if harmonizing those choices materially changes the interpretation of a biological result.
