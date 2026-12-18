@@ -14,9 +14,11 @@
 
 [What can the biopsy figure support?](M04.md) The plotted TNNT2 difference remains large after a worst-case subset check. The relation of sixteen points to nine people needs clarification. Independent human aging cohorts and an ALS scale discrepancy provide context.
 
-## M02 · A partial fall in denervation-like RNA can coexist with an AR-deletion-like pattern
+## M02 · Denervation-like RNA fell, the AR-deletion comparison was fragile
 
-**Directional prediction met, sensitive to gene selection · 01:56 UTC.** A prior project check (ME-03) found a broad denervation pattern remaining after treatment. That observation can miss a change from baseline disease. Here two gene sets chosen entirely outside SBMA separate two simultaneous shifts in an old mouse cohort. Researchers comparing interventions could track both and include a wild-type drug arm.
+**Revised interpretation · 03:08 UTC.** The [training-set challenge](M02-challenge.md) weakens the initial interpretation below. Denervation-like RNA fell in 1,000 of 1,000 resampled panels. The AR-deletion score rose in just 571 of 1,000 despite consistent external calibration. An alternative based on AR binding and expression showed almost no change with treatment. Keep the denervation-like shift as a finding in these mice. An additional loss of normal AR function cannot be inferred from these scores.
+
+**Original finding · 01:56 UTC. Directional prediction met, sensitive to gene selection.** A prior project check (ME-03) found a broad denervation pattern remaining after treatment. That observation can miss a change from baseline disease. Here two gene sets chosen entirely outside SBMA separate two simultaneous shifts in an old mouse cohort. Researchers comparing interventions could track both and include a wild-type drug arm.
 
 We used one score based on muscle-specific androgen receptor (AR) deletion, called A below, and another based on prolonged surgical denervation, called N. Each score compares the mean log2 RNA of 25 genes that rose with that of 25 genes that fell in its training model. A positive difference means greater resemblance to that model. The two scores have different dynamic ranges.
 
@@ -42,6 +44,8 @@ ASO is an AR-directed antisense oligonucleotide administered from weeks 26 to 52
 [Training AR loss](https://doi.org/10.1002/jcsm.13251) · [Training denervation](https://doi.org/10.1038/s41597-019-0185-4) · [Kuo et al.](https://insight.jci.org/articles/view/203215) and [Supplemental Table 4](https://df6sxcketz7bb.cloudfront.net/manuscripts/203000/203215/jci.insight.203215.sdt4.xlsx) · [Gene sensitivity](results/gene_sensitivity.csv) · [DHT interaction](results/DHT_interaction.csv) · [Authors’ score check](results/source_scores.csv)
 
 ## M03 · Creatine-transporter RNA depends on the reference
+
+**Follow-up · 03:09 UTC.** The [published cluster tables](M02-challenge.md#m03-reference-genes-and-m02-cell-composition) show that both reference genes have markers in multiple tissue compartments. The transporter itself is unlisted, leaving its source uncertain.
 
 **Strong prediction failed · 01:56 UTC, reference check 01:59 UTC.** In [Hijikata et al., Figure 3](https://doi.org/10.1002/acn3.324), autopsy muscle from three people with SBMA showed lower SLC6A8 expression than ALS and other disease comparators. The [supplemental methods](https://pmc-oa-opendata.s3.amazonaws.com/PMC4931718.1/ACN3-3-537-s001.docx) used beta-2 microglobulin for RNA and GAPDH for immunoblots. A transporter change could make serum creatinine harder to interpret as a pure marker of muscle quantity. The available mouse RNA does not show a consistent reversal by ASO.
 

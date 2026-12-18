@@ -1,0 +1,8 @@
+window,reported_results,summary_count,recount_genes,peak_entries
+2kb,88,84,84,102
+5kb,,93,93,111
+10kb,,113,113,131
+20kb,,165,165,191
+50kb,,279,279,333
+100kb,,438,438,569
+200kb,657,651,651,1043

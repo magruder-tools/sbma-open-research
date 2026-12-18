@@ -1,0 +1,5 @@
+key,filename,sha256,bytes,url,role
+cistrome,arko_tables.xlsx,b5e8f119a9f57ca83dfe41f8b066705cad41a78aae9d81bc7d088b190c78734a,98050,https://pmc-oa-opendata.s3.amazonaws.com/PMC10401547.1/JCSM-14-1707-s001.xlsx,perturb
+nuc1,kt1.xlsx,29f517794d0c8cf3f8c63bf430f88129f42bfcda4ee74824f747e11bf9f3080d,9548,https://df6sxcketz7bb.cloudfront.net/manuscripts/203000/203215/jci.insight.203215.sdt1.xlsx,cluster
+nuc2,kt2.xlsx,804ede487ac768ff6b899dc31ed9a78984b29680eb159c4ac095d0377d8feaef,12041,https://df6sxcketz7bb.cloudfront.net/manuscripts/203000/203215/jci.insight.203215.sdt2.xlsx,cluster
+nuc3,kt3.xlsx,3e7c78d4b1bfc94eab572bc97da3525d8577aa36aac1ac3784dbfe5824ea1cc8,1088559,https://df6sxcketz7bb.cloudfront.net/manuscripts/203000/203215/jci.insight.203215.sdt3.xlsx,cluster

@@ -60,6 +60,8 @@
 
 - [Changing only the muscle baseline](comparator/) · X02 · 273/284 reported total recoveries improve using the study reference, 17/284 against both external controls. [Scale and transfer challenges](comparator/challenge.md) · X03–04.
 
+- [Which mouse RNA result survives retraining?](muscle/M02-challenge.md) · M02 correction and M03 extension · Retain partial denervation-like reversal. Discount a distinct AR-loss shift.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
