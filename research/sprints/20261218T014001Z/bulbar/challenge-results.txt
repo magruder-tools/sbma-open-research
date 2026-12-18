@@ -1,0 +1,31 @@
+Q3 lower count 63 joint lower bound for each low score with count >1: 21
+Q3 lower count 62 joint lower bound for each low score with count >1: 20
+Within 68/84 early, lower bound on joint 10 mL result: 4
+Without a score grid, placebo 10 mL lower bounds for PAS >1 and >2: 6 4
+If maximum 3 was rounded from up to 3.5, PAS >2 lower bound: 2
+Without a score grid, placebo three-administration PAS >1 lower bound: 2
+count grid step 1.0 pooled checks True
+ >1 on single vs 10 mL, ranges across histograms: (27, 30) (46, 46)
+ minimum newly >1 from arm margins: 16
+ largest nominal exact paired P at maximal discordance: 0.08465
+Integer-count joint bound at 10 mL with 62 low scores: 24
+count grid step 1.0 pooled checks False
+ >1 on single vs 10 mL, ranges across histograms: (27, 30) (46, 46)
+ minimum newly >1 from arm margins: 16
+ largest nominal exact paired P at maximal discordance: 0.08465
+PAS grid step 1.0 pooled checks True
+ >1 on single vs 10 mL, ranges across histograms: (5, 5) (16, 19)
+ minimum newly >1 from arm margins: 11
+ largest nominal exact paired P at maximal discordance: 0.02660
+PAS grid step 0.5 pooled checks True
+ >1 on single vs 10 mL, ranges across histograms: (5, 7) (14, 22)
+ minimum newly >1 from arm margins: 7
+ largest nominal exact paired P at maximal discordance: 0.18925
+Conditional initial minus final points per repeater, ignoring rounding
+small: (7.812, 8.68) 10 mL: 4.657
+initial points: 11.9600 -> 7.5500 | difference -4.4100 | widest nominal paired 95% interval -9.7528 to 0.9328
+initial mL-equivalent: 0.3588 -> 0.7550 | difference +0.3962 | widest nominal paired 95% interval 0.0943 to 0.6981
+sequence points: 9.1700 -> 5.0000 | difference -4.1700 | widest nominal paired 95% interval -8.1258 to -0.2142
+sequence mL-equivalent: 0.2751 -> 0.5000 | difference +0.2249 | widest nominal paired 95% interval 0.0253 to 0.4245
+Banno S5 initial: 11.4% -> 18.5%, 0.342 -> 1.850 mL-equivalent
+Banno S5 sequence: 8.7% -> 6.8%, 0.261 -> 0.680 mL-equivalent

@@ -28,6 +28,9 @@
 
 - [Two placebo trajectories in Japan](T04/) · T04 · Similar baseline means and similar local responder rates hide a change in thresholds. Fewer points gained and more lost both contribute to the later decline.
 
+- [First-swallow extremes](bulbar/swallow.md) · W01 · A common exclusion can remove a group enriched for penetration. Visibility depends on scoring.
+- [Swallowing more than once](bulbar/challenge.md) · W07, W07b · Low residue can coincide with extra swallows in a substantial fraction of a Japanese screening cohort.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
