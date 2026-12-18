@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="652" viewBox="0 0 1060 652" role="img" aria-labelledby="title desc">
+<title id="title">How collection tube changes the comparison with NEFL</title>
+<desc id="desc">In the Testing cohort most extra pair wins come from cross-tube comparisons. The AUC gain shrinks to 0.005 for equally adjusted forests. Intervals show substantial uncertainty.</desc>
+<rect x="0" y="0" width="1060" height="652" fill="#FCFCFA"/>
+<text x="36" y="34" font-size="14" font-family="DejaVu Sans,Arial,sans-serif" fill="#006760" font-weight="700" text-anchor="start">SBMA OPEN RESEARCH     /     P52c–d     /     EXPLORATORY ALS REANALYSIS</text>
+<text x="36" y="78" font-size="32" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="700" text-anchor="start">Which case–control pairs account for the gain?</text>
+<text x="36" y="109" font-size="19" font-family="DejaVu Sans,Arial,sans-serif" fill="#455B69" font-weight="400" text-anchor="start">The 17-protein forest gains 329.5 net pair wins over raw NEFL in the 122-person Testing set.</text>
+<rect x="36" y="135" width="937.0257966616085" height="18" fill="#006760"/>
+<rect x="973.0257966616085" y="135" width="50.974203338391476" height="18" fill="#A74B1D"/>
+<text x="36" y="181" font-size="18" font-family="DejaVu Sans,Arial,sans-serif" fill="#006760" font-weight="700" text-anchor="start">Different tubes     312.5 wins  (94.8%)</text>
+<text x="1024" y="181" font-size="18" font-family="DejaVu Sans,Arial,sans-serif" fill="#A74B1D" font-weight="700" text-anchor="end">Same tube     17 wins</text>
+<line x1="36" y1="206" x2="1024" y2="206" stroke="#D0DADD" stroke-width="1"/>
+<text x="36" y="238" font-size="20" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="700" text-anchor="start">Change in AUC</text>
+<text x="263" y="238" font-size="16" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="700" text-anchor="end">Pairs</text>
+<text x="835" y="238" font-size="15" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="700" text-anchor="middle">Difference  [95% interval]</text>
+<line x1="329.8484848484849" y1="261" x2="329.8484848484849" y2="520" stroke="#DFE6E8" stroke-width="1"/>
+<text x="329.8484848484849" y="544" font-size="13" font-family="DejaVu Sans,Arial,sans-serif" fill="#455B69" font-weight="400" text-anchor="middle">−0.05</text>
+<line x1="391.969696969697" y1="261" x2="391.969696969697" y2="520" stroke="#617985" stroke-width="1.5"/>
+<text x="391.969696969697" y="544" font-size="13" font-family="DejaVu Sans,Arial,sans-serif" fill="#455B69" font-weight="400" text-anchor="middle">0</text>
+<line x1="454.0909090909091" y1="261" x2="454.0909090909091" y2="520" stroke="#DFE6E8" stroke-width="1"/>
+<text x="454.0909090909091" y="544" font-size="13" font-family="DejaVu Sans,Arial,sans-serif" fill="#455B69" font-weight="400" text-anchor="middle">+0.05</text>
+<line x1="516.2121212121212" y1="261" x2="516.2121212121212" y2="520" stroke="#DFE6E8" stroke-width="1"/>
+<text x="516.2121212121212" y="544" font-size="13" font-family="DejaVu Sans,Arial,sans-serif" fill="#455B69" font-weight="400" text-anchor="middle">+0.10</text>
+<line x1="578.3333333333333" y1="261" x2="578.3333333333333" y2="520" stroke="#DFE6E8" stroke-width="1"/>
+<text x="578.3333333333333" y="544" font-size="13" font-family="DejaVu Sans,Arial,sans-serif" fill="#455B69" font-weight="400" text-anchor="middle">+0.15</text>
+<line x1="640.4545454545455" y1="261" x2="640.4545454545455" y2="520" stroke="#DFE6E8" stroke-width="1"/>
+<text x="640.4545454545455" y="544" font-size="13" font-family="DejaVu Sans,Arial,sans-serif" fill="#455B69" font-weight="400" text-anchor="middle">+0.20</text>
+<line x1="702.5757575757575" y1="261" x2="702.5757575757575" y2="520" stroke="#DFE6E8" stroke-width="1"/>
+<text x="702.5757575757575" y="544" font-size="13" font-family="DejaVu Sans,Arial,sans-serif" fill="#455B69" font-weight="400" text-anchor="middle">+0.25</text>
+<text x="36" y="291" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="700" text-anchor="start">All vs raw NEFL</text>
+<text x="263" y="291" font-size="16" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="400" text-anchor="end">3,552</text>
+<line x1="445.1365003939394" y1="285" x2="579.1028536363636" y2="285" stroke="#142D3A" stroke-width="3"/>
+<line x1="445.1365003939394" y1="280" x2="445.1365003939394" y2="290" stroke="#142D3A" stroke-width="2"/>
+<line x1="579.1028536363636" y1="280" x2="579.1028536363636" y2="290" stroke="#142D3A" stroke-width="2"/>
+<circle cx="507.22273454545456" cy="285" r="6.5" fill="#142D3A" stroke="white" stroke-width="1"/>
+<text x="1024" y="291" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="700" text-anchor="end">+0.093   [+0.043, +0.151]</text>
+<text x="36" y="342" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" fill="#006760" font-weight="400" text-anchor="start">Different tubes</text>
+<text x="263" y="342" font-size="16" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="400" text-anchor="end">1,956</text>
+<line x1="495.7281832727273" y1="336" x2="688.0585893939394" y2="336" stroke="#006760" stroke-width="3"/>
+<line x1="495.7281832727273" y1="331" x2="495.7281832727273" y2="341" stroke="#006760" stroke-width="2"/>
+<line x1="688.0585893939394" y1="331" x2="688.0585893939394" y2="341" stroke="#006760" stroke-width="2"/>
+<circle cx="590.4653948484848" cy="336" r="6.5" fill="#006760" stroke="white" stroke-width="1"/>
+<text x="1024" y="342" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" fill="#006760" font-weight="400" text-anchor="end">+0.160   [+0.084, +0.238]</text>
+<text x="36" y="393" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" fill="#A74B1D" font-weight="400" text-anchor="start">Same tube</text>
+<text x="263" y="393" font-size="16" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="400" text-anchor="end">1,596</text>
+<line x1="364.47165172727273" y1="387" x2="452.69094793939394" y2="387" stroke="#A74B1D" stroke-width="3"/>
+<line x1="364.47165172727273" y1="382" x2="364.47165172727273" y2="392" stroke="#A74B1D" stroke-width="2"/>
+<line x1="452.69094793939394" y1="382" x2="452.69094793939394" y2="392" stroke="#A74B1D" stroke-width="2"/>
+<circle cx="405.2035390606061" cy="387" r="6.5" fill="#A74B1D" stroke="white" stroke-width="1"/>
+<text x="1024" y="393" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" fill="#A74B1D" font-weight="400" text-anchor="end">+0.011   [−0.022, +0.049]</text>
+<text x="36" y="444" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" fill="#A74B1D" font-weight="400" text-anchor="start">Same tube and sex</text>
+<text x="263" y="444" font-size="16" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="400" text-anchor="end">804</text>
+<line x1="346.2096503939394" y1="438" x2="455.3232473333333" y2="438" stroke="#A74B1D" stroke-width="3"/>
+<line x1="346.2096503939394" y1="433" x2="346.2096503939394" y2="443" stroke="#A74B1D" stroke-width="2"/>
+<line x1="455.3232473333333" y1="433" x2="455.3232473333333" y2="443" stroke="#A74B1D" stroke-width="2"/>
+<circle cx="398.15091213333335" cy="438" r="6.5" fill="#A74B1D" stroke="white" stroke-width="1"/>
+<text x="1024" y="444" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" fill="#A74B1D" font-weight="400" text-anchor="end">+0.005   [−0.037, +0.051]</text>
+<text x="36" y="495" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" fill="#27659C" font-weight="700" text-anchor="start">Matched inputs¹</text>
+<text x="263" y="495" font-size="16" font-family="DejaVu Sans,Arial,sans-serif" fill="#142D3A" font-weight="400" text-anchor="end">3,552</text>
+<line x1="357.69110030303034" y1="489" x2="443.21707421212125" y2="489" stroke="#27659C" stroke-width="3"/>
+<line x1="357.69110030303034" y1="484" x2="357.69110030303034" y2="494" stroke="#27659C" stroke-width="2"/>
+<line x1="443.21707421212125" y1="484" x2="443.21707421212125" y2="494" stroke="#27659C" stroke-width="2"/>
+<circle cx="397.9159841212121" cy="489" r="6.5" fill="#27659C" stroke="white" stroke-width="1"/>
+<text x="1024" y="495" font-size="17" font-family="DejaVu Sans,Arial,sans-serif" fill="#27659C" font-weight="700" text-anchor="end">+0.005   [−0.028, +0.041]</text>
+<text x="36" y="582" font-size="16" font-family="DejaVu Sans,Arial,sans-serif" fill="#27659C" font-weight="400" text-anchor="start">¹ Both forests receive age, sex and tube. Compare 17 proteins with NEFL alone, using all pairs.</text>
+<text x="36" y="610" font-size="15" font-family="DejaVu Sans,Arial,sans-serif" fill="#455B69" font-weight="400" text-anchor="start">Intervals resample people within diagnosis and hold the trained models fixed. Ties earn half a win.</text>
+<text x="36" y="634" font-size="14" font-family="DejaVu Sans,Arial,sans-serif" fill="#455B69" font-weight="400" text-anchor="start">Chia et al.  •  Zenodo 18894683  •  Fixed feature analysis  •  AI-assisted  •  18 Dec 2026</text>
+</svg>
