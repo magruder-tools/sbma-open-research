@@ -2,6 +2,8 @@
 
 AI-assisted preliminary source audit and calculations. All times are UTC on 18 December 2026. No participant data, clinical concentrations from individual points or source images are distributed.
 
+[U01 and U04 · What creatinine could explain](denominator.md)
+
 **What changes.** A direct comparison already exists in a public Japanese funding report. Its Figure 3 labels an area under the receiver operating characteristic curve (AUC) of **0.976**, with a **95% interval of 0.955–0.997**, for spinal and bulbar muscular atrophy (SBMA) versus amyotrophic lateral sclerosis (ALS). Figure 2 places the SBMA group higher. The English summary identifies the measure as urinary N-terminal titin fragment normalized to urinary creatinine. The publicly readable abstract of the related journal article focuses on ALS versus healthy controls.
 
 **What to do.** Put this assay on the list for a blinded direct replication in similarly assessed people with SBMA, ALS and muscle diseases. Specify sex, age, disease stage, activity and collection timing. Retain raw titin and creatinine, independent urine dilution measures, renal function, lean mass and conventional injury markers. Evaluate fixed thresholds in an external sample. Check whether the difference persists under alternative normalization and beyond clinical covariates.

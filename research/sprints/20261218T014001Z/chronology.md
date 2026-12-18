@@ -104,6 +104,8 @@
 
 - [Creatinine, endurance and lean mass](muscle/M07.md) · M07. The residual correlation survives two separate challenges. Allowing all adjustments together can erase it.
 
+- [Can creatinine account for the urine result?](titin/denominator.md) · U01a–d and U04. Testable aggregate requirements, conditional bounds, a sensitivity that narrowly fails and a missing paired check.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
