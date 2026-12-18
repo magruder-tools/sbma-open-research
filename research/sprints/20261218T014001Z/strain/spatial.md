@@ -63,6 +63,26 @@ The [source study](https://pmc.ncbi.nlm.nih.gov/articles/PMC9902531/) describes 
 
 **X12k · Prediction recorded 06:42 after the primary miss.** Three later windows of 100,000 fragments per library start after 150,000, 250,000 and 350,000 records. Use the same paired criteria within each window. At 500 expect at least fivefold W–D/T enrichment, at 2,500 expect a positive excess that could be smaller. Compare per-library-pair excess for D–W, T–W and D–T, in that predicted order. Check persistence of the ranking of all 66 between-library pairs before and after removing comparison-group means. This is a technical check in the same sequencing run.
 
+## X12k · What persisted in 3.6 million additional fragments?
+
+**06:55 UTC · Same-lane check, partly supported.** The 500-unit signal recurs, but different library pairs within a given group comparison show little reproducible ranking. Later windows compare separate sequences in the same data. These are neither independent biological samples nor a blinded test of the original distance.
+
+| W with D or T | Unique pairs occurring twice | Within 500 | Expected | Within 2,500 | Expected |
+|---|---:|---:|---:|---:|---:|
+| First 100,000 per library | 3,001 | 35 | 2.09 | 122 | 49.70 |
+| 150,001–250,000 | 2,873 | 27 | 1.79 | 122 | 42.26 |
+| 250,001–350,000 | 2,604 | 17 | 1.60 | 74 | 38.37 |
+| 350,001–450,000 | 3,089 | 21 | 1.71 | 114 | 41.02 |
+| **Three later windows** | **8,566** | **65** | **5.09** | **310** | **121.64** |
+
+These are complex sequence pairs with two occurrences in a window, one in each file. The last line sums windows. The same pair can qualify separately in multiple windows. All three later 500-unit ratios exceed five, as predicted. The 2,500-unit pooled ratio is 2.55, in line with the first block's weaker excess. The two cutoffs overlap.
+
+At 500, later observed minus expected per possible cross-group library pair was **3.99 D–W** (50 − 2.07 over 12), **0.60 T–W** (15 − 3.02 over 20), **0.45 D–T** (13 − 6.22 over 15). The ordering held in aggregate. Over all 66 between-library pairs, the first vs later Spearman correlation of excess was 0.579. After subtracting each comparison group's mean separately by window it fell to 0.088. At 2,500, it went from 0.537 to 0.046. Differences between groups explain much of the apparent stability. Library pairs share libraries, windows and the same lane. Sparse events make within-group ranks noisy. Differential sequencing depth, insert complexity and batch can change the opportunity for identical fragments.
+
+**Impact 5/10** for archive curators assessing rare markers. High confidence in the counts after independent code checks, moderate in a local technical component and low in its identity and scope. This neither diagnoses the cause of the much larger W discrepancy nor estimates a misassignment probability. Prioritize checking library barcodes and pooling over fitting a correction to these rates.
+
+[All windows](results/x12_blocks.csv) · [All between-library comparisons](results/x12_blockpairs.csv) · [Correlation before and after centering](results/x12_stability.csv)
+
 ## Reproduction
 
 Use the [earlier X12f scratch outputs and track files](reciprocal.md). The cache for the last two commands contains the original R1 and R2 prefixes in [reads.tsv](reads.tsv). Requires NumPy, pandas, SciPy and C++17 with zlib. The Python paired calculation retains the complete strings in memory. The independent C++ implementation uses exact matches and direct rectangle counts to check every observed cutoff and the 500- and 2,500-unit expectations across libraries. No sequences or coordinates are included in the tables.
@@ -72,6 +92,9 @@ python3 -B src/recurrence.py /path/to/scratch /path/to/tracks /path/to/spatial-r
 python3 -B src/location.py /path/to/scratch /path/to/tracks /path/to/spatial-results
 python3 -B src/paired.py /path/to/original-cache /path/to/spatial-results
 python3 -B src/paired_check.py /path/to/original-cache
+python3 -B src/laterpairs.py /path/to/original-cache /path/to/block-results
 ```
 
 [Anchor distribution](src/recurrence.py) · [Location comparison](src/location.py) · [Pair analysis](src/paired.py) · [C++ check](src/direct.cpp) · [Verification wrapper](src/paired_check.py)
+
+The [later-window script](src/laterpairs.py) extends the R1 prefix to 32 MiB using [verified ranges](src/paired_inputs.py) with the earlier [manifest](../archive-check/results/replication_ranges.tsv). Each 8 MiB segment passes its SHA-256 check. Separate direct C++ enumeration matched all three later windows under the same rules as the first.
