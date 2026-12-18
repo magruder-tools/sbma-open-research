@@ -49,3 +49,5 @@ Run `python -B windows.py` and `python -B curves.py` from this directory. For th
 
 - [Person counts](windows.py) · [Windows](results/windows.csv) · [All overlaps](results/overlap_sensitivity.csv) · [Additional counts](results/counts.csv). Exact two-sided Fisher probabilities sum all tables with probability no greater than observed, checked by integer arithmetic. Equal-tailed odds-ratio limits use a different tail convention. No independence between windows is assumed. These contingency tests do not use event times and cannot verify a log-rank calculation.
 - [Curve geometry](curves.py) · [Landmarks](results/landmarks.csv) · [Crossings](results/crossings.csv). Read vector paths from p. 9. Fit linear calibrations using all tick marks or only the endpoints. Read the steps a quarter and half a year on each side of each landmark. Both calibrations give the same crossing years to the nearest year. No participant data or source artwork are distributed.
+
+[Does the log-rank result fit the graph?](logrank.md)
