@@ -252,6 +252,8 @@
 
 - [Two EDA2R assays and a missing X annotation](locus/) · L01/L05–06 · [Reference linkage and founder cautions](locus/linkage.md) · [Verification and replay](locus/methods.md).
 
+- [An X-chromosome prediction and its limits](locus/projection.md) · L06e/L07–08 · All 18 strong additional AR signs fit a single-marker projection. Distant X magnitudes fail a harder test.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

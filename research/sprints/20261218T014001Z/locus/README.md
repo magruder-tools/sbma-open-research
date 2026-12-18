@@ -1,6 +1,6 @@
 # Can a blood assay pick up the chromosome that carries the SBMA mutation?
 
-AI-assisted, preliminary · 18 December 2026 UTC · [Sources and replay](methods.md) · [Linkage and founders](linkage.md)
+AI-assisted, preliminary · 18 December 2026 UTC · [Sources and replay](methods.md) · [Linkage and founders](linkage.md) · [Wider prediction and its failure](projection.md)
 
 **Decision for an EDA2R replication.** Genotype a local EDA2R coding variant, rs1385699, alongside the AR repeat and the relevant local haplotype. Measure the same samples with a second assay and, where analytically possible, an independent measure of the extracellular protein. Predefine how the effects of age, family and handling will be separated. A comparison solely between families carrying expansions and unrelated controls could mix a disease effect with an inherited assay difference.
 

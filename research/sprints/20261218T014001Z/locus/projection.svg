@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="551" viewBox="0 0 1020 551">
+<title>One local EDA2R coding association can predict much of an apparent AR association</title>
+<desc>Olink estimates closely match reference projections near the androgen receptor gene. A more distant peak is underpredicted. The other platform gives small, uncertain estimates for the local markers.</desc>
+<rect width="1020" height="551" fill="white"/>
+<text x="26" y="35" fill="#102b3b" font-family="Arial, sans-serif" font-size="25" font-weight="700" text-anchor="start">How well does linkage predict Olink estimates?</text>
+<text x="26" y="62" fill="#405568" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start">MESA associations with transformed blood measurements  ·  Coefficients per coded allele</text>
+<circle cx="33" cy="94" r="6" fill="#115a88"/>
+<text x="49" y="100" fill="#115a88" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">Olink</text>
+<circle cx="143" cy="94" r="6" fill="#aa4316"/>
+<text x="159" y="100" fill="#aa4316" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">SomaScan</text>
+<path d="M309 87 l7 7 -7 7 -7 -7 Z" stroke="#007862" stroke-width="2.6" fill="white"/>
+<text x="328" y="100" fill="#007862" font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start">Projection from rs1385699 and reference linkage</text>
+<line x1="28" y1="116" x2="987" y2="116" stroke="#b4c1c9" stroke-width="1"/>
+<line x1="353.0" y1="123" x2="353.0" y2="431" stroke="#c6d4da" stroke-width="1"/>
+<text x="353.0" y="455" fill="#405568" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">−0.4</text>
+<line x1="485.0" y1="123" x2="485.0" y2="431" stroke="#c6d4da" stroke-width="1"/>
+<text x="485.0" y="455" fill="#405568" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">−0.2</text>
+<line x1="617" y1="123" x2="617" y2="431" stroke="#748894" stroke-width="2"/>
+<text x="617" y="455" fill="#405568" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<line x1="749.0" y1="123" x2="749.0" y2="431" stroke="#c6d4da" stroke-width="1"/>
+<text x="749.0" y="455" fill="#405568" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">+0.2</text>
+<line x1="881.0" y1="123" x2="881.0" y2="431" stroke="#c6d4da" stroke-width="1"/>
+<text x="881.0" y="455" fill="#405568" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="middle">+0.4</text>
+<text x="26" y="155" fill="#102b3b" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">rs1385699 T</text>
+<text x="26" y="178" fill="#405568" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">EDA2R · R57K, model input</text>
+<line x1="365.11" y1="147" x2="432.93" y2="147" stroke="#115a88" stroke-width="3.3"/>
+<circle cx="399.02" cy="147" r="6" fill="#115a88"/>
+<line x1="592.48" y1="172" x2="680.86" y2="172" stroke="#aa4316" stroke-width="3.3"/>
+<circle cx="636.67" cy="172" r="6" fill="#aa4316"/>
+<line x1="26" y1="198" x2="987" y2="198" stroke="#dee7ea" stroke-width="1"/>
+<text x="26" y="232" fill="#102b3b" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">rs2497935 G</text>
+<text x="26" y="255" fill="#405568" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">AR haplotype marker</text>
+<line x1="761.48" y1="224" x2="830.77" y2="224" stroke="#115a88" stroke-width="3.3"/>
+<circle cx="796.13" cy="224" r="6" fill="#115a88"/>
+<line x1="554.47" y1="249" x2="643.54" y2="249" stroke="#aa4316" stroke-width="3.3"/>
+<circle cx="599.01" cy="249" r="6" fill="#aa4316"/>
+<path d="M766.86 229 l7 7 -7 7 -7 -7 Z" stroke="#007862" stroke-width="2.6" fill="white"/>
+<line x1="26" y1="275" x2="987" y2="275" stroke="#dee7ea" stroke-width="1"/>
+<text x="26" y="309" fill="#102b3b" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">rs6152 A</text>
+<text x="26" y="332" fill="#405568" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">AR · near CAG tract</text>
+<line x1="690.64" y1="301" x2="756.37" y2="301" stroke="#115a88" stroke-width="3.3"/>
+<circle cx="723.51" cy="301" r="6" fill="#115a88"/>
+<line x1="535.77" y1="326" x2="619.04" y2="326" stroke="#aa4316" stroke-width="3.3"/>
+<circle cx="577.4" cy="326" r="6" fill="#aa4316"/>
+<path d="M702.44 306 l7 7 -7 7 -7 -7 Z" stroke="#007862" stroke-width="2.6" fill="white"/>
+<line x1="26" y1="352" x2="987" y2="352" stroke="#dee7ea" stroke-width="1"/>
+<text x="26" y="386" fill="#102b3b" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start">rs3021315 C</text>
+<text x="26" y="409" fill="#405568" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">Distant X peak</text>
+<line x1="797.55" y1="378" x2="895.67" y2="378" stroke="#115a88" stroke-width="3.3"/>
+<circle cx="846.61" cy="378" r="6" fill="#115a88"/>
+<rect x="266" y="392" width="315" height="23" fill="white"/>
+<text x="279" y="409" fill="#405568" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start">SomaScan estimate absent from deposit</text>
+<path d="M687.38 383 l7 7 -7 7 -7 -7 Z" stroke="#007862" stroke-width="2.6" fill="white"/>
+<text x="26" y="489" fill="#102b3b" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Bars show pointwise 95% intervals. Diamonds use 1000 Genomes phase 3, centered within panels.</text>
+<text x="26" y="514" fill="#102b3b" font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start">Projections are illustrative. No interval for linkage transport is shown. No SBMA genotypes were used.</text>
+<text x="26" y="538" fill="#405568" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">L06e and L07  ·  Nicholas et al. 2026  ·  Zenodo 17642645  ·  AI-assisted, preliminary</text>
+</svg>

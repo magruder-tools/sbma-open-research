@@ -45,7 +45,7 @@ The common MESA lead rs5919162 and rs1385699 have within-panel r²=.960. Countin
 
 An initial apparent coverage difference arose from 346 additional Olink trans rows on X, around 48–58 Mb, strongest at X:54404242 T>C (P=1.18 × 10⁻¹⁹). The public trans table is thresholded. Absence does not mean zero.
 
-**Impact 5/10.** High confidence in the extent of the published signal. At 12:17 we proposed a wider projection across this region, including the trans peak. A high residual after allowing for linkage would warrant a direct conditional test.
+**Impact 5/10.** High confidence in the extent of the published signal. At 12:17 we proposed a wider projection across this region, including the trans peak. A high residual after allowing for linkage would warrant a direct conditional test. [Follow the wider prediction](projection.md).
 
 ## Which SBMA comparison would settle it?
 
