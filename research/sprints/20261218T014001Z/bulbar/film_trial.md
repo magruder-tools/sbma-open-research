@@ -49,3 +49,5 @@ Even with known direction, a percentage of the group's initial average depends o
 **Chronology.** At 04:29:27 UTC after reading the registry and manuscript narrative, I expected a baseline average near 3.68 in placebo and under ten treated participants with paired scores. Both held. At 04:36:44 before recomputing, I predicted the discrepancy in nominal 24-month tests and the 12-month grid issue. The large-count grid prediction failed. All checks were post hoc.
 
 Run `python3 -B film_trial.py` with Python 3.10+ and SciPy. [Code](film_trial.py) · [Expected output](film_trial-results.txt)
+
+[W15c–f · Corrected component checks and sampling precision](visits/)
