@@ -1,0 +1,25 @@
+# L10 | Cross-study checks and replay
+
+AI-assisted · preliminary · 18 December 2026 UTC · [Inference and decisions](README.md)
+
+## Which observations coincide?
+
+* [Scholz et al.](https://doi.org/10.1038/s41467-024-44709-1), Results on locus 4, Table 1, Figure 3, Methods on single-study associations and harmonization. [Supplement](https://pmc-oa-opendata.s3.amazonaws.com/PMC10794254.1/41467_2024_44709_MOESM4_ESM.xlsx), SD4 E–O, SD5a E–U and SD11 B–G, rows 6 and 19. SD6 row 20 uses rs6624254 as conditioning variant. SD7 rows 786 and 2830 give tagging r² .905 with the index for rs6624254 and rs6625094. These estimates have their own reference. Our centered reference estimates differ. SD7 does not establish signed phase in SBMA.
+* The paper's historical link did not resolve in this check. Use [the current archive](https://ckdgen.imbi.uni-freiburg.de/datasets/scholz-et-al-2023/). We downloaded all 21 original chromosome X files and read 325,743 data rows in each, including invalid rows. Check compressed file digests with [original.sha256](original.sha256). The scripts keep 4,546 regional rows from each file **locally**. Five markers times seven traits times three analyses yield 105 rows before quality exclusions. Focus on male creatinine-derived eGFR, BUN and the previously reported urate signal. The other traits and sexes help assess coverage and interpretation. Counts and directions are exploratory and subject to shared people, correlated tests and selection.
+* Use chr23 GRCh37 position and ordered alleles in the `rsID` string. The kidney lead index is `rs189618857:66156010:T:A`, also labeled `rs5919221` under `ID_UKBB`. Compare the [GRCh37 record](https://grch37.rest.ensembl.org/variation/human/rs189618857?content-type=application/json). The coordinate and allele pair matter here because of multiple listed alleles and A/T strand ambiguity. For the five eGFR markers the main effects tabulated use the ALT allele. Do not include a row simply because it has a P value. The BUN male and female tables each flag both rs189618857 and rs6625094.
+* Check [the paired MESA readout](../methods.md) by exact GRCh38 keys `X_66605144_C_T`, `X_66936168_T_A`, `X_67058407_A_G`, `X_67545785_G_A`. The primary analysis of the two assays uses the overlapping cis estimates. The urate index at 66301811 did not have a corresponding exact match in that comparison. There is no imputation of its protein coefficients. Neither deposit is a sample of SBMA cases. Association coefficients are marginal, from studies with different ancestries, phenotypes and adjustments. The denominator SE₁+SE₂ for a difference comes from the triangle inequality. It does not test comparability of the underlying scales.
+* [Reference panel and data use](../methods.md) and [range check](../projection.md). All five sites must pass exact allele, position, ploidy, genotype and reference quality checks. At the kidney lead our first narrow retrieval ended at X:66155614, 396 bases too soon. Wider retrieval recovered a PASS T>A call. We keep only pooled summaries. Alleles are ALT in the displayed order in the code. The LD table gives signed correlation and the regression slope of the right allele indicator on the left one, after centering within each of the 26 reference panels. It is a reference diagnostic and has no uncertainty adjustment for relatedness, phase error or sample composition.
+* [Levey et al. Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC2763564/) gives the two male creatinine exponents used in the original eGFR equation. [Blasi et al. Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10570332/) reports a mean and quartiles at baseline. The quartile lower bound uses 17 out of 71 on either side, less than one quarter, allowing for interpolation. The scale grid is calculated from published summary effects and assumed SD values. No patient-level simulation or re-identification is involved.
+
+## Reproduce
+
+From this directory in a branch checkout, use Python 3.12 with requests, numpy, scipy, pandas and openpyxl. Keep the sibling scripts in place. Obtain the two checked MESA subsets as described [here](../methods.md) or produce them using the commands below. The third command reads approximately half a GB of public summaries. Rerunning verifies local subset digests. Use an empty output directory for a clean acquisition.
+
+```sh
+python -B ../extract.py olink qcache
+python -B ../extract.py soma qcache
+python -B get.py region
+python -B markers.py region qcache lift.gz results
+```
+
+The console comparison prints quality flags and exact effects for the principal rows. The script also writes two tables with linkage and scenario estimates. The kidney lead at the reported frequency has a .054 upper contribution to a log-scale correlation in the central .10 SD example. Its direction is **positive for creatinine versus Olink, negative for creatinine versus SomaScan** if one takes the point estimates literally. The latter estimate is too weak for a directional conclusion. Repeat the comparison with actual case and control specimens before drawing any biomarker or disease inference.

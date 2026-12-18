@@ -258,6 +258,8 @@
 
 - [A kidney-related pattern separates two creatinine results](locus/renal/) · L09a–e · 200 leads, the cystatin control and a failed RGMA prediction.
 
+- [The chromosome X kidney lead on two EDA2R assays](locus/kidneyX/) · L10a–c · Small expected contribution to the SBMA correlation. [L06f corrected coverage](locus/projection.md) adds 18 distant variants.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
