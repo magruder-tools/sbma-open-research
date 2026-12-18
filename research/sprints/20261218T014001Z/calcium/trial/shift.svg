@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="682" viewBox="0 0 1170 682">
+<title>Different grip trajectories accompany shifts in the same direction for fiber size.</title>
+<desc>Two SBMA mouse treatment groups have larger shares of fibers above 1200 through 2400 square micrometers than vehicle. Only the SERCA activator shows consistently higher normalized grip at weeks 22 through 25. Readings approximate.</desc>
+<rect width="1170" height="682" fill="white"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="38" y="50" font-size="28" font-weight="700" text-anchor="start" fill="#16334a">In SBMA mice, both size profiles shift. Grip follows different paths.</text>
+<text x="38" y="85" font-size="20" font-weight="400" text-anchor="start" fill="#435f70">Estimated treatment differences from vehicle, read from published group means</text>
+<line x1="60" y1="126" x2="95" y2="126" stroke="#00675a" stroke-width="3" />
+<circle cx="78" cy="126" r="5.5" fill="#00675a"/>
+<text x="107" y="132" font-size="18" font-weight="700" text-anchor="start" fill="#00675a">CDN1163</text>
+<line x1="297" y1="126" x2="332" y2="126" stroke="#a34611" stroke-width="3" />
+<rect x="310" y="121" width="10" height="10" fill="#a34611"/>
+<text x="344" y="132" font-size="18" font-weight="700" text-anchor="start" fill="#a34611">Reldesemtiv</text>
+<text x="49" y="186" font-size="22" font-weight="700" text-anchor="start" fill="#16334a">Grip over nine displayed weeks</text>
+<text x="49" y="214" font-size="16" font-weight="400" text-anchor="start" fill="#435f70">Difference in % of baseline grip, points</text>
+<line x1="96" y1="529" x2="541" y2="529" stroke="#d4dfe3" stroke-width="1" />
+<text x="84" y="535" font-size="16" font-weight="400" text-anchor="end" fill="#435f70">−5</text>
+<line x1="96" y1="459" x2="541" y2="459" stroke="#16334a" stroke-width="1.8" />
+<text x="84" y="465" font-size="16" font-weight="400" text-anchor="end" fill="#435f70">0</text>
+<line x1="96" y1="389" x2="541" y2="389" stroke="#d4dfe3" stroke-width="1" />
+<text x="84" y="395" font-size="16" font-weight="400" text-anchor="end" fill="#435f70">5</text>
+<line x1="96" y1="319" x2="541" y2="319" stroke="#d4dfe3" stroke-width="1" />
+<text x="84" y="325" font-size="16" font-weight="400" text-anchor="end" fill="#435f70">10</text>
+<line x1="96" y1="249" x2="541" y2="249" stroke="#d4dfe3" stroke-width="1" />
+<text x="84" y="255" font-size="16" font-weight="400" text-anchor="end" fill="#435f70">15</text>
+<text x="103" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">17</text>
+<text x="157" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">18</text>
+<text x="211" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">19</text>
+<text x="265" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">20</text>
+<text x="319" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">21</text>
+<text x="373" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">22</text>
+<text x="427" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">23</text>
+<text x="481" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">24</text>
+<text x="535" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">25</text>
+<text x="319" y="584" font-size="16" font-weight="700" text-anchor="middle" fill="#16334a">Week of age</text>
+<line x1="103" y1="463.5088566827697" x2="157" y2="457.8727858293076" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="157" y1="457.8727858293076" x2="211" y2="428.7906602254429" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="211" y1="428.7906602254429" x2="265" y2="474.78099838969405" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="265" y1="474.78099838969405" x2="319" y2="363.1867954911433" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="319" y1="363.1867954911433" x2="373" y2="460.8035426731079" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="373" y1="460.8035426731079" x2="427" y2="526.6328502415458" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="427" y1="526.6328502415458" x2="481" y2="480.4170692431562" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="481" y1="480.4170692431562" x2="535" y2="532.2689210950081" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="98" y="458.5088566827697" width="10" height="10" fill="#a34611"/>
+<rect x="152" y="452.8727858293076" width="10" height="10" fill="#a34611"/>
+<rect x="206" y="423.7906602254429" width="10" height="10" fill="#a34611"/>
+<rect x="260" y="469.78099838969405" width="10" height="10" fill="#a34611"/>
+<rect x="314" y="358.1867954911433" width="10" height="10" fill="#a34611"/>
+<rect x="368" y="455.8035426731079" width="10" height="10" fill="#a34611"/>
+<rect x="422" y="521.6328502415458" width="10" height="10" fill="#a34611"/>
+<rect x="476" y="475.4170692431562" width="10" height="10" fill="#a34611"/>
+<rect x="530" y="527.2689210950081" width="10" height="10" fill="#a34611"/>
+<line x1="103" y1="489.4347826086956" x2="157" y2="452.2367149758454" stroke="#00675a" stroke-width="3" />
+<line x1="157" y1="452.2367149758454" x2="211" y2="268.0499194847021" stroke="#00675a" stroke-width="3" />
+<line x1="211" y1="268.0499194847021" x2="265" y2="443.21900161030595" stroke="#00675a" stroke-width="3" />
+<line x1="265" y1="443.21900161030595" x2="319" y2="387.9855072463768" stroke="#00675a" stroke-width="3" />
+<line x1="319" y1="387.9855072463768" x2="373" y2="355.97262479871176" stroke="#00675a" stroke-width="3" />
+<line x1="373" y1="355.97262479871176" x2="427" y2="353.71819645732694" stroke="#00675a" stroke-width="3" />
+<line x1="427" y1="353.71819645732694" x2="481" y2="279.77294685990336" stroke="#00675a" stroke-width="3" />
+<line x1="481" y1="279.77294685990336" x2="535" y2="349.66022544283413" stroke="#00675a" stroke-width="3" />
+<circle cx="103" cy="489.4347826086956" r="5.5" fill="#00675a"/>
+<circle cx="157" cy="452.2367149758454" r="5.5" fill="#00675a"/>
+<circle cx="211" cy="268.0499194847021" r="5.5" fill="#00675a"/>
+<circle cx="265" cy="443.21900161030595" r="5.5" fill="#00675a"/>
+<circle cx="319" cy="387.9855072463768" r="5.5" fill="#00675a"/>
+<circle cx="373" cy="355.97262479871176" r="5.5" fill="#00675a"/>
+<circle cx="427" cy="353.71819645732694" r="5.5" fill="#00675a"/>
+<circle cx="481" cy="279.77294685990336" r="5.5" fill="#00675a"/>
+<circle cx="535" cy="349.66022544283413" r="5.5" fill="#00675a"/>
+<text x="613" y="186" font-size="22" font-weight="700" text-anchor="start" fill="#16334a">Larger fiber share at each cutoff</text>
+<text x="613" y="214" font-size="16" font-weight="400" text-anchor="start" fill="#435f70">Difference in share above cutoff, points</text>
+<line x1="660" y1="529" x2="1105" y2="529" stroke="#d4dfe3" stroke-width="1" />
+<text x="648" y="535" font-size="16" font-weight="400" text-anchor="end" fill="#435f70">−5</text>
+<line x1="660" y1="459" x2="1105" y2="459" stroke="#16334a" stroke-width="1.8" />
+<text x="648" y="465" font-size="16" font-weight="400" text-anchor="end" fill="#435f70">0</text>
+<line x1="660" y1="389" x2="1105" y2="389" stroke="#d4dfe3" stroke-width="1" />
+<text x="648" y="395" font-size="16" font-weight="400" text-anchor="end" fill="#435f70">5</text>
+<line x1="660" y1="319" x2="1105" y2="319" stroke="#d4dfe3" stroke-width="1" />
+<text x="648" y="325" font-size="16" font-weight="400" text-anchor="end" fill="#435f70">10</text>
+<line x1="660" y1="249" x2="1105" y2="249" stroke="#d4dfe3" stroke-width="1" />
+<text x="648" y="255" font-size="16" font-weight="400" text-anchor="end" fill="#435f70">15</text>
+<text x="667" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">800</text>
+<text x="721" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">1000</text>
+<text x="775" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">1200</text>
+<text x="829" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">1400</text>
+<text x="883" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">1600</text>
+<text x="937" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">1800</text>
+<text x="991" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">2000</text>
+<text x="1045" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">2200</text>
+<text x="1099" y="554" font-size="15" font-weight="400" text-anchor="middle" fill="#435f70">2400</text>
+<text x="883" y="584" font-size="16" font-weight="700" text-anchor="middle" fill="#16334a">Area cutoff in µm²</text>
+<line x1="667" y1="459.67283581590874" x2="721" y2="450.07538652643484" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="721" y1="450.07538652643484" x2="775" y2="417.1562143140968" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="775" y1="417.1562143140968" x2="829" y2="383.6373101077394" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="829" y1="383.6373101077394" x2="883" y2="341.1414704053858" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="883" y1="341.1414704053858" x2="937" y2="305.2172900848525" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="937" y1="305.2172900848525" x2="991" y2="348.3161360840339" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="991" y1="348.3161360840339" x2="1045" y2="388.452406266519" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<line x1="1045" y1="388.452406266519" x2="1099" y2="423.5594809800474" stroke="#a34611" stroke-width="3" stroke-dasharray="7 4"/>
+<rect x="662" y="454.67283581590874" width="10" height="10" fill="#a34611"/>
+<rect x="716" y="445.07538652643484" width="10" height="10" fill="#a34611"/>
+<rect x="770" y="412.1562143140968" width="10" height="10" fill="#a34611"/>
+<rect x="824" y="378.6373101077394" width="10" height="10" fill="#a34611"/>
+<rect x="878" y="336.1414704053858" width="10" height="10" fill="#a34611"/>
+<rect x="932" y="300.2172900848525" width="10" height="10" fill="#a34611"/>
+<rect x="986" y="343.3161360840339" width="10" height="10" fill="#a34611"/>
+<rect x="1040" y="383.452406266519" width="10" height="10" fill="#a34611"/>
+<rect x="1094" y="418.5594809800474" width="10" height="10" fill="#a34611"/>
+<line x1="667" y1="458.7261613691931" x2="721" y2="451.88019559902193" stroke="#00675a" stroke-width="3" />
+<line x1="721" y1="451.88019559902193" x2="775" y2="416.281173594132" stroke="#00675a" stroke-width="3" />
+<line x1="775" y1="416.281173594132" x2="829" y2="357.4058679706601" stroke="#00675a" stroke-width="3" />
+<line x1="829" y1="357.4058679706601" x2="883" y2="295.10757946210265" stroke="#00675a" stroke-width="3" />
+<line x1="883" y1="295.10757946210265" x2="937" y2="268.81907090464546" stroke="#00675a" stroke-width="3" />
+<line x1="937" y1="268.81907090464546" x2="991" y2="305.3765281173594" stroke="#00675a" stroke-width="3" />
+<line x1="991" y1="305.3765281173594" x2="1045" y2="359.32273838630806" stroke="#00675a" stroke-width="3" />
+<line x1="1045" y1="359.32273838630806" x2="1099" y2="407.1075794621027" stroke="#00675a" stroke-width="3" />
+<circle cx="667" cy="458.7261613691931" r="5.5" fill="#00675a"/>
+<circle cx="721" cy="451.88019559902193" r="5.5" fill="#00675a"/>
+<circle cx="775" cy="416.281173594132" r="5.5" fill="#00675a"/>
+<circle cx="829" cy="357.4058679706601" r="5.5" fill="#00675a"/>
+<circle cx="883" cy="295.10757946210265" r="5.5" fill="#00675a"/>
+<circle cx="937" cy="268.81907090464546" r="5.5" fill="#00675a"/>
+<circle cx="991" cy="305.3765281173594" r="5.5" fill="#00675a"/>
+<circle cx="1045" cy="359.32273838630806" r="5.5" fill="#00675a"/>
+<circle cx="1099" cy="407.1075794621027" r="5.5" fill="#00675a"/>
+<line x1="38" y1="605" x2="1132" y2="605" stroke="#cbdce0" stroke-width="1.5" />
+<text x="38" y="632" font-size="17" font-weight="400" text-anchor="start" fill="#435f70">The plots use different outcomes. Repeated weeks and nested area thresholds share observations.</text>
+<text x="38" y="660" font-size="16" font-weight="400" text-anchor="start" fill="#435f70">From Gromova et al. (2025), Fig. 5A and C. P63a,e. Descriptive estimates. Cage allocation details unknown.</text>
+</g></svg>

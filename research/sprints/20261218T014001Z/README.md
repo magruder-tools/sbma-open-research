@@ -8,6 +8,7 @@
 
 | Question | Working conclusion | Evidence |
 |---|---|---|
+| Does a shift to larger fibers predict stronger grip? | Two compounds shift the plotted size distribution in SBMA mice. Their grip trajectories differ. Check cage allocation and treated muscle physiology. | [P63a,e,f](calcium/trial/) · [P63d](calcium/trial/display.md) |
 | Can fiber composition explain higher SLN and lower SERCA1? | Distinguish IIa from IIx. Changing the fast-fiber mix can reproduce the RNA directions. Protein magnitudes remain unresolved. | [P61k–n](calcium/) · [P61o–s](calcium/mixture.md) · [P62a–f](calcium/single/) · [Mouse findings](junction/) |
 | Which muscle responses look like EDA-A2? | Two studies share both control libraries. Compare treated cells directly and separate age at exposure from time since exposure. | [P60b, d](ligand/) |
 | How much could one mouse explain? | The large disease-associated nuclear shift persists when any one mouse is omitted. The size of the junctional shift is sensitive to one animal. | [P59d/g/h](aldehyde/uchl1/) |
