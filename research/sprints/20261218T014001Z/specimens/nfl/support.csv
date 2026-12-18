@@ -1,0 +1,7 @@
+render,color_limit,n_min,max_isolated_height,min_joined_height,allowed_height,mean_check,sd_check,above60_min,above100_3_min,above100_3_max
+publisher,15,8,22,44,34,176.42,153.29,8,3,5
+publisher,55,8,24,48,34,176.19,153.06,8,3,5
+publisher,95,8,26,49,34,175.74,153.06,8,3,5
+pmc,15,8,11,22,17,176.36,153.64,8,3,5
+pmc,55,8,12,24,17,175.91,153.18,8,3,5
+pmc,95,8,13,24,17,175.91,153.18,8,3,5
