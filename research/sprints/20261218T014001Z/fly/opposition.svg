@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 525" width="1000" height="525" role="img" aria-labelledby="title desc">
+<title id="title">A high percentage of reversed genes can arise under reassigned labels.</title>
+<desc id="desc">The median under permutation falls from 75 to 49 percent in heads and 82 to 48 percent in thorax on independent scoring libraries. Observed rates also fall, to 62 and 66 percent.</desc>
+<rect width="1000" height="525" fill="white"/>
+<text x="34" y="34" text-anchor="start" fill="#007566" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="700">H09     /     GSE352020     •     FLY RNA</text>
+<text x="34" y="80" text-anchor="start" fill="#162f40" font-family="DejaVu Sans,sans-serif" font-size="29" font-weight="700">How often does a gene change in the opposite direction?</text>
+<text x="34" y="113" text-anchor="start" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="17" font-weight="400">Select 200 differences in three Q112 and three Q20 libraries. Compare SUMO-site mutants with Q112.</text>
+<circle cx="41" cy="153" r="7" fill="#007566"/>
+<text x="60" y="159" text-anchor="start" fill="#007566" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">Observed</text>
+<circle cx="219" cy="153" r="7" fill="#536773"/>
+<text x="238" y="159" text-anchor="start" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">Median across 252 label assignments</text>
+<line x1="313.0" y1="188" x2="313.0" y2="419" stroke="#e1e9e9" stroke-width="1"/>
+<text x="313.0" y="443" text-anchor="middle" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">0%</text>
+<line x1="436.8" y1="188" x2="436.8" y2="419" stroke="#e1e9e9" stroke-width="1"/>
+<text x="436.8" y="443" text-anchor="middle" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">20%</text>
+<line x1="560.6" y1="188" x2="560.6" y2="419" stroke="#e1e9e9" stroke-width="1"/>
+<text x="560.6" y="443" text-anchor="middle" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">40%</text>
+<line x1="684.4000000000001" y1="188" x2="684.4000000000001" y2="419" stroke="#e1e9e9" stroke-width="1"/>
+<text x="684.4000000000001" y="443" text-anchor="middle" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">60%</text>
+<line x1="808.2" y1="188" x2="808.2" y2="419" stroke="#e1e9e9" stroke-width="1"/>
+<text x="808.2" y="443" text-anchor="middle" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">80%</text>
+<line x1="932.0" y1="188" x2="932.0" y2="419" stroke="#e1e9e9" stroke-width="1"/>
+<text x="932.0" y="443" text-anchor="middle" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">100%</text>
+<text x="34" y="223" text-anchor="start" fill="#162f40" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700">Head</text>
+<text x="139" y="223" text-anchor="start" fill="#162f40" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400">Same Q112</text>
+<line x1="780.1283500000002" y1="217" x2="809.0047000000001" y2="217" stroke="#9fbcba" stroke-width="4"/>
+<circle cx="780.1283500000002" cy="217" r="7" fill="#536773"/>
+<circle cx="809.0047000000001" cy="217" r="7" fill="#007566"/>
+<text x="766.1283500000002" y="222" text-anchor="end" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400">75.5%</text>
+<text x="823.0047000000001" y="222" text-anchor="start" fill="#007566" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">80.1%</text>
+<text x="139" y="276" text-anchor="start" fill="#162f40" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">Held-out Q112</text>
+<line x1="614.313725" y1="270" x2="695.2634499999999" y2="270" stroke="#9fbcba" stroke-width="4"/>
+<circle cx="614.313725" cy="270" r="7" fill="#536773"/>
+<circle cx="695.2634499999999" cy="270" r="7" fill="#007566"/>
+<text x="600.313725" y="275" text-anchor="end" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400">48.7%</text>
+<text x="709.2634499999999" y="275" text-anchor="start" fill="#007566" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">61.8%</text>
+<text x="34" y="341" text-anchor="start" fill="#162f40" font-family="DejaVu Sans,sans-serif" font-size="19" font-weight="700">Thorax</text>
+<text x="139" y="341" text-anchor="start" fill="#162f40" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400">Same Q112</text>
+<line x1="820.162175" y1="335" x2="877.4041999999997" y2="335" stroke="#9fbcba" stroke-width="4"/>
+<circle cx="820.162175" cy="335" r="7" fill="#536773"/>
+<circle cx="877.4041999999997" cy="335" r="7" fill="#007566"/>
+<text x="806.162175" y="340" text-anchor="end" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400">81.9%</text>
+<text x="891.4041999999997" y="340" text-anchor="start" fill="#007566" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">91.2%</text>
+<text x="139" y="394" text-anchor="start" fill="#162f40" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">Held-out Q112</text>
+<line x1="613.0447749999998" y1="388" x2="722.9637" y2="388" stroke="#9fbcba" stroke-width="4"/>
+<circle cx="613.0447749999998" cy="388" r="7" fill="#536773"/>
+<circle cx="722.9637" cy="388" r="7" fill="#007566"/>
+<text x="599.0447749999998" y="393" text-anchor="end" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="400">48.5%</text>
+<text x="736.9637" y="393" text-anchor="start" fill="#007566" font-family="DejaVu Sans,sans-serif" font-size="16" font-weight="700">66.2%</text>
+<line x1="34" y1="303" x2="965" y2="303" stroke="#e1e9e9" stroke-width="1"/>
+<text x="34" y="481" text-anchor="start" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">Average over 100 overlapping splits in each tissue. Five libraries per genotype. Reassignment assumes exchangeability.</text>
+<text x="34" y="505" text-anchor="start" fill="#536773" font-family="DejaVu Sans,sans-serif" font-size="15" font-weight="400">A change of sign alone does not measure distance to Q20, improved strength or longer survival.</text>
+</svg>
