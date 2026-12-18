@@ -1,0 +1,22 @@
+Sulkava Fig 1, finite intervals 43
+Tolerance 0.5  AR G  printed B 13709  implied range 35320.391 to 35363.856
+Tolerance 0.5  RFC1 I  printed B 993  implied range 911.388 to 915.602
+Pass necessary condition 41
+Tolerance 1.0  AR G  printed B 13709  implied range 35298.689 to 35385.619
+Tolerance 1.0  RFC1 I  printed B 993  implied range 909.288 to 917.716
+Pass necessary condition 41
+Point and conventional Wilson reciprocal lower/upper, z = 1.96
+Tang family units  8784.000 (1551.252 to 49761.363)
+Gardiner conditional example  6236.000 (1101.479 to 35326.739)
+Ibanez AR  2560.769 (1496.841 to 4381.424)
+   Printed method reciprocals 1496.725 to 8858.183
+Pounraja AR  2524.975 (2026.302 to 3146.432)
+Ibanez RFC1  712.271 (537.405 to 944.142)
+   Printed method reciprocals 537.358 to 1056.007
+Ibanez ATN1  82169.000 (14505.173 to 465493.257)
+   Printed method returns a nonpositive probability -0.0000446025
+STRchive XY_AR inverse check, standard 95% Wilson interval
+Integer matches for 1 <= n <= 100000 [(5, 10491)]
+Older script percentage and published S7 percentage
+100K GP   0.012930756  0.019397388
+TOPMed    0.055530875  0.056104129
