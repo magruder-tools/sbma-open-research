@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="870" viewBox="0 0 1060 870" role="img" aria-labelledby="title desc">
+<title id="title">Atp2a1 exon 22 skipping in three independent mouse muscle series</title>
+<desc id="desc">High at four days of age, low in adult controls, increasing after nerve injury, and lower with two HDAC interventions after injury.</desc>
+<rect width="1060" height="870" fill="white"/>
+<text x="35" y="42" fill="#153147" font-size="29" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">A developmental splice form returns after nerve injury</text>
+<text x="36" y="74" fill="#476074" font-size="19" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Atp2a1 exon 22 skipping in mouse gastrocnemius  •  Percent shown on a log scale</text>
+<text x="300" y="111" fill="#476074" font-size="15" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0.01%</text>
+<line x1="300.0" y1="162.0" x2="300.0" y2="351.0" stroke="#d3dce3" stroke-width="1"/>
+<line x1="300.0" y1="421.0" x2="300.0" y2="611.0" stroke="#d3dce3" stroke-width="1"/>
+<line x1="300.0" y1="675.0" x2="300.0" y2="782.0" stroke="#d3dce3" stroke-width="1"/>
+<text x="438" y="111" fill="#476074" font-size="15" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0.1%</text>
+<line x1="438.0" y1="162.0" x2="438.0" y2="351.0" stroke="#d3dce3" stroke-width="1"/>
+<line x1="438.0" y1="421.0" x2="438.0" y2="611.0" stroke="#d3dce3" stroke-width="1"/>
+<line x1="438.0" y1="675.0" x2="438.0" y2="782.0" stroke="#d3dce3" stroke-width="1"/>
+<text x="576" y="111" fill="#476074" font-size="15" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">1%</text>
+<line x1="576.0" y1="162.0" x2="576.0" y2="351.0" stroke="#d3dce3" stroke-width="1"/>
+<line x1="576.0" y1="421.0" x2="576.0" y2="611.0" stroke="#d3dce3" stroke-width="1"/>
+<line x1="576.0" y1="675.0" x2="576.0" y2="782.0" stroke="#d3dce3" stroke-width="1"/>
+<text x="714" y="111" fill="#476074" font-size="15" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">10%</text>
+<line x1="714.0" y1="162.0" x2="714.0" y2="351.0" stroke="#d3dce3" stroke-width="1"/>
+<line x1="714.0" y1="421.0" x2="714.0" y2="611.0" stroke="#d3dce3" stroke-width="1"/>
+<line x1="714.0" y1="675.0" x2="714.0" y2="782.0" stroke="#d3dce3" stroke-width="1"/>
+<text x="852" y="111" fill="#476074" font-size="15" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">100%</text>
+<line x1="852.0" y1="162.0" x2="852.0" y2="351.0" stroke="#d3dce3" stroke-width="1"/>
+<line x1="852.0" y1="421.0" x2="852.0" y2="611.0" stroke="#d3dce3" stroke-width="1"/>
+<line x1="852.0" y1="675.0" x2="852.0" y2="782.0" stroke="#d3dce3" stroke-width="1"/>
+<text x="36" y="147" fill="#006c65" font-size="19" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Age</text>
+<text x="95" y="147" fill="#476074" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Long reads, pooled within age, four libraries per group</text>
+<text x="1012" y="147" fill="#006c65" font-size="16" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">Skip  %</text>
+<text x="36" y="181" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">4 days</text>
+<circle cx="839.8" cy="176" r="6" fill="#006c65"/>
+<text x="1012" y="181" fill="#006c65" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">81.57</text>
+<text x="36" y="208" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">10 days</text>
+<circle cx="761.1" cy="203" r="6" fill="#006c65"/>
+<text x="1012" y="208" fill="#006c65" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">21.93</text>
+<text x="36" y="235" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">14 days</text>
+<circle cx="663.5" cy="230" r="6" fill="#006c65"/>
+<text x="1012" y="235" fill="#006c65" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">4.31</text>
+<text x="36" y="262" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">25 days</text>
+<circle cx="500.6" cy="257" r="6" fill="#006c65"/>
+<text x="1012" y="262" fill="#006c65" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.284</text>
+<text x="36" y="289" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">36 days</text>
+<circle cx="473.1" cy="284" r="6" fill="#006c65"/>
+<text x="1012" y="289" fill="#006c65" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.180</text>
+<text x="36" y="316" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">2 months</text>
+<circle cx="444.4" cy="311" r="6" fill="#006c65"/>
+<text x="1012" y="316" fill="#006c65" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.111</text>
+<text x="36" y="343" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">18–20 months</text>
+<circle cx="432.8" cy="338" r="6" fill="#006c65"/>
+<text x="1012" y="343" fill="#006c65" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.092</text>
+<line x1="36.0" y1="365.0" x2="1020.0" y2="365.0" stroke="#d3dce3" stroke-width="1"/>
+<text x="36" y="399" fill="#153147" font-size="19" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Time after surgery</text>
+<text x="258" y="399" fill="#476074" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Short reads, four pairs per day</text>
+<circle cx="570.0" cy="393" r="6" fill="#153147"/>
+<text x="587" y="399" fill="#153147" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Other leg</text>
+<circle cx="701.0" cy="393" r="6" fill="#ac4728"/>
+<text x="717" y="399" fill="#ac4728" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Denervated</text>
+<text x="36" y="440" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Day 0</text>
+<line x1="424.9" y1="433.0" x2="401.8" y2="437.0" stroke="#a6bac8" stroke-width="3"/>
+<circle cx="424.9" cy="433" r="5" fill="#153147"/>
+<circle cx="401.8" cy="437" r="5" fill="#ac4728"/>
+<text x="940" y="440" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.080</text>
+<text x="1012" y="440" fill="#ac4728" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.055</text>
+<text x="36" y="467" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Day 1</text>
+<line x1="444.5" y1="460.0" x2="447.9" y2="464.0" stroke="#a6bac8" stroke-width="3"/>
+<circle cx="444.5" cy="460" r="5" fill="#153147"/>
+<circle cx="447.9" cy="464" r="5" fill="#ac4728"/>
+<text x="940" y="467" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.111</text>
+<text x="1012" y="467" fill="#ac4728" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.118</text>
+<text x="36" y="494" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Day 3</text>
+<line x1="412.1" y1="487.0" x2="535.6" y2="491.0" stroke="#a6bac8" stroke-width="3"/>
+<circle cx="412.1" cy="487" r="5" fill="#153147"/>
+<circle cx="535.6" cy="491" r="5" fill="#ac4728"/>
+<text x="940" y="494" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.065</text>
+<text x="1012" y="494" fill="#ac4728" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.510</text>
+<text x="36" y="521" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Day 7</text>
+<line x1="398.9" y1="514.0" x2="592.5" y2="518.0" stroke="#a6bac8" stroke-width="3"/>
+<circle cx="398.9" cy="514" r="5" fill="#153147"/>
+<circle cx="592.5" cy="518" r="5" fill="#ac4728"/>
+<text x="940" y="521" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.052</text>
+<text x="1012" y="521" fill="#ac4728" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">1.32</text>
+<text x="36" y="548" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Day 14</text>
+<line x1="426.5" y1="541.0" x2="631.9" y2="545.0" stroke="#a6bac8" stroke-width="3"/>
+<circle cx="426.5" cy="541" r="5" fill="#153147"/>
+<circle cx="631.9" cy="545" r="5" fill="#ac4728"/>
+<text x="940" y="548" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.083</text>
+<text x="1012" y="548" fill="#ac4728" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">2.54</text>
+<text x="36" y="575" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Day 30</text>
+<line x1="419.8" y1="568.0" x2="621.1" y2="572.0" stroke="#a6bac8" stroke-width="3"/>
+<circle cx="419.8" cy="568" r="5" fill="#153147"/>
+<circle cx="621.1" cy="572" r="5" fill="#ac4728"/>
+<text x="940" y="575" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.074</text>
+<text x="1012" y="575" fill="#ac4728" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">2.12</text>
+<text x="36" y="602" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Day 90</text>
+<line x1="372.9" y1="595.0" x2="706.6" y2="599.0" stroke="#a6bac8" stroke-width="3"/>
+<circle cx="372.9" cy="595" r="5" fill="#153147"/>
+<circle cx="706.6" cy="599" r="5" fill="#ac4728"/>
+<text x="940" y="602" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.034</text>
+<text x="1012" y="602" fill="#ac4728" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">8.84</text>
+<line x1="36.0" y1="623.0" x2="1020.0" y2="623.0" stroke="#d3dce3" stroke-width="1"/>
+<text x="36" y="656" fill="#153147" font-size="19" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Two weeks after surgery</text>
+<text x="324" y="656" fill="#476074" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Separate study, short reads, means of 7–10 libraries</text>
+<text x="36" y="696" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Intact, vehicle</text>
+<circle cx="400.9" cy="691" r="6" fill="#153147"/>
+<text x="1012" y="696" fill="#153147" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.054</text>
+<text x="36" y="723" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Cut, vehicle</text>
+<circle cx="579.3" cy="718" r="6" fill="#ac4728"/>
+<text x="1012" y="723" fill="#ac4728" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">1.06</text>
+<text x="36" y="750" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Cut, NVS-HD1</text>
+<circle cx="540.6" cy="745" r="6" fill="#006c65"/>
+<text x="1012" y="750" fill="#006c65" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.554</text>
+<text x="36" y="777" fill="#153147" font-size="17" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Cut, Hdac4 knockout</text>
+<circle cx="504.0" cy="772" r="6" fill="#006c65"/>
+<text x="1012" y="777" fill="#006c65" font-size="17" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="end">0.301</text>
+<line x1="36.0" y1="800.0" x2="1020.0" y2="800.0" stroke="#d3dce3" stroke-width="1"/>
+<text x="36" y="829" fill="#476074" font-size="16" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Compare within each study. Denominators differ between protocols. RNA does not establish protein abundance.</text>
+<text x="36" y="853" fill="#476074" font-size="15" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">P65b,c,f    •    GEO / ENCODE mouse atlas, SRP196460 and SRP219834    •    Preliminary</text>
+</svg>

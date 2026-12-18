@@ -334,6 +334,8 @@
 
 - [Test a proposed explanation for the Pln RNA discrepancy](calcium/controls/site.md) · P65e, assay position and coverage.
 
+- [A developmental splice form returns after nerve injury](calcium/splice/README.md) · P65b,c,f. Mouse calibration, contradiction at the protein level and two HDAC interventions.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

@@ -1,4 +1,4 @@
-"""P60i and P63q. Select mouse Eda/Uchl1 candidates from public Sequel II CCS runs.
+"""P60i and P63q. Select mouse Eda/Uchl1 candidates from public Sequel II runs.
 A temporary derived cache of candidate mouse reads is local only. Do not distribute it.
 """
 from pathlib import Path
@@ -113,10 +113,14 @@ def pull(d,exp,a,fetch,prior=None):
         handle=buffer(url,int(row['fastq_bytes']),row['fastq_md5'],prior)
     n=b=0
     sub=defaultdict(list)
+    headers=Counter()
     with handle,gzip.open(handle,'rt',encoding='ascii') as f:
         for tag in f:
             n+=1
-            assert tag.split()[0]=='@'+run+'.'+str(n) and '/ccs/' in tag
+            assert tag.split()[0]=='@'+run+'.'+str(n)
+            if '/ccs/' in tag:headers['ccs']+=1
+            elif tag.strip().endswith(' '+str(n)+'/1'):headers['number']+=1
+            else:headers['other']+=1
             s=f.readline().strip().upper()
             assert f.readline().startswith('+')
             q=f.readline().strip()
@@ -128,7 +132,7 @@ def pull(d,exp,a,fetch,prior=None):
                 if hits>=10:sub[g].append((n,o,hits,s if o=='+' else rc(s)))
             if n%250000==0:print(n,'records',flush=True)
     assert (n,b)==(int(row['read_count']),int(row['base_count']))
-    print(run,n,b,{k:len(v) for k,v in sub.items()},flush=True)
+    print(run,n,b,headers,{k:len(v) for k,v in sub.items()},flush=True)
     with gzip.open(d/(run+'.candidates.json.gz'),'wt') as h:json.dump(sub,h)
 
 
