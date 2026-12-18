@@ -1,7 +1,7 @@
 # Three ways a transcript count can mislead
 
 **P60i, P63q, P65a · 18 December 2026, 20:04–20:30 UTC · AI-assisted, exploratory mouse analysis**  
-[Technical premise](README.md) · [Exon coverage](position.md) · [Files and accession map](atlas_sources.csv)
+[Technical premise](README.md) · [Exon coverage](position.md) · [Files and accession map](atlas_sources.csv) · [20:51 correction from two raw files](raw.md)
 
 A count can omit the start of a large gene, replace a tiny coding exon or cover only untranslated sequence. For three muscle candidates in SBMA research, **check which bases were counted before choosing an assay or a mechanism**.
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="690" viewBox="0 0 1050 690" role="img" aria-labelledby="t d">
+<title id="t">How two RNA structures disappear during alignment</title>
+<desc id="d">A long first gap splits Eda records. A tiny coding exon is missed in Uchl1. Direct sequence checks are necessary in both cases.</desc>
+<rect width="1050" height="690" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#123149">
+<text x="38" y="49" font-size="29" font-weight="bold">Two ways a muscle RNA alignment can mislead</text>
+<text x="38" y="80" font-size="18" fill="#4d6476">Two neonatal mouse libraries   •   Same records aligned twice   •   Schematics are not to scale</text>
+<path d="M38 101H1012 M38 365H1012 M38 616H1012" stroke="#c1d1db" stroke-width="1.5"/>
+<text x="38" y="137" font-size="23" font-weight="bold">Eda</text>
+<text x="116" y="137" font-size="20">The first intron spans 333,817 bases.</text>
+<g font-size="17">
+<text x="38" y="201">Default gap limit</text>
+<text x="38" y="271">500 kb allowed</text>
+<text x="297" y="174">Start</text><text x="695" y="174">A2 sites</text>
+<g fill="#14384e">
+<path d="M290 184h76v21h-76z M535 184h42v21h-42z M615 184h51v21h-51z M796 184h95v21h-95z"/>
+<path d="M290 254h76v21h-76z M535 254h42v21h-42z M615 254h51v21h-51z M796 254h95v21h-95z"/>
+</g>
+<path d="M706 184h53v21h-53z M706 254h53v21h-53z" fill="#037c70"/>
+<path d="M577 194.5H615 M666 194.5H706 M759 194.5H796 M366 264.5H535 M577 264.5H615 M666 264.5H706 M759 264.5H796" stroke="#526d7e" stroke-width="3"/>
+<path d="M366 194.5H410 M490 194.5H535" stroke="#b44828" stroke-width="2.5" stroke-dasharray="5 5"/>
+<text x="450" y="201" text-anchor="middle" fill="#a03c23">split</text>
+<text x="1007" y="201" font-size="20" text-anchor="end" fill="#a03c23" font-weight="bold">0 / 6</text>
+<text x="1007" y="271" font-size="20" text-anchor="end" fill="#006c65" font-weight="bold">6 / 6</text>
+<text x="1007" y="174" text-anchor="end">Joined</text>
+<text x="38" y="317">Six records match the 1,170-base A2 coding sequence within three edits. One matches exactly.</text>
+<text x="38" y="343" fill="#4d6476">Both tested aligner versions joined the first splice and both A2 sites only with the longer span.</text>
+</g>
+<text x="38" y="402" font-size="23" font-weight="bold">Uchl1</text>
+<text x="136" y="402" font-size="20">The second exon spans just 12 bases.</text>
+<g font-size="17">
+<text x="38" y="470">Default alignment</text>
+<text x="38" y="535">With known junctions</text>
+<path fill="#14384e" d="M290 453h118v21h-118z M708 453h108v21h-108z M290 518h118v21h-118z M708 518h108v21h-108z"/>
+<path fill="#b44828" d="M408 453h39v21h-39z"/>
+<path fill="#037c70" d="M536 518h53v21h-53z"/>
+<path d="M447 463.5H708 M408 528.5H536 M589 528.5H708" stroke="#526d7e" stroke-width="3"/>
+<text x="427" y="442" fill="#a03c23" text-anchor="middle">9 added</text>
+<text x="562" y="506" text-anchor="middle" fill="#006c65">12 retained</text>
+<text x="1007" y="442" text-anchor="end">Usual exon</text>
+<text x="1007" y="470" font-size="20" text-anchor="end" fill="#a03c23" font-weight="bold">0 / 25</text>
+<text x="1007" y="535" font-size="20" text-anchor="end" fill="#006c65" font-weight="bold">23 / 25</text>
+<text x="38" y="577">Even a perfect standard transcript was misaligned. Direct base comparisons favor the usual path in 23.</text>
+<text x="38" y="600" fill="#4d6476">Guidance helps here. Too strong a preference also forces the wrong call in two artificial controls.</text>
+<text x="38" y="651" font-size="16" fill="#4d6476">P60i,j and P63q,r    •    GSE219948    •    Targeted minimap2 alignment, version 2.27    •    Preliminary</text>
+</g></g></svg>

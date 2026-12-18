@@ -336,6 +336,8 @@
 
 - [A developmental splice form returns after nerve injury](calcium/splice/README.md) · P65b,c,f. Mouse calibration, contradiction at the protein level and two HDAC interventions.
 
+- [An intact EDA-A2 coding path and a missing Uchl1 microexon](ligand/segments/raw.md) · P60i,j and P63q,r. Two raw files, two aligner versions, positive and negative controls.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

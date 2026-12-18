@@ -8,6 +8,7 @@
 
 | Question | Working conclusion | Evidence |
 |---|---|---|
+| Do the muscle transcripts encode what their labels imply? | An exact EDA-A2 coding sequence appears in neonatal mouse muscle despite missing starts in the models. A small Uchl1 exon disappears during alignment. | [P60i,j and P63q,r](ligand/segments/raw.md) · [P65 splice controls](calcium/splice/) |
 | Does a shift to larger fibers predict stronger grip? | Two compounds shift the plotted size distribution in SBMA mice. Their grip trajectories differ. Check cage allocation and treated muscle physiology. | [P63a,e,f](calcium/trial/) · [P63d](calcium/trial/display.md) |
 | Can fiber composition explain higher SLN and lower SERCA1? | Distinguish IIa from IIx. Changing the fast-fiber mix can reproduce the RNA directions. Protein magnitudes remain unresolved. | [P61k–n](calcium/) · [P61o–s](calcium/mixture.md) · [P62a–f](calcium/single/) · [Mouse findings](junction/) |
 | Which muscle responses look like EDA-A2? | Two studies share both control libraries. Compare treated cells directly and separate age at exposure from time since exposure. | [P60b, d](ligand/) |
