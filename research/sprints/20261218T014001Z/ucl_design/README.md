@@ -12,7 +12,7 @@ AI-assisted preliminary analysis of published aggregate statistics. Times are UT
 
 ## P30–P31 · A common coefficient grid
 
-**Forecast 03:03:12, first result 03:03:15, wider test 03:04:09–03:04:45.** For each UCL row invert the two-sided Student t tail from the published t and raw P. At 56 degrees of freedom, the largest absolute P discrepancy among the 119 rows is 2.02×10⁻¹³. At 55 and 57 the smallest discrepancy is over 10⁻⁷. An ordinary unadjusted difference of means on a four-decimal input grid fails across 8–19 controls and 32–55 case records. This contrasts with the [NIH result](../case_control/README.md).
+**Forecast 03:03:12, first result 03:03:15, wider test 03:04:09–03:04:45.** For each UCL row invert the two-sided Student t tail from the published t and raw P. At 56 degrees of freedom, the largest absolute P discrepancy among the 119 rows is 2.02×10⁻¹³. At 55 and 57 the smallest discrepancy is over 10⁻⁷. An ordinary unadjusted difference of means on a four-decimal input grid fails across 8–19 controls and 32–55 case records. This contrasts with the [NIH result](../protein-age/README.md).
 
 If a fixed-effects design and the scaled outcome are integers, Cramer's rule gives a shared denominator for the fitted coefficients. Start with log₂ measurements scaled by 10,000, as suggested by the NIH calculation. No common denominator through ten million fit the strict screen. Widening the search through **one billion**, only two integers M placed every one of the 20 smallest absolute UCL coefficients within 0.1 of an integer after multiplying by 10,000 M. They were
 

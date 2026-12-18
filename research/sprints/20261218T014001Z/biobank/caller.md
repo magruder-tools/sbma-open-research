@@ -24,7 +24,7 @@ Let r be read length, L the repeat tract length in bases, b = 2F + L for flank l
     integral from 2r to L of (x−r)f(x) dx + (L−r)[G(b)−G(L)]
       = (μ−r)[G(L)−G(2r)] − σ²[f(L)−f(2r)] + (L−r)[G(b)−G(L)].
 
-The common divisor is [G(b)−G(2r)](b−2r). The coefficient follows directly from f′(x) = −(x−μ)f(x)/σ². For ordinary integer SDs above two, the implementation exceeds the formula wherever f(L) > f(2r). With μ = 200 and r = 75 this holds at 150 < L < 250, then reverses. The operator has **zero direct effect through 50 triplets**, including 38. It can still change which candidate wins when an estimate above 50 competes with one below it.
+The common divisor is `[G(b)−G(2r)] × (b−2r)`. The coefficient follows directly from f′(x) = −(x−μ)f(x)/σ². For ordinary integer SDs above two, the implementation exceeds the formula wherever f(L) > f(2r). With μ = 200 and r = 75 this holds at 150 < L < 250, then reverses. The operator has **zero direct effect through 50 triplets**, including 38. It can still change which candidate wins when an estimate above 50 competes with one below it.
 
 ### Sizes of the differences
 
