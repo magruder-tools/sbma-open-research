@@ -2,6 +2,10 @@
 
 **Preliminary, AI-assisted public-data reanalysis · 18 December 2026 UTC.** No clinical or treatment inference. [Forecasts](forecasts.md) · [Methods and replay](METHODS.md) · [Input URLs and hashes](data.csv) · [Aggregate results](results/)
 
+## M06 · Which way does the reported treatment contrast point?
+
+[Two mouse muscle papers compared](M06.md) show that 429 of 435 genes in both lists changed in the same direction under nominal treatment and in an 8-week disease comparison. The concern persists with genes selected in separate studies, even after leaving out the questionable WT group. Shared muscle pathology, sample differences and batch effects remain plausible. [Methods and replay](M06-methods.md)
+
 ## M05 · Check the RNA sample map before reusing the 674-gene list
 
 [M05b and M05a](M05.md) examine a large discrepancy between nominal WT quadriceps and other muscle samples, opposite assay directions under treatment, nine rescue classifications and a separate archive label conflict. [Methods](M05-methods.md)

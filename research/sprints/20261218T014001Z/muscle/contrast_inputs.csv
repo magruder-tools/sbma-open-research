@@ -1,0 +1,6 @@
+key,filename,sha256,bytes,url,role
+GSE221480,GSE221480.txt,1e133736cabc08a47bcc62a11afddb44b54aac430c9a3e9d98b9421b0f1952c0,31623,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221480&targ=gsm&form=text&view=quick,transfer
+salmon,GSE221480_RAW.tar,91b67283b95878c952d87f3d5e076c49055f6f4249faa5d24b304a152ec744a5,31344640,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE221nnn/GSE221480/suppl/GSE221480_RAW.tar,transfer
+vm25,wgEncodeGencodeAttrsVM25.txt.gz,98bb1d3919ef513001dd30ce295855117b57f4081b82926f95bc327207dfc762,3349747,https://hgdownload.soe.ucsc.edu/goldenPath/mm10/database/wgEncodeGencodeAttrsVM25.txt.gz,transfer
+march,March_data1.xlsx,86919fdb7992f24348628989ec1ebf6f51e33e055c0e05f300a7970380343bf2,246950,https://pmc-oa-opendata.s3.amazonaws.com/PMC9902403.1/41467_2023_36185_MOESM4_ESM.xlsx,transfer
+ena_march,ena_raw914643.tsv,cb16bd9ba4da33e927fcab3faf83e190801ed736ba87c27bb6db5eeb4dce16a1,7478,"https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA914643&result=read_run&fields=run_accession,experiment_accession,sample_accession,sample_title,experiment_title,library_name,library_strategy,library_source,library_selection,library_layout,instrument_model,read_count,base_count,fastq_ftp,fastq_md5,fastq_bytes,sra_ftp,submitted_ftp&format=tsv",transfer

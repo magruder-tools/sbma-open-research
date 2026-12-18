@@ -1,0 +1,7 @@
+model,sign,n_eligible,n_omission_robust
+both,1,11072,7919
+both,-1,11072,612
+ar45,1,11223,9224
+ar45,-1,11223,1012
+bmp,1,11351,8420
+bmp,-1,11351,836

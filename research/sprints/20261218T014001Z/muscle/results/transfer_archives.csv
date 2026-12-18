@@ -1,0 +1,3 @@
+source,runs,run_min,run_max,min_bases_per_pair,max_bases_per_pair
+ena_march,15,66655700,86484089,202,202
+ena_raw,12,46414627,52685618,302,302

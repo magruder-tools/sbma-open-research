@@ -1,0 +1,5 @@
+month,unit,mode,n_disease,n_WT,as_labeled,panel_genes,common,spearman,sign_agreement,rmse,median_abs_error,n_allocations,better_fit,best_n_disease,best_rmse,runnerup_rmse,best_rho,best_sign
+1,count,aggregate,4,4,True,492,492,0.99983878,1,0.69075406,0.014936193,70,0,4,0.69075406,1.1456138,0.99983878,1
+1,TPM,aggregate,4,4,True,492,233,0.96823332,1,0.53110059,0.53325381,70,0,4,0.53110059,0.87751033,0.96823332,1
+2,count,aggregate,3,4,True,1155,1155,0.9999691,1,0.095233016,0.014978198,70,0,3,0.095233016,0.72914914,0.9999691,1
+2,TPM,aggregate,3,4,True,1155,571,0.99180537,0.99649737,0.75507424,0.72513982,70,0,3,0.75507424,1.0173403,0.99180537,0.99649737

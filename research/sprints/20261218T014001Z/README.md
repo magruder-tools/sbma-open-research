@@ -54,6 +54,8 @@
 
 - [A subgroup inference withdrawn](bulbar/nesting.md) · W09 · The filtered and inclusive placebo summaries fail a joint score check. [Oral residue](bulbar/oral.md) · W07c · The timing of this measurement still matters.
 
+- [A comparison that omits the disputed control](muscle/M06.md) · M06 · The nominal treatment effect points in the eight-week disease direction in 302 of 303 overlapping genes labeled rescued. [Two-workbook figure](muscle/results/workbook_direction.svg)
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

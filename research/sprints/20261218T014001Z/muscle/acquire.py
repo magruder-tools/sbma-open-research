@@ -7,7 +7,7 @@ import csv,sys,shutil,time
 root=Path(__file__).resolve().parent
 def manifest():
  records=[]
- for fn in ('data.csv','age_inputs.csv'):
+ for fn in ('data.csv','age_inputs.csv','contrast_inputs.csv'):
   if (root/fn).exists():
    with (root/fn).open() as f:records.extend(csv.DictReader(f))
  return records

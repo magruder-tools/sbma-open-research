@@ -1,0 +1,38 @@
+# Methods for comparing the reported RNA directions
+
+**M06 · Preliminary AI-assisted public-data reanalysis.** [Interpretation](M06.md) · [Timeline and hypotheses](forecasts.md) · [Input manifest](data.csv) · [Additional inputs](contrast_inputs.csv)
+
+## Reproduce the result
+
+Use Python 3.12 with assertions enabled and [the package versions](requirements.txt). Run in this directory. Place downloads and regenerated tables in separate directories. These commands check the short two-workbook result.
+
+    python acquire.py ../cache amirdata march
+    python workbooks.py ../cache ../fresh
+
+The [workbook check](workbooks.py) uses openpyxl through pandas and checks all compared values against the XML stored in the zip archives. It compares unaltered Ensembl gene IDs. The secondary exact-symbol filter also requires identical gene names. An all-genes analysis in a separate table maps by unique gene symbol. The short check uses a saved [gene panel](results/transfer_features.csv) for a secondary analysis. It never requires the panel to compute the workbook intersection. The principal count can also be reproduced directly.
+
+    import pandas as pd
+    x = pd.read_excel("../cache/March_data1.xlsx", sheet_name="DEGs 2M").set_index("ensembl")
+    y = pd.read_excel("../cache/amirdata.xlsx", sheet_name=2).set_index("ensembl_gene_id")
+    shared = x.index.intersection(y.index)
+    print(len(shared), (x.loc[shared, "log2FoldChange"] * y.loc[shared, "log2FoldChange"] > 0).sum())
+
+The [full replay](replay_transfer.py) verifies approximately 90 MB of source files including the mouse expression matrices, regenerates 14 outputs including the plot and the M05b mixture check, and compares their bytes. Version or platform differences may cause rounding differences. [Changing source records](acquire.py) require review before use.
+
+    python replay_transfer.py ../cache
+
+## Group counts and assay checks
+
+* **02:50 UTC.** [Marchioretti et al., Fig. 2a](https://doi.org/10.1038/s41467-023-36185-w) and [GSE221480](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE221480) overall design describe 3 WT and 4 AR100Q at two months. GEO titles, sample genotypes and quantification names instead give **4 WT and 3 AR100Q**. Both sources give 4 of each at one month. The 8-week allocations follow the sample-level fields. Files at 8 weeks include `sal` in their names. We use the reported genotype contrast without assigning an exposure from the filenames.
+* [March reconstruction](march.py) sums Salmon NumReads using a unique transcript-to-gene map from UCSC GENCODE VM25. All 140,992 transcript IDs map. Count retention is 100%, Salmon assigned 88.6–93.9% of fragments. Compute median ratios over positive counts, then log2 ratios of normalized group means with offset 0.5. This approximates the published estimate. It does not refit DESeq2 with tximport lengths. At eight weeks the sample-level mapping fits **all 1,155 signs** in `DEGs 2M`, Spearman 0.99997, root mean square error 0.095 log2 versus 0.729 for the next best of all 70 possible assignments of either size. All 492 signs match at four weeks, with a larger root mean square error of 0.691 and median absolute error of 0.015. We checked the assignment against the same reported changes, so this is an internal check. [All allocations summarized](results/march_assignment.csv) · [Read QC](results/march_qc.csv)
+* The [11 muscle genes](results/march_markers.csv) accounted for 105,837 versus 180,664 CPM at four weeks and 57,525 versus 189,168 at eight weeks, AR100Q versus WT. Xist was below 0.13 CPM throughout, with abundant Y-linked genes. The differing muscle proportions are important. A decrease in highly abundant RNAs can mechanically increase other genes' relative abundances. The [GSE193539 assignment](M05-methods.md) was checked against all three reported contrasts before this analysis. The new treatment score uses only count columns ending S30–32 and S34–38.
+* [ENA PRJNA914643](https://www.ebi.ac.uk/ena/browser/view/PRJNA914643) and [PRJNA796563](https://www.ebi.ac.uk/ena/browser/view/PRJNA796563) have disjoint run, experiment and sample identifiers and disjoint FASTQ MD5 values. The former has 202 bases per pair and 66.7–86.5 million pairs per run, the latter 302 and 46.4–52.7 million. These are distinct sequence files. The team overlaps across papers. Different protocols, technologies, ages and unknown common animal sources limit interpretation. [Archive summary](results/transfer_archives.csv) · [Verification](stress_transfer.py). Article relations and Crossref/Europe PMC records for PMID 36746942 were checked on 18 December 2026 UTC. We found a preprint record and no linked correction resolving arm sizes. Unlinked updates remain possible.
+* Two-month filename suffixes include three numerical prefixes that could mark blocks. Their biological meaning is unknown. Two contain both groups. Within those two the score changes are +3.81 and +4.40. Equally weighting the two, the absolute randomization P under this hypothetical block structure is 1/9. [Sensitivity](results/block_check.csv)
+
+## Disease-pattern score
+
+[Training](transfer_train.py) uses only the nominal AR100Q GFP and untreated WT comparisons in [GSE166655](https://doi.org/10.1126/sciadv.abi6896) (3 vs 3) and [GSE185977](https://doi.org/10.1007/s00401-022-02428-1) (2 vs 2). The vector, disease, tissue, preparation and laboratory effects can be confounded. The second study has [a tissue-label conflict](M05.md#m05a--conflicting-treatment-and-muscle-labels). The estimates use unique autosomal protein-coding symbols, verified gene IDs and median ≥1 CPM per study. Exclusions are recorded in [the forecast](forecasts.md). M05 markers and prespecified families are omitted from selection. The panel uses the lower signed mean difference after all single-library omissions in both training sets. Within each direction choose the 50 largest positive margins, plus alternatives at 20 and 100. **Of 11,072 eligible genes, 7,919 passed the positive margin and only 612 the negative margin.** This asymmetry makes raw fractions increasing particularly susceptible to composition. [Selection counts](results/transfer_selection.csv)
+
+[Application](transfer.py) uses log2(CPM + 0.5), testing other sizes and median ratios separately. For each sample subtract the mean of the down panel from that of the up panel. Compare mean scores between groups. Coverage must reach 80% in each direction. Repeat after excluding the 674 list only as a sensitivity. Use the arithmetic mean of the two original disease log changes as the reference for Spearman correlation over eligible common genes. In each training study's treatment check only the other study trains the panel. In diaphragm, group regional aliquots by animal before analysis. [Source-specific details](METHODS.md)
+
+The three primary P values use every allocation of the same group sizes and the absolute difference in group means, counting ties. Holm adjustment applies only to these three predeclared score tests. This exploratory work followed the M05 anomaly. No claim of confirmatory testing or error control across the research program is intended. Smaller numbers of independent animals, shared batches or imbalance could weaken the results further. The two-sided Welch intervals do not include training or provenance uncertainty. See [all 152 combinations of comparisons and sensitivities](results/transfer_effects.csv), including eight with inadequate coverage. A [second implementation](stress_transfer.py) using Python standard-library arithmetic on the original count columns checks the central score, sign agreement and exact P. The 8-week-only and trimming sensitivities were added after the primary results.
