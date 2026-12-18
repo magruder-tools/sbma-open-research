@@ -1,0 +1,8 @@
+result,r,p,ci_lower,ci_upper,compatible_n_p,compatible_n_p_and_CI,two_sided_t_p_at_n24
+control_age_raw,0.0816,0.680,-0.311,0.451,28,28,0.7046512
+control_age_creatinine,0.125,0.526,-0.2708,0.4849,28,28,0.5605855
+ALS_age_raw,-0.0322,0.757,-0.238,0.176,95,95,0.8812662
+ALS_age_creatinine,0.165,0.107,-0.0417,0.358,96|97,97,0.4410131
+ALS_progression_raw,0.269,0.0114,0.0564,0.458,88,88,0.2037074
+ALS_progression_creatinine,0.383,0.0002,0.182,0.554,87|88|89|90|91|92|93,87,0.0647028
+ALS_progression_osmolality,0.295,0.006,0.082,0.482,84|85|86|87,86,0.1616867

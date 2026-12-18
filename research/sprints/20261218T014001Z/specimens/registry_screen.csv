@@ -1,0 +1,35 @@
+nct,source,search,registry_update,status,study_total,enrollment_label,urine_string_modules_excl_contacts_refs,assessment
+NCT00004771,https://clinicaltrials.gov/study/NCT00004771,all_and_condition,2005-06-24,COMPLETED,40,,,SBMA and other motor neuron disease. No urine signal in registry protocol.
+NCT00011895,https://clinicaltrials.gov/study/NCT00011895,all,2005-06-24,UNKNOWN,400,,,Unrelated HIV trial. Excluded.
+NCT00303446,https://clinicaltrials.gov/study/NCT00303446,all_and_condition,2011-01-27,COMPLETED,57,ACTUAL,descriptionModule,NIH SBMA trial. Description lists blood and urine tests. No frozen urine or urinary creatinine specified.
+NCT00851461,https://clinicaltrials.gov/study/NCT00851461,all_and_condition,2015-05-21,COMPLETED,10,ACTUAL,,Goserelin. No urine signal in registry protocol.
+NCT01369901,https://clinicaltrials.gov/study/NCT01369901,all,2019-12-17,COMPLETED,61,ACTUAL,,SBMA exercise. No urine signal in registry protocol.
+NCT01793168,https://clinicaltrials.gov/study/NCT01793168,all_and_condition,2026-10-28,RECRUITING,20000,ESTIMATED,identificationModule|sponsorCollaboratorsModule,Multi-disease registry. Maple syrup urine disease triggers the urine search.
+NCT01984957,https://clinicaltrials.gov/study/NCT01984957,all_and_condition,2015-03-23,COMPLETED,42,ACTUAL,,Includes SBMA and ALS. Muscle biopsy and gene expression.
+NCT02024932,https://clinicaltrials.gov/study/NCT02024932,all_and_condition,2021-01-05,COMPLETED,37,ACTUAL,,SBMA trial. Published BVS857 report mentions blood and urine safety measurements.
+NCT02124057,https://clinicaltrials.gov/study/NCT02124057,all_and_condition,2022-08-18,COMPLETED,71,ACTUAL,descriptionModule,NIH liver study. Brief summary names urine pregnancy testing. Unsuitable as proof of banked male urine.
+NCT02156141,https://clinicaltrials.gov/study/NCT02156141,all_and_condition,2018-02-05,COMPLETED,10,ACTUAL,,SBMA exercise. No urine signal in registry protocol.
+NCT02501395,https://clinicaltrials.gov/study/NCT02501395,all_and_condition,2018-06-04,COMPLETED,53,ACTUAL,,SBMA MRI. No urine signal in registry protocol.
+NCT02885870,https://clinicaltrials.gov/study/NCT02885870,all,2021-01-12,COMPLETED,25,ACTUAL,,Includes SBMA and ALS. MRI and electrophysiology.
+NCT03555578,https://clinicaltrials.gov/study/NCT03555578,all_and_condition,2026-05-22,COMPLETED,1905,ACTUAL,,Leuprorelin surveillance. No urine signal in registry protocol.
+NCT03560661,https://clinicaltrials.gov/study/NCT03560661,all_and_condition,2020-01-29,COMPLETED,71,ACTUAL,,Includes SBMA and ALS. Acoustic and speech assessments.
+NCT04292574,https://clinicaltrials.gov/study/NCT04292574,all,2026-08-20,RECRUITING,800,ESTIMATED,,Broad SMA registry. Kennedy keyword. No urine signal in registry protocol.
+NCT04518540,https://clinicaltrials.gov/study/NCT04518540,broader_screen,2020-08-19,UNKNOWN,150,ESTIMATED,descriptionModule|outcomesModule,Excludes Kennedy disease. Routine urine safety measures in ALS do not establish SBMA sampling.
+NCT04851873,https://clinicaltrials.gov/study/NCT04851873,all,2024-10-09,COMPLETED,24,ACTUAL,,Pediatric OAV101 in SMA. Excluded.
+NCT04944940,https://clinicaltrials.gov/study/NCT04944940,all_and_condition,2026-12-14,RECRUITING,70,ESTIMATED,descriptionModule|outcomesModule,NIH clinical biomarker study. Blood and urine tests and urine molecular outcome. Storage verified only for blood and CSF in the related report.
+NCT04956822,https://clinicaltrials.gov/study/NCT04956822,broader_screen,2021-07-09,UNKNOWN,90,ESTIMATED,,Includes Kennedy disease and ALS. Electrophysiology.
+NCT05073133,https://clinicaltrials.gov/study/NCT05073133,all,2024-10-09,COMPLETED,16,ACTUAL,,Pediatric OAV101 in SMA. Excluded.
+NCT05107349,https://clinicaltrials.gov/study/NCT05107349,all_and_condition,2024-02-07,UNKNOWN,40,ESTIMATED,,SBMA and ALS. Deltoid specimen and neuromuscular junction assessment.
+NCT05335876,https://clinicaltrials.gov/study/NCT05335876,all,2026-07-09,ACTIVE_NOT_RECRUITING,20,ACTUAL,,OAV101 follow-up in SMA. Excluded.
+NCT05386680,https://clinicaltrials.gov/study/NCT05386680,all,2026-01-13,COMPLETED,27,ACTUAL,,OAV101 in SMA. Excluded.
+NCT05517603,https://clinicaltrials.gov/study/NCT05517603,all_and_condition,2024-08-15,COMPLETED,25,ACTUAL,,AJ201. No urine signal in registry protocol.
+NCT05966038,https://clinicaltrials.gov/study/NCT05966038,all_and_condition,2026-05-20,RECRUITING,5000,ESTIMATED,outcomesModule,MND repository includes SBMA and ALS. Optional specimen collection lists plasma and serum. Genitourinary text does not establish urine sampling.
+NCT06169046,https://clinicaltrials.gov/study/NCT06169046,all_and_condition,2024-04-15,RECRUITING,90,ESTIMATED,,Clenbuterol. No urine signal in registry protocol.
+NCT06179290,https://clinicaltrials.gov/study/NCT06179290,all,2026-05-27,COMPLETED,921,ACTUAL,eligibilityModule|outcomesModule,SBMA abbreviates a tobacco exposure analyte. Excluded.
+NCT06411912,https://clinicaltrials.gov/study/NCT06411912,all_and_condition,2026-03-03,COMPLETED,54,ACTUAL,,NIDO-361. Additional protocol PDF specifies urine specific gravity and blood creatinine under sponsor-limited use.
+NCT06862596,https://clinicaltrials.gov/study/NCT06862596,all_and_condition,2026-11-17,ACTIVE_NOT_RECRUITING,68,ESTIMATED,,Mexiletine. No urine signal in registry protocol.
+NCT07443449,https://clinicaltrials.gov/study/NCT07443449,all_and_condition,2026-03-02,ACTIVE_NOT_RECRUITING,700,ACTUAL,,International SBMA historical data linkage. No urine signal in registry protocol.
+NCT07968662,https://clinicaltrials.gov/study/NCT07968662,all_and_condition,2026-12-02,NOT_YET_RECRUITING,200,ESTIMATED,,AJ201 phase 3. No urine signal in registry protocol.
+NCT02327845,https://clinicaltrials.gov/study/NCT02327845,ALS_repository,2026-06-15,ACTIVE_NOT_RECRUITING,708,ACTUAL,descriptionModule|designModule,CReATe PGB. Retention lists urine and serum. Separate ALS comparator.
+NCT04875416,https://clinicaltrials.gov/study/NCT04875416,ALS_repository,2026-06-15,ACTIVE_NOT_RECRUITING,217,ACTUAL,designModule,CReATe PGB2. Retention lists urine and blood. Separate ALS comparator.
+NCT03912987,https://clinicaltrials.gov/study/NCT03912987,ALS_repository,2026-06-15,ACTIVE_NOT_RECRUITING,610,ESTIMATED,descriptionModule|designModule|outcomesModule,"CReATe TRIAL READY. Retention lists urine, plasma and serum. Separate ALS comparator."

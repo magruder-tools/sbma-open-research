@@ -1,0 +1,3 @@
+test,t,two_sided_p,smallest_p_among_corners,t_upper,p_lower_using_normal
+Welch_t,1.80062858,0.07887754,0.06361759,1.90498362,0.0567822
+pooled_t,1.78047459,0.07982004,0.06425121,1.88349168,0.05963377
