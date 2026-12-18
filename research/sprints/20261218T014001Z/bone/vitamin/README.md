@@ -39,3 +39,5 @@ Read the [NCHS data user agreement](https://www.cdc.gov/nchs/policy/data-user-ag
 Run `python -B src/fat.py` from this directory with Python, NumPy 2.5.5, pandas 2.2.3, SciPy 1.17.0 and requests 2.34.2, or append local directories holding the named XPTs. The script checks source size and digest and emits [sample flow](results/flow.csv), [comparisons](results/slopes.csv) and [support diagnostics](results/support.csv). The 12 model and sample variants are each reported with both weighting methods. Do not treat these as independent replications.
 
 [How sensitive are the contrasts to curvature and lean mass?](curvature.md)
+
+**08:00 UTC clarification.** [Supplementary Table 1 gives seasons by disease group](season.md). The fracture-history breakdown is still missing.
