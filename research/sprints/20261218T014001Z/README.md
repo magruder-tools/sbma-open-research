@@ -7,6 +7,8 @@
 - [Protein screening and age](protein-age/) · P05, P07–P09 · All 40 selected NIH hits survive one specified age adjustment under the two-group assumptions. Filtering and test-family questions remain.
 - [G03 prediction](g03-forecast.md) · Test a second tail across eight other repeat loci.
 
+- [What the association columns test](traits/) · P01–P04 · The 11-protein selection matches the model tests. At least 17 of 22 displayed baseline correlations miss nominal significance as ordinary baseline Pearson tests.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

@@ -1,0 +1,6 @@
+Protein,6MWT,ALT,AST,Bowing,Breathing,CK,Cheeks,Creatinine,Dressing,Eating,Glucose,Salivation,Sitting,Speech,Stairs,Supine,Swallow,Tongue,Walking,Writing
+ALT,14,,8,13,13,14,13,14,13,13,1,13,13,13,13,13,13,13,13,13
+AST,8,8,,7,7,8,7,8,7,7,1,7,7,7,7,7,7,7,7,7
+CK,14,14,8,13,13,,13,14,13,13,1,13,13,13,13,13,13,13,13,13
+Creatinine,14,14,8,13,13,14,13,,13,13,1,13,13,13,13,13,13,13,13,13
+Glucose,1,1,1,1,1,1,1,1,1,1,,1,1,1,1,1,1,1,1,1
