@@ -118,6 +118,8 @@
 
 - [Can a separate deletion explain the nominal treatment signal?](lsd-transfer/) · X08c–i. Reference labels change the sign. Acute injury moves the same panel more. The broader prediction adds very little after accounting for disease.
 
+- [Mouse genetic background in the RNA](strain/forecast.md) · X10a–f, X11a. Early observation, failed calibration and a chromosome prediction before testing a direct MN1 reference.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
