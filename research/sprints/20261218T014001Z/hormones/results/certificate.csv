@@ -1,0 +1,5 @@
+edge,T_min,T_max,smallest_Bernstein_coefficient
+L_min,2.4050000,10.5500000,1.2603130
+L_max,2.4050000,2.7174061,41.2130779
+product_cap_times_T_squared,2.7174061,10.5500000,18.8118429
+T_only_nonnegative,2.4050000,10.5500000,0.8169600

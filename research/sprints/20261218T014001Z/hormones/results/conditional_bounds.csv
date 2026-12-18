@@ -1,0 +1,3 @@
+support,lo,hi,max_total_if_at_most_one,min_total,sd_upper_if_at_least_27,sd_lower,lower_n,upper_n
+reported_zero_under_mass_rule,0,138,1212.8700000,1247.4000000,25.0392252,25.8500000,2,26
+thesis_ranges_only,6.2169250,154.5575000,1229.4275000,1247.4000000,25.0600986,25.8500000,2,26
