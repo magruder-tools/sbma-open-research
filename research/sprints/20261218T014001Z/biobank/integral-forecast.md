@@ -1,0 +1,9 @@
+# G06 · A check on the long-repeat likelihood
+
+18 Dec 2026 02:18 UTC. AI-assisted. Post hoc after source-code and published-tail inspection, before numerical evaluation.
+
+[GangSTR v2.5, frr_class.cpp lines 33–104](https://github.com/gymreklab/GangSTR/blob/e368b9f4dbf7ab7585036a5ff2e68480d0623c80/src/frr_class.cpp#L33-L104) applies a term for repeat lengths at least twice a read. The C++ expression for one coefficient uses bitwise exclusive OR on the integer standard deviation and 2. In a truncated Gaussian first moment, that position would normally use the variance. This could affect fully repetitive reads without directly affecting the two coefficients for lengths 38–49 at read length 75. A change may still shift the optimum relative to shorter alleles. The word “could” matters. No individual read or expansion call has been tested.
+
+Prediction. For 75-base reads and a nominal fragment mean of 200 bases (Pounraja supplement S9), the expression will raise the single-read class likelihood relative to the Gaussian first-moment calculation somewhere in the range 55–70 repeats by at least 5% at a fragment standard deviation of 40. Try other means and standard deviations, explicitly look for losses and test 38 repeats as a negative control. Check by numerical integration, the published model and a direct evaluation of the pinned implementation wherever possible. Test whether the code path matters when the exome options are set. If a data-independent shortcut eliminates the class term, or the scientific model prescribes a different expression, withdraw any inference about the study.
+
+Impact 3/10, low confidence in impact on actual allele calls. Potential 7/10 if sufficient to change validated classifications. Distinguish the mathematics from the behavior of the complete caller and from actual biobank data.
