@@ -30,3 +30,5 @@ To bound correlation let x be the paired mean minus full baseline mean b, T = (N
 If the plotted bars are arm-specific SEs, the baseline and fractional change correlation must be **at most −.494** allowing half a percentage point of error in both the graph mean and SE, or **−.406** allowing a full point. These are necessary bounds under the stated inputs. They cannot establish that this averaging method was used. They do not imply that lower starting function predicts a treatment response. Baseline appears twice in an individual percentage, and a normed scale's zero is arbitrary. [Sensitivity results](results/association.csv)
 
 **5/10 today for meta-analysis.** High confidence in the unit mismatch, moderate in the digitization, low in attribution of the discrepancy to any one formula. Recover the two estimands, denominators and software outputs. Prefer point differences and baseline adjustment to percent changes on a norm-based scale.
+
+[W14l · Test of whether the absolute change must also correlate with baseline](absolute.md)
