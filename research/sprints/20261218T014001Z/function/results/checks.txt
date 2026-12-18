@@ -1,0 +1,24 @@
+wire OLS checks passed
+rotarod OLS checks passed
+weight OLS checks passed
+wire integer check 923 11440
+weight9 integer check 4 24310
+weight11 integer check 10 24310
+rotarod change integer check 25 24310
+increases T/C 7 2
+earlier {0: 116.47777777777777, 1: 120.4875}
+later {0: 92.77777777777777, 1: 139.1375}
+dropping two sessions: differences and nominal tails {'difference': {'min': 31.3592593, 'max': 51.962037}, 'exact_P': {'min': 0.0005348, 'max': 0.0194159}}
+ID-order runs 7 one-sided tail 0.15734265734265734
+block range {'n': {'min': 2, 'max': 3920}, 'centered': {'min': -0.23020833333333712, 'max': 42.61320684523809}, 'P': {'min': 0.0005555555555555556, 'max': 1.0}}
+scan count 705 nonconstant 655
+outcome    weeks        score pattern  a  b        Z        P  P_max_all
+ weight complete animal_ranks   level  9  9 3.464102 0.000082   0.003949
+rotarod complete animal_ranks  change  8  9 2.982976 0.001563   0.051460
+   wire      all     original  change 12 13 1.834037 0.065817   0.782435
+outcome    weeks        score pattern  a  b        Z        P  P_max_all
+rotarod complete     original  change  8  9 2.917551 0.001028   0.059482
+rotarod complete weekly_ranks  change  8  9 2.506999 0.006499   0.234965
+rotarod complete animal_ranks  change  8  9 2.982976 0.001563   0.051460
+rotarod      all     original  change  8  9 2.828307 0.001892   0.085397
+rotarod      all weekly_ranks  change  8  9 2.460265 0.009173   0.273920

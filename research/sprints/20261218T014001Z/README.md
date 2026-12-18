@@ -13,7 +13,7 @@
 | What might a shorter scale miss? | Small changes noticed by patients can appear only on the full scale. Marked changes show a different pattern. | [W12](bulbar/anchors.md) · [W07](bulbar/challenge.md) |
 | Can previous trials supply expected change? | Two Japanese placebo groups differed in both gains and losses. A similar proportion crossing a threshold can obscure this. | [T04](T04/) · [T05](T05/) · [T07](T07/) |
 | How specific are the blood signals? | Check assay limits, adjustment and the unit of observation before treating cross-sectional associations as progression markers. | [P01–04](traits/) · [P13–14](assay/) · [UCL](ucl_design/) · [ALS](als_progression/) · [M03](muscle/M03.md) |
-| What survives in the mouse models? | Structure, survival and useful force need separate analyses. A denervation-like RNA response survives retraining better than a distinct AR-loss signal. | [B01–02](mouse-structure/) · [B03](mouse-structure/B03.md) · [M01–02](muscle/M02-challenge.md) |
+| What survives in the mouse models? | Structure, survival and useful force need separate analyses. A denervation-like RNA response survives retraining better than a distinct AR-loss signal. | [B01–02](mouse-structure/) · [B03](mouse-structure/B03.md) · [X05–07](function/) · [M01–02](muscle/M02-challenge.md) |
 | Which genetic counts are comparable? | Audit sex-specific denominators, repeat definitions and filtering before interpreting differences in frequency. | [G01–04](biobank/) · [Caller checks](biobank/quality/) · [G09–10](biobank/addon/) |
 | Was androgen sensitivity normal in every case? | An earlier thesis and the reported component measurements motivate checking units and ranges in one cohort. | [B06](hormones/) |
 
