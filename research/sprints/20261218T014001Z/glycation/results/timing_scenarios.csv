@@ -1,0 +1,3 @@
+scenario,assumed_3h_percent,estimated_1to4h_fraction_in_other_EMIL_subset,hypothetical_EMIL_percent_if_only_short_fast_group_shifted,affected_fraction_required_if_all_others_unaffected,percent_elevation_needed_among_all_le8h_if_others_unaffected
+high fat,24.83801296,0.1195079086,2.968338983,0.401592007,12.28491626
+low fat,-7.476635514,0.1195079086,-0.8935170737,opposite sign,12.28491626

@@ -1,0 +1,4 @@
+test_no_ties,nearest_U_if_SBMA_lower,nearest_two_sided_p,passes_rounding,percent_favorable,min_percent_after_deletion
+Gaussian,1755,0.02678207049,True,62.47775009,55.93645485
+Gaussian with continuity correction,1755,0.0269998352,False,62.47775009,55.93645485
+exact,1755,0.02658069653,False,62.47775009,55.93645485

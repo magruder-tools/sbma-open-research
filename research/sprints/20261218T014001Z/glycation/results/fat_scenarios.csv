@@ -1,0 +1,6 @@
+region,scenario_fat_delta_kg,BLSA_SD_kg,BLSA_slope,BLSA_median,hypothetical_percent_of_median,steep_limit_percent,shallow_limit_percent,observed_percent_of_EMIL_mean,hypothetical_fraction_of_gap,delta_kg_needed_for_full_gap
+total,3.28,10.1,-0.17,2.26,-2.442828354,-3.448698852,-1.436957855,-9.070034443,0.2693295565,12.1783886
+post hoc total rescaled by German group mean weights,6.760182407,10.1,-0.17,2.26,-5.034745506,-7.107876009,-2.961615004,-9.070034443,0.5550966248,12.1783886
+post hoc total rescaled by German height and Japanese FMI gap,4.2444,10.1,-0.17,2.26,-3.161079471,-4.462700429,-1.859458512,-9.070034443,0.3485190151,12.1783886
+trunk,1.12,5.8,-0.17,2.26,-1.452548062,-2.136100092,-0.8544400366,-9.070034443,0.1601480205,6.993530087
+appendicular,2.19,5.5,-0.13,2.26,-2.290426388,-3.523732904,-0.8809332261,-9.070034443,0.2525267574,8.672348318

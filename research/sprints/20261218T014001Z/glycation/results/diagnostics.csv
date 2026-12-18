@@ -1,0 +1,23 @@
+diagnostic,value
+full mean EMIL minus SBMA in ng per mL,47.4
+SBMA percent difference relative to EMIL mean,-9.070034443
+uniform EMIL percent elevation over SBMA needed for gap,9.974747475
+population SD reversal threshold maximum omitted SBMA mean,268.8100623
+population SD reversal threshold minimum omitted EMIL mean,1338.056672
+mean required among 24 omitted SBMA to match EMIL,627.275
+mean required among 984 omitted EMIL men to match SBMA,472.6469512
+diabetes two-sided Fisher,0.06005649109
+smoking Pearson p,0.03849923588
+printed unadjusted study coefficient,-0.08459
+printed adjusted study coefficient,-0.093
+conditional mean shift times covariate slopes,0.008338264151
+unadjusted coefficient from OLS bridge,-0.08466173585
+bridge residual predicted minus printed,-7.173584906e-05
+natural log ratio of mean concentrations,-0.09508058504
+illustrative lognormal moment log mean difference,-0.08595749354
+free CML mass equivalents fasting ng per mL,12.579952
+free CML mass equivalents mean peak ng per mL,14.683418
+free CML mass equivalents rise ng per mL,2.103466
+rise as percent of Ulm epitope contrast at unit mass response,4.437691983
+Ulm contrast divided by free mass rise,22.53423635
+free CML nM rise needed at unit mass response,232.1026344
