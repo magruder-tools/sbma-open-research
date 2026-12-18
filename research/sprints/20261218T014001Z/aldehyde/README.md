@@ -39,3 +39,5 @@ In logistic regression alongside NEFL, age, sex and tube, adding ALDH3A1 increas
 [Human biopsy evidence, P57e](human.md) · [Assay and inventory checks](human-method.md)
 
 [Mouse tissue neighborhoods and conflicting injury readouts, P57h](spatial.md)
+
+[UBR4 study, RNA column alignment and what Fig 5A actually shows, P57k.1](ubr4/)
