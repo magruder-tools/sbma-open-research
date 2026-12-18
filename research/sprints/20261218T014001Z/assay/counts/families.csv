@@ -1,0 +1,12 @@
+family,subset,n,n_family,max_abs_difference,agree_1e13,reported,recalculated,reclassified,same,opposite,greater,pairs
+UCL,UCL,2923,2923,5.882503506311e-16,2923,301,301,0,,,,
+NIH_proteins,NIH_proteins,2925,2925,5.681395348837e-16,2925,210,210,0,,,,
+clinical,clinical,14,14,0.221629337456546,0,6,8,2,,,,
+NIH_combined,proteins,2925,2939,0.0016537564876363206,1,210,218,8,,,,
+NIH_combined,clinical,14,2939,0.0059698782523668744,0,6,6,0,,,,
+reported,both_detected,46,,,,,,,40,6,240,240
+reported,any_detection,51,,,,,,,43,8,344,344
+NIH_proteins,both_detected,46,,,,,,,40,6,240,240
+NIH_proteins,any_detection,51,,,,,,,43,8,344,344
+NIH_combined,both_detected,48,,,,,,,41,7,287,287
+NIH_combined,any_detection,54,,,,,,,45,9,405,405

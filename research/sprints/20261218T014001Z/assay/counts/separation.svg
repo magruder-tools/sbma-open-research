@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="822" viewBox="0 0 1130 822">
+<title>Blood-cell sensitivity in the selected SBMA proteins</title>
+<desc>All six joint hits of opposite sign scored higher than all forty of the same sign. This separation breaks down for hits in one screen.</desc>
+<rect width="1130" height="822" fill="white"/>
+<text x="50" y="42" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#007b74" text-anchor="start">R16   /   BLOOD PROTEINS   ·   SBMA OPEN RESEARCH</text>
+<text x="48" y="88" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#132e43" text-anchor="start">Blood-cell variation separates the 46 joint hits</text>
+<text x="50" y="124" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#435c6f" text-anchor="start">Each dot shows how much more of a protein’s variation UK Biobank could explain</text>
+<text x="50" y="151" font-family="DejaVu Sans, sans-serif" font-size="20" font-weight="400" fill="#435c6f" text-anchor="start">by adding blood-cell measures to a demographic model.</text>
+<line x1="260.0" y1="200" x2="260.0" y2="418" stroke="#d1dfe5" stroke-width="1"/>
+<text x="260.0" y="446" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#435c6f" text-anchor="middle">0%</text>
+<line x1="413.0" y1="200" x2="413.0" y2="418" stroke="#d1dfe5" stroke-width="1"/>
+<text x="413.0" y="446" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#435c6f" text-anchor="middle">3%</text>
+<line x1="566.0" y1="200" x2="566.0" y2="418" stroke="#d1dfe5" stroke-width="1"/>
+<text x="566.0" y="446" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#435c6f" text-anchor="middle">6%</text>
+<line x1="719.0" y1="200" x2="719.0" y2="418" stroke="#d1dfe5" stroke-width="1"/>
+<text x="719.0" y="446" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#435c6f" text-anchor="middle">9%</text>
+<line x1="872.0" y1="200" x2="872.0" y2="418" stroke="#d1dfe5" stroke-width="1"/>
+<text x="872.0" y="446" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#435c6f" text-anchor="middle">12%</text>
+<line x1="1025.0" y1="200" x2="1025.0" y2="418" stroke="#d1dfe5" stroke-width="1"/>
+<text x="1025.0" y="446" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#435c6f" text-anchor="middle">15%</text>
+<line x1="260" y1="418" x2="1025.0" y2="418" stroke="#435c6f" stroke-width="1"/>
+<text x="50" y="293" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#132e43" text-anchor="start">Same direction</text>
+<text x="50" y="320" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#007b74" text-anchor="start">40 proteins</text>
+<line x1="260" y1="298" x2="1025" y2="298" stroke="#d1dfe5" stroke-width="1"/>
+<circle cx="261.49" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>CAPN3  0.03%</title></circle>
+<circle cx="264.89" cy="286.40" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>MYL1  0.10%</title></circle>
+<circle cx="267.00" cy="274.80" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>CORO6  0.14%</title></circle>
+<circle cx="268.91" cy="263.20" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>CSRP3  0.17%</title></circle>
+<circle cx="269.00" cy="251.60" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>DUSP29  0.18%</title></circle>
+<circle cx="269.18" cy="240.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>IDI2  0.18%</title></circle>
+<circle cx="270.85" cy="228.40" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>MYLPF  0.21%</title></circle>
+<circle cx="272.67" cy="216.80" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>NEB  0.25%</title></circle>
+<circle cx="272.96" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>KLHL41  0.25%</title></circle>
+<circle cx="275.33" cy="205.20" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>TPM3  0.30%</title></circle>
+<circle cx="275.87" cy="193.60" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>MYOM2  0.31%</title></circle>
+<circle cx="277.17" cy="286.40" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>TTN  0.34%</title></circle>
+<circle cx="277.29" cy="182.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>MYL3  0.34%</title></circle>
+<circle cx="282.84" cy="274.80" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>PHOSPHO1  0.45%</title></circle>
+<circle cx="283.97" cy="263.20" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>MYOM3  0.47%</title></circle>
+<circle cx="284.24" cy="251.60" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>MYBPC2  0.48%</title></circle>
+<circle cx="287.73" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>MB  0.54%</title></circle>
+<circle cx="293.19" cy="286.40" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>MSTN  0.65%</title></circle>
+<circle cx="300.32" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>ACTN2  0.79%</title></circle>
+<circle cx="307.74" cy="286.40" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>MEGF10  0.94%</title></circle>
+<circle cx="308.65" cy="274.80" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>NOS1  0.95%</title></circle>
+<circle cx="311.47" cy="263.20" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>MYBPC1  1.01%</title></circle>
+<circle cx="326.55" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>ART3  1.30%</title></circle>
+<circle cx="336.41" cy="286.40" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>GOT1  1.50%</title></circle>
+<circle cx="342.33" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>HSPA2  1.61%</title></circle>
+<circle cx="342.50" cy="274.80" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>USP28  1.62%</title></circle>
+<circle cx="342.57" cy="263.20" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>ENO3  1.62%</title></circle>
+<circle cx="345.25" cy="251.60" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>HSPB6  1.67%</title></circle>
+<circle cx="349.96" cy="286.40" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>SORBS1  1.76%</title></circle>
+<circle cx="351.40" cy="240.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>RGMA  1.79%</title></circle>
+<circle cx="357.79" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>RBFOX3  1.92%</title></circle>
+<circle cx="359.35" cy="274.80" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>EDA2R  1.95%</title></circle>
+<circle cx="375.95" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>FABP3  2.27%</title></circle>
+<circle cx="419.76" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>NDUFS6  3.13%</title></circle>
+<circle cx="444.71" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>CA3  3.62%</title></circle>
+<circle cx="449.75" cy="286.40" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>DMD  3.72%</title></circle>
+<circle cx="462.16" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>DTNB  3.96%</title></circle>
+<circle cx="465.69" cy="286.40" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>NGRN  4.03%</title></circle>
+<circle cx="468.32" cy="274.80" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>CHCHD10  4.08%</title></circle>
+<circle cx="665.75" cy="298.00" r="5.2" fill="#007b74" stroke="white" stroke-width=".75"><title>THOP1  7.96%</title></circle>
+<text x="50" y="370" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#132e43" text-anchor="start">Opposite directions</text>
+<text x="50" y="397" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#b54718" text-anchor="start">6 proteins</text>
+<line x1="260" y1="375" x2="1025" y2="375" stroke="#d1dfe5" stroke-width="1"/>
+<circle cx="776.70" cy="375.00" r="5.2" fill="#b54718" stroke="white" stroke-width=".75"><title>SSNA1  10.13%</title></circle>
+<circle cx="805.39" cy="375.00" r="5.2" fill="#b54718" stroke="white" stroke-width=".75"><title>HGS  10.69%</title></circle>
+<circle cx="896.93" cy="375.00" r="5.2" fill="#b54718" stroke="white" stroke-width=".75"><title>OTUD7B  12.49%</title></circle>
+<circle cx="905.08" cy="363.40" r="5.2" fill="#b54718" stroke="white" stroke-width=".75"><title>UFD1  12.65%</title></circle>
+<circle cx="935.83" cy="375.00" r="5.2" fill="#b54718" stroke="white" stroke-width=".75"><title>NUDT5  13.25%</title></circle>
+<circle cx="953.20" cy="375.00" r="5.2" fill="#b54718" stroke="white" stroke-width=".75"><title>HHEX  13.59%</title></circle>
+<text x="665.7535163" y="267" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#007b74" text-anchor="middle">Maximum 7.96%</text>
+<text x="776.6951729" y="329" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#b54718" text-anchor="middle">Minimum 10.13%</text>
+<text x="50" y="504" font-family="DejaVu Sans, sans-serif" font-size="25" font-weight="700" fill="#132e43" text-anchor="start">Does the separation extend beyond the 46?</text>
+<text x="50" y="536" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#435c6f" text-anchor="start">How often signs differed after a split at 10%, chosen after seeing these data</text>
+<text x="50" y="580" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="start">Pass adjusted P &lt; .05</text>
+<text x="600" y="580" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">10% or below</text>
+<text x="883" y="580" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">Above 10%</text>
+<line x1="50" y1="593" x2="1072" y2="593" stroke="#d1dfe5" stroke-width="1"/>
+<text x="50" y="623" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#435c6f" text-anchor="start">Both screens</text>
+<text x="600" y="623" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">0 / 40   (0%)</text>
+<text x="883" y="623" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#132e43" text-anchor="middle">6 / 6   (100%)</text>
+<text x="50" y="657" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#435c6f" text-anchor="start">NIH only</text>
+<text x="600" y="657" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#132e43" text-anchor="middle">37 / 111   (33%)</text>
+<text x="883" y="657" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#132e43" text-anchor="middle">18 / 22   (82%)</text>
+<text x="50" y="691" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#435c6f" text-anchor="start">UCL only</text>
+<text x="600" y="691" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#132e43" text-anchor="middle">68 / 86   (79%)</text>
+<text x="883" y="691" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#132e43" text-anchor="middle">109 / 123   (89%)</text>
+<text x="50" y="725" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#435c6f" text-anchor="start">Neither</text>
+<text x="600" y="725" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#132e43" text-anchor="middle">713 / 1,321   (54%)</text>
+<text x="883" y="725" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#132e43" text-anchor="middle">205 / 237   (86%)</text>
+<line x1="50" y1="743" x2="1072" y2="743" stroke="#d1dfe5" stroke-width="1"/>
+<text x="50" y="773" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#435c6f" text-anchor="start">All groups require &gt;50% above the detection limit at both sites. The threshold has no clinical interpretation.</text>
+<text x="50" y="799" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#435c6f" text-anchor="start">Tebbenkamp et al. Fig2 B.D+Fig3    ·    Sun et al. ST25    ·    AI-assisted exploratory analysis    ·    18 December 2026</text>
+</svg>
