@@ -2,6 +2,8 @@
 
 **AI-assisted, preliminary research.** Public evidence and derived analyses for independent checking. No clinical recommendations. Run `20261218T014001Z` began at 01:40:01 UTC from [589373d](https://github.com/magruder-tools/sbma-open-research/commit/589373d244c5d0f43178b2bf9c33a90bf02e11e1). New findings and dated corrections will be linked here.
 
+[First checks and forecasts](opening.md) cover G01–G02, L01, P01–P07, T01–T04 and M01–M02.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
