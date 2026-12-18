@@ -1,0 +1,13 @@
+retrieved_utc	url	byte_offset	bytes	sha256
+2026-12-18T03:11:21.301060+00:00	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID%3A37389590&pageSize=2&resultType=core&format=json	full	5862	aafd92a95282ad0255f4105293d4119efc6552ccfb3e7b1c786a2e10c06e9b9b
+2026-12-18T03:39:28.980570+00:00	https://api.openalex.org/works/https://doi.org/10.1007/s00415-023-11842-8	full	17758	991dee153fee5f2743c86013390bde8e15d09bd428c8faa12641f18aeb07f7a9
+2026-12-18T03:39:28.982945+00:00	https://api.crossref.org/works/10.1007/s00415-023-11842-8	full	11962	93ec034f02c16ade3b03702bd476130d0dabee0d85099ad178805abbcf5ced44
+2026-12-18T03:39:30.299498+00:00	https://link.springer.com/article/10.1007/s00415-023-11842-8	full	318726	9cc611d3f13f236753008ee33e0ad9acb5b92c309542c73c5058a284bd43ec20
+2026-12-18T03:41:00.298874+00:00	https://api.worldbank.org/v2/country/KOR/indicator/SP.POP.TOTL?format=json	full	10091	c9087fe1feec3869c0adfffc76608ba4dc8f715fec32fd8742669a22f075b8fc
+2026-12-18T03:41:39.611482+00:00	https://api.worldbank.org/v2/country/KOR/indicator/SP.POP.TOTL.FE.IN?format=json	full	10441	fb378d22fab0a36a6f99f67718c49b0f6f3ac55e5218e9abc11b490a3e5782d8
+2026-12-18T03:40:49.255079+00:00	https://www.ean.org/fileadmin/user_upload/ean/congress-2023/EAN2023AbstractBook.pdf	0	131072	4e9f4035d7aa7f97cbdf00bdfdab4ac2f388b33ff52d096ddda14a3bc2e40efb
+2026-12-18T03:40:50.561139+00:00	https://www.ean.org/fileadmin/user_upload/ean/congress-2023/EAN2023AbstractBook.pdf	25296896	77346	6f1b6a4b5e507d6a761a1c931ca4109fe488981892bd5115a956286109d04d70
+2026-12-18T03:40:52.546695+00:00	https://www.ean.org/fileadmin/user_upload/ean/congress-2023/EAN2023AbstractBook.pdf	18350080	131072	80a950edb0c216de5d1fcf2d4be28c5d37299b59e14f0ecbdff29599284795a5
+2026-12-18T03:40:54.306329+00:00	https://www.ean.org/fileadmin/user_upload/ean/congress-2023/EAN2023AbstractBook.pdf	24510464	131072	fab2f6f0ff838fd542abf3170a37a5f37e7cfb404239f0619a44c336e65b26d9
+2026-12-18T03:40:56.659098+00:00	https://www.ean.org/fileadmin/user_upload/ean/congress-2023/EAN2023AbstractBook.pdf	24379392	131072	babc91ffab1a0d718d0b8bcaeaa6f9aceb02e53c0d6cd74fd9906b902372b4bc
+2026-12-18T03:40:57.690084+00:00	https://www.ean.org/fileadmin/user_upload/ean/congress-2023/EAN2023AbstractBook.pdf	24248320	131072	a9960fe724f7e4cc5c4934eb72b3b55edcf05370d13dfb59df505aa330c4fec5

@@ -1,0 +1,7 @@
+Research notebook in UTC. No registration or external time attestation.
+
+2026-12-18T03:42:24Z
+After reading Krutovs 2026 and bibliographic abstracts, before opening comparator methods. Krutovs nationwide Latvia 2020–2024 seven SBMA cases, five previously characterized in Millere 2021, ages at diagnosis 46.4, delay 206.8 months. If those five predate 2020, then national 5-year incident count ≤2 and published incidence likely uses five-year case count rather than first diagnosis dates. Need seek aggregate evidence for timing. Check 95% intervals versus Poisson exact and normal. Lace (2008-2020) rate .052/10k likely 5 men among ~950k or 10 cases per total population. Clarify numerator and prevalence unit. No clinical participant records or tables.
+
+2026-12-18T03:49:24Z
+After verifying 5-case n, 2020 male Eurostat discrepancy, five acknowledged overlapping cases in Millere 2021 accepted December 2020. No direct evidence of pre-2020 diagnoses found. If seven are all truly first diagnosed in 2020–24 and the five men were all diagnosed by 2020, at least 5/7 first diagnoses must fall within the first year. Conditional one-sided probability under independent, stable exposure-weighted first diagnoses expected ~0.005. This is a reporting check, not evidence of actual diagnosis timing or causality. Jan 2025 male denominator paper differs slightly from current Eurostat, test both. Exact Poisson intervals for n=7 should be wider and shifted toward higher rates than normal approximations; compare intervals and avoid inferring software.
