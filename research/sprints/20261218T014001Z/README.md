@@ -1,97 +1,19 @@
-# SBMA research sprint · 18 December 2026
+# What should SBMA researchers check next?
 
-**AI-assisted, preliminary research.** Public evidence and derived analyses for independent checking. No clinical recommendations. Run `20261218T014001Z` began at 01:40:01 UTC from [589373d](https://github.com/magruder-tools/sbma-open-research/commit/589373d244c5d0f43178b2bf9c33a90bf02e11e1). New findings and dated corrections will be linked here.
+**AI-assisted, preliminary research** · 18 December 2026 · Run `20261218T014001Z` · [Starting commit](https://github.com/magruder-tools/sbma-open-research/commit/589373d244c5d0f43178b2bf9c33a90bf02e11e1)
 
-[First checks and forecasts](opening.md) cover G01–G02, L01, P01–P07, T01–T04 and M01–M02.
+[All findings, predictions and revisions](chronology.md) · [Independent starting assessment](fresh.md)
 
-- [Protein screening and age](protein-age/) · P05, P07–P09 · All 40 selected NIH hits survive one specified age adjustment under the two-group assumptions. Filtering and test-family questions remain.
-- [G03 prediction](g03-forecast.md) · Test a second tail across eight other repeat loci.
+## Decisions under review
 
-- [What the association columns test](traits/) · P01–P04 · The 11-protein selection matches the model tests. At least 17 of 22 displayed baseline correlations miss nominal significance as ordinary baseline Pearson tests.
+| Question | Working conclusion | Evidence |
+|---|---|---|
+| Which targets belong on a muscle rescue list? | Pause use of one 674-gene list until the sample map is verified. External references change its interpretation. | [M05](muscle/M05.md) · [M06](muscle/M06.md) · [Read audit](archive-check/) · [X01](comparator/cells.md) · [X02–04](comparator/robustness.md) |
+| What might a shorter scale miss? | Small changes noticed by patients can appear only on the full scale. Marked changes show a different pattern. | [W12](bulbar/anchors.md) · [W07](bulbar/challenge.md) |
+| Can previous trials supply expected change? | Two Japanese placebo groups differed in both gains and losses. A similar proportion crossing a threshold can obscure this. | [T04](T04/) · [T05](T05/) · [T07](T07/) |
+| How specific are the blood signals? | Check assay limits, adjustment and the unit of observation before treating cross-sectional associations as progression markers. | [P01–04](traits/) · [P13–14](assay/) · [UCL](ucl_design/) · [ALS](als_progression/) · [M03](muscle/M03.md) |
+| What survives in the mouse models? | Structure, survival and useful force need separate analyses. A denervation-like RNA response survives retraining better than a distinct AR-loss signal. | [B01–02](mouse-structure/) · [B03](mouse-structure/B03.md) · [M01–02](muscle/M02-challenge.md) |
+| Which genetic counts are comparable? | Audit sex-specific denominators, repeat definitions and filtering before interpreting differences in frequency. | [G01–04](biobank/) · [Caller checks](biobank/quality/) · [G09–10](biobank/addon/) |
+| Was androgen sensitivity normal in every case? | An earlier thesis and the reported component measurements motivate checking units and ranges in one cohort. | [B06](hormones/) |
 
-- [Home monitoring in PIONEER](T02/) · T02 · Half the wearable baselines were unavailable. The screening window can be too short under the posted rule.
-
-- [Survival, grip and structural recovery](mouse-structure/) · B01, B01a, B02 · Even worst-case fiber assignments favor treated mice. A survival-first endpoint can favor treatment even when every treated survivor is weaker.
-
-- [Two muscle RNA responses](muscle/) · M01–M03 · A denervation-like score falls. A second response resembling muscle AR deletion depends on the genes used. The transporter result depends on normalization.
-
-- [Airway entry and esophageal transit](bulbar/transit.md) · W01b, W04 · Abnormal transit can accompany a normal airway score. A CT prediction missed its threshold.
-
-- [Genetic controls for EDA2R](pqtl-forecast.md) · L01–L03 · Early search and predictions about TP53 and UMOD.
-
-- [Protein detection and repeat specimens](assay/) · P06, P13–P14 · An apparent 14 × 49 ROC grid at UCL. The NIH ranking and detection fraction jointly constrain how many people with SBMA could be above a shared RGMA threshold.
-
-- [One walk versus an average of two](T05/) · T01, T05 · The published repeatability calculation fits the average better. The choice can change the number of people crossing a decline threshold.
-
-- [Biobank calls and missingness](biobank/) · G01–G04 · Sex-specific counts need reconciliation. One other locus shares a second exome peak.
-- [A repeat likelihood differs from the printed model](biobank/caller.md) · G05–G06 · The operator changes long candidate scores. Direct effect at 38 repeats is zero in the 75-base illustration.
-
-- [Two placebo trajectories in Japan](T04/) · T04 · Similar baseline means and similar local responder rates hide a change in thresholds. Fewer points gained and more lost both contribute to the later decline.
-
-- [First-swallow extremes](bulbar/swallow.md) · W01 · A common exclusion can remove a group enriched for penetration. Visibility depends on scoring.
-- [Swallowing more than once](bulbar/challenge.md) · W07, W07b · Low residue can coincide with extra swallows in a substantial fraction of a Japanese screening cohort.
-
-- [Why coefficients and tests can change sign](partial/) · P10–P12, P16 · A one-variable adjustment accounts for 59 sign changes. It leaves the opposed EDA2R–creatinine results intact. The covariate remains unidentified.
-
-- [How many measurements went into a muscle plot?](muscle/M04.md) · M04 · Extra points leave the TNNT2 RNA direction intact under one replication scenario. Contributions from age, site and blood source are unresolved.
-
-- [A mixed comparator in a spinal RNA sheet](mouse-structure/B04.md) · B04 · Filtering 17,387 repeated rows recovers all 224 figure-source counts. Use the timepoint column.
-
-- [Fall counts](T06/) and [fall screening](T08/) · T06, T08 · Two reports of the same trial count 39 vs 29 episodes. Ankle sensitivity may refer to nonfallers.
-- [Severity and seriousness in PIONEER-KD](T10/) · T10 · The two safety classifications yield different comparisons. Neither alone establishes causality.
-
-- [Independent reference tests](comparator/forecast.md) · X01–02 · Can other mouse datasets distinguish an unusual baseline from normal variation in muscle?
-
-- [What selective removal can explain](deletion/) · L04, L04b · Five arbitrary deletions still leave EDA2R above +0.658 and BH below .03 under the two-group fit.
-
-- [What a caller quality score depends on](biobank/quality/) · G07–G08 · Synthetic tests of the pinned software change selection even with the same evidence at 38. No estimate of real-world error rates.
-
-- [Check the reference behind 674 RNA recoveries](muscle/M05.md) · M05b, M05a · Archived reads, comparison labels and five assay directions raise concerns about using the RNA list for target selection. Other study outcomes require separate evaluation.
-
-- [Function in ALS](als_progression/) and [the Swedish comparison](als_comparison/) · P20–P23 · RGMA and ART3 track ALS functional scores in two cohorts. Blood and CSF differ, and SBMA follow-up evidence remains weak.
-
-- [External controls for X01–02](comparator/plan.md) · baseline and cell comparison rules after M05–06, before these tests.
-
-- [A subgroup inference withdrawn](bulbar/nesting.md) · W09 · The filtered and inclusive placebo summaries fail a joint score check. [Oral residue](bulbar/oral.md) · W07c · The timing of this measurement still matters.
-
-- [A comparison that omits the disputed control](muscle/M06.md) · M06 · The nominal treatment effect points in the eight-week disease direction in 302 of 303 overlapping genes labeled rescued. [Two-workbook figure](muscle/results/workbook_direction.svg)
-
-- [PIONEER scale](T03/) · T03 · Ordinary item points fit all rows, but the stated maximum conflicts with six items. [Falls and assignment](T09/) · T09 · Arm imbalance alone cannot explain the observed continuous-score contrasts under common definitions. [A second swallowing proof](T14/) · T14.
-
-- [Changing only the muscle baseline](comparator/) · X02 · 273/284 reported total recoveries improve using the study reference, 17/284 against both external controls. [Scale and transfer challenges](comparator/challenge.md) · X03–04.
-
-- [Which mouse RNA result survives retraining?](muscle/M02-challenge.md) · M02 correction and M03 extension · Retain partial denervation-like reversal. Discount a distinct AR-loss shift.
-
-- [A repeat-frequency interval check](biobank/provenance/) · G11 · Both ≥38 male genome rows reproduce. Two of 43 displayed finite intervals fail the claimed method.
-
-- [Were five participants missing?](bulbar/denominators.md) · W10 · Two Japanese reports fit a common alternative calculation. Effective denominators cannot establish who was excluded.
-
-- [Transporter protein and muscle creatine](muscle/M03.md) · M03 extension · 208 of 216 within-diagnosis re-pairings preserve a significant pooled result. The association within SBMA remains unresolved.
-
-- [Which male repeat frequency was estimated?](biobank/addon/) · G09–10 · Quebec observation vs lower limit, catalog definition discrepancy, and [why a depth shortcut fails](biobank/addon/depth.md).
-
-- [What did people notice when the shorter score held steady?](bulbar/anchors.md) · W12 · Full and modified scales trade places between slight and marked worsening. The intervals repeat within people.
-
-- [Reconstructing the model size from aggregate precision](ucl_design/) · P30–36 · 119 results support a conditional UCL 11/48 record split. None is among the 40 highlighted proteins. [SBMA–ALS case shifts](als_effects/) · P17–19, P24, P26–27.
-
-- [The same six-minute walk, measured several ways](T07/) · T07, T12–13, T15 · A stance inconsistency changes the fitted slope. The corrected association adds little when stride and cadence already describe that walk.
-
-- [Ratio and transfer challenges](comparator/robustness.md) · X03–04 · Library-wide scaling cancels. The reference effect is far smaller in a deliberately mismatched mouse control experiment. [Figure](comparator/results/balance.svg)
-
-- [Mouse archive cross-check](archive-check/) · M05c · Second extraction, expression fingerprints and repeat flanks. No replacement sample assignment.
-
-- [Spinal RNA and the meaning of recovery](mouse-structure/B03.md) · B03 · Younger resemblance survives some tests, movement toward age-matched WT depends heavily on the method and Malat1.
-
-- [Which cultured mouse cells resemble the four controls?](comparator/cells.md) · X01 · All four profiles favor neural cell cultures. Whole-muscle profiles lead for all eight other libraries. No claim of exact origin.
-
-- [Rechecking a report of normal androgen sensitivity](hormones/) · B06 · Component measurements and an earlier thesis constrain a disputed product. [ECG definitions](hormones/B05.md) · B05.
-
-## Opening tests
-
-**G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
-
-I predict that an independent, repeat-resolved source or an internal control in the published files will expose a specific reason to question transport of one threshold across methods. I will check units, sex, denominator, calling rules, reference repeat boundaries and the non-expanded distribution first. Matched orthogonal sizing around 38 with concordant counts, or a discrepancy explained entirely by eligibility, would weaken this prediction. A null search or an unidentified mechanism will be recorded as such. No allele count will be converted directly to penetrance.
-
-## How to read this record
-
-An observation, a recalculation, a sensitivity analysis and a prospective prediction have different evidentiary weight. Scores refer to decisions researchers can make now. Potential impact assumes a specified further test succeeds. Underlying cohorts, reanalyses of the same data and independent replications will be distinguished.
+**Read the corrections.** The [swallowing subgroup inference](bulbar/nesting.md) and the [simple read-depth explanation](biobank/addon/depth.md) were withdrawn or narrowed. Several analyses reuse the same cohorts. Agreement between analyses does not count as independent replication. Research use only.
