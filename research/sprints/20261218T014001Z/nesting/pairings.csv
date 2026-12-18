@@ -1,0 +1,9 @@
+tolerance,orientation,intervals,full_coverage,successful_starts,distinct_permutations,includes_correct_pairing
+2.1e-08,1,196344,1,1,1,1
+2.1e-08,-1,157844,0,0,0,0
+1e-07,1,195979,1,1,1,1
+1e-07,-1,157703,0,0,0,0
+1e-06,1,193070,1,1,1,1
+1e-06,-1,156543,0,0,0,0
+1e-05,1,176248,6,6,4,1
+1e-05,-1,148901,0,0,0,0
