@@ -2,6 +2,18 @@
 
 **Preliminary, AI-assisted public-data reanalysis · 18 December 2026 UTC.** No clinical or treatment inference. [Forecasts](forecasts.md) · [Methods and replay](METHODS.md) · [Input URLs and hashes](data.csv) · [Aggregate results](results/)
 
+## M09b–c · Muscle RNA after injury and denervation
+
+[An independent injury comparison](M09bc.md) challenges the interpretation of M02. Four common markers and our earlier denervation score also rose strongly during early muscle regeneration. A new comparison separated the two perturbations in held-out whole muscle and failed a fasting control. It barely moved in the disputed treatment comparison. T showed particularly low mature muscle RNA. [Methods and replay](M09bc-methods.md)
+
+## M09a · Why transcript coverage alone falls short
+
+[Reading only the final 600 bases](M09a.md) still gave treated libraries 38% of the muscle-marker share in disease controls. This comparison uses the two AR100Q arms alone. A modest difference in read coverage warrants scrutiny, and sample origin or composition remain unresolved.
+
+## M08 · A broader check on the nominal wild-type RNA
+
+[Reference profiles from 17 studies](M08.md) helped test whether cell division or muscle development explained the unusual comparison in M05b. Adding two related neural cell line backgrounds lowered held-out chromosome prediction error by 54–58% for the nominal wild-type group and under 3% for the others. This strengthens the case for a sample audit. It cannot identify a specimen. [Reproducible methods](M08-methods.md) · [M08b challenge in 64 new groups](M08b.md)
+
 ## M07 · Serum creatinine and endurance within SBMA
 
 [Among 65 men with SBMA](M07.md), serum creatinine retained a correlation of −0.457 with a limb and neck endurance score after accounting for measured lean mass. The negative sign survives adjustment for cystatin C under explicit common-sample assumptions. The exact effect and clinical usefulness remain uncertain. [Bounds and independent check](M07-methods.md)
@@ -23,6 +35,8 @@
 [What can the biopsy figure support?](M04.md) The plotted TNNT2 difference remains large after a worst-case subset check. The relation of sixteen points to nine people needs clarification. Independent human aging cohorts and an ALS scale discrepancy provide context.
 
 ## M02 · Denervation-like RNA fell, the AR-deletion comparison was fragile
+
+**Additional qualification · 04:32 UTC.** The [M09c check](M09bc.md) found the earlier denervation score rose by 4.30 log2 units at day four of acute muscle injury and 2.94 at day seven. The decline in the ASO contrast can reflect shared responses to injury, regeneration or loss of nerve input. Direct evidence of reinnervation would require independent tissue or physiological measurements.
 
 **Revised interpretation · 03:08 UTC.** The [training-set challenge](M02-challenge.md) weakens the initial interpretation below. Denervation-like RNA fell in 1,000 of 1,000 resampled panels. The AR-deletion score rose in just 571 of 1,000 despite consistent external calibration. An alternative based on AR binding and expression showed almost no change with treatment. Keep the denervation-like shift as a finding in these mice. An additional loss of normal AR function cannot be inferred from these scores.
 

@@ -112,6 +112,8 @@
 
 - [An independent muscle control needs a corrected sample map](lsd-control/) · X08a–b, X09a–d. Two blocks of public RNA reads, a second marker and a published figure support a three-by-three grouping. Original differential-expression totals remain unmatched.
 
+- [An external tissue challenge](muscle/M08.md) and [a false positive](muscle/M08b.md) · M08. A narrow panel fails under broader testing. [Equal transcript windows](muscle/M09a.md) and [acute injury controls](muscle/M09bc.md) · M09a–c. Dated correction to the M01/M02 interpretation.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

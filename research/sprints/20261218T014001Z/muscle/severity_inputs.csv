@@ -1,0 +1,13 @@
+key,filename,sha256,bytes,url,role
+GSE261089,GSE261089.samples.txt,e849408f0c41649aa1479c4924302e18b0d0a92d438479989de21eba2c15f300,59177,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE261089&targ=gsm&form=text&view=quick,severity
+sev261089,GSE261089_CTX_Genes.xlsx,6ef2230402dd951c9d25895dc58a39851675a6df0e876c26fc01616a9c3d2019,26723208,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE261nnn/GSE261089/suppl/GSE261089_CTX_Genes.xlsx,severity
+GSE313229,GSE313229.samples.txt,276d2f2cf66af4307acdde4b24e987aeea783df2c86f49022ad7d73c07274f5e,52745,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE313229&targ=gsm&form=text&view=quick,severity
+sev313229,GSE313229_RAW.tar,ae8bb4b2c1245966953a5073243ebc97b2ec08ebcbe2aeff7f3b11313b21cd31,4229120,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE313nnn/GSE313229/suppl/GSE313229_RAW.tar,severity
+GSE272083,GSE272083.samples.txt,23dc249b3930cbc57d6d665b1ebc3e5259f49db5fba667afc3d60bf60e935345,94310,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272083&targ=gsm&form=text&view=quick,severity
+sev272083,GSE272083_RAW.tar,be97b1d27569387420c416c87e11be49cc66458e52c2c449eb0f4015b744c454,7639040,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE272nnn/GSE272083/suppl/GSE272083_RAW.tar,severity
+GSE127929,GSE127929.samples.txt,53cdabe33809420bc1a4c91a24be72ba992d20ffb815e2cafdf5d5e3d866cb9d,31056,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127929&targ=gsm&form=text&view=quick,severity
+sev127929,sra.gene_sums.SRP187730.M023.gz,345892863c840a7c82f9d7b71fc7b21b47086e731eb724cbb9c529c910d945b0,2074112,https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/gene_sums/30/SRP187730/sra.gene_sums.SRP187730.M023.gz,severity
+sev127929md,sra.sra.SRP187730.MD.gz,ff5dac5b74aa90d6ec447c31cd3d80376d1cad2446d37f9c22ae5d99b0d06aa7,2558,https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/metadata/30/SRP187730/sra.sra.SRP187730.MD.gz,severity
+GSE136627,GSE136627.samples.txt,76fef56c3b0258a9d2c0c8b85c5823d82cab7a1ee495ad7fbc872f286ac67af6,150344,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136627&targ=gsm&form=text&view=quick,severity
+sev136627,sra.gene_sums.SRP219834.M023.gz,9509154269f75147b206c0e72a131fc3682b3491aa1e6e0985d38091bd26f4e2,2846173,https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/gene_sums/34/SRP219834/sra.gene_sums.SRP219834.M023.gz,severity
+sev136627md,sra.sra.SRP219834.MD.gz,30a56ab5dbc877af37ef6893bdb2e913162a670ece2c58881e471df7797ac7d5,4651,https://recount-opendata.s3.amazonaws.com/recount3/release/mouse/data_sources/sra/metadata/34/SRP219834/sra.sra.SRP219834.MD.gz,severity

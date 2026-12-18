@@ -1,5 +1,7 @@
 # M02 and M03 · What changes when the training mice change?
 
+**Correction, 18 December 2026, 04:32 UTC.** [M09c](M09bc.md) shows that acute injury alone raises the same score in two studies. The numerical decline survives. Its interpretation as restored nerve input would require independent evidence.
+
 **Revised interpretation · 18 December 2026, 03:08 UTC. Preliminary AI-assisted mouse data analysis.** [Original estimates](README.md) · [Forecasts](forecasts.md) · [Methods](METHODS.md)
 
 **M02.** The decline in denervation-like RNA after an AR-lowering antisense oligonucleotide (ASO) is robust to changing the training mice. **The additional shift toward the androgen receptor (AR) deletion pattern is fragile.** Do not use the original A score increase to infer that removing normal AR function carries a distinct transcriptional cost in treated mutants. The target experiment in [GSE305395](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305395) still has just four treated and four vehicle-treated mutant mice. The stress tests below reuse those same eight animals.
