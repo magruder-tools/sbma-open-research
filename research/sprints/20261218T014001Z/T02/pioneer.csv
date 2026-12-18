@@ -1,0 +1,15 @@
+registry_outcome,endpoint,units,arm,arm_n,base_n,base_mean,base_sd,last_n,last_mean,last_sd
+5,2MWT,meters,Placebo,26,26,128.4,43.23,25,-1.8,13.45
+5,2MWT,meters,NIDO-361,28,28,112.8,35.90,27,3.3,14.52
+6,6MWT,meters,Placebo,26,26,363.3,134.71,25,-4.6,38.90
+6,6MWT,meters,NIDO-361,28,28,314.2,113.23,27,8.9,41.61
+8,Non-Sedentary Behavior,minutes,Placebo,26,14,231.824,101.0097,13,-19.569,35.0447
+8,Non-Sedentary Behavior,minutes,NIDO-361,28,13,262.087,94.2092,10,-39.777,37.3390
+9,95th Percentile of 6-Minute Physical Activity Windows,activity counts per 6 minute window,Placebo,26,14,31293.3393,6487.9872,13,-1517.7024,2902.3800
+9,95th Percentile of 6-Minute Physical Activity Windows,activity counts per 6 minute window,NIDO-361,28,13,30905.5742,5152.1469,10,-1091.4469,1477.2074
+10,Maximum Walking Bout Duration,minutes,Placebo,26,14,268.0350,242.4235,13,17.1187,130.0056
+10,Maximum Walking Bout Duration,minutes,NIDO-361,28,13,184.3490,228.2918,10,-47.2082,224.5570
+11,Peak 95th Percentile Cadence,steps/minutes,Placebo,26,14,168.637,9.7957,13,-2.382,8.3746
+11,Peak 95th Percentile Cadence,steps/minutes,NIDO-361,28,13,166.144,7.6962,10,2.382,8.6374
+12,Average Breathing Rate,breaths/minutes,Placebo,26,13,16.856,1.4595,12,0.433,1.2947
+12,Average Breathing Rate,breaths/minutes,NIDO-361,28,12,16.428,3.1323,10,-0.278,0.9197

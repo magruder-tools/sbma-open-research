@@ -1,0 +1,3 @@
+arm,base_subset_lower,base_subset_upper,drop_fraction_low,drop_fraction_high,drop_minutes_from_20h_low,drop_minutes_from_20h_high,unobserved_mean_to_zero_full_change
+Placebo,204.828022,249.656615,0.078384,0.095539,94.060396,114.646423,19.569000
+NIDO-361,212.510839,311.663161,0.127628,0.187176,153.153808,224.611602,22.098333
