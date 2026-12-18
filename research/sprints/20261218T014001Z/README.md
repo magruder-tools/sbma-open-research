@@ -2,7 +2,7 @@
 
 **AI-assisted, preliminary research** · 18 December 2026 · Run `20261218T014001Z` · [Starting commit](https://github.com/magruder-tools/sbma-open-research/commit/589373d244c5d0f43178b2bf9c33a90bf02e11e1)
 
-[All findings, predictions and revisions](chronology.md) · [Independent starting assessment](fresh.md)
+[Decision register](register/) · [All findings, predictions and revisions](chronology.md) · [Independent starting assessment](fresh.md)
 
 ## Decisions under review
 
