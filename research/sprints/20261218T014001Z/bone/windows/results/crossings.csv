@@ -1,0 +1,9 @@
+curve,calibration,level,year,lower,upper
+age_SBMA,all_ticks,0.25,56.0379,0.248096,0.260152
+age_SBMA,all_ticks,0.5,68.0143,0.484231,0.505953
+age_SBMA,endpoints,0.25,56.0525,0.248182,0.260238
+age_SBMA,endpoints,0.5,68.0399,0.484308,0.506028
+from_weakness_SBMA,all_ticks,0.25,13.0347,0.222419,0.2571
+from_weakness_SBMA,all_ticks,0.5,23.9717,0.467581,0.511534
+from_weakness_SBMA,endpoints,0.25,13.0544,0.222251,0.256951
+from_weakness_SBMA,endpoints,0.5,23.9846,0.467546,0.511523
