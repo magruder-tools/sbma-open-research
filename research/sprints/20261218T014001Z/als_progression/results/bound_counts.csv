@@ -1,0 +1,10 @@
+hypothesis,lower_factor,upper_factor,all_assays,bonferroni_below_05,below_05_two_directions,exact_matches,exact_matches_below_05
+scores,1,1,7288,27,25,35,4
+state,1,1,7288,17,14,35,16
+both_and_time,1,1,7288,2,2,35,3
+scores,0.9,1.1,7288,27,25,35,4
+state,0.9,1.1,7288,15,12,35,16
+both_and_time,0.9,1.1,7288,2,2,35,3
+scores,0.5,2,7288,25,24,35,3
+state,0.5,2,7288,10,9,35,13
+both_and_time,0.5,2,7288,1,1,35,1

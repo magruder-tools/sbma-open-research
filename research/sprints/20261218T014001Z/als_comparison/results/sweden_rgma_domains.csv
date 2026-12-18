@@ -1,0 +1,25 @@
+sheet,protein,row,domain,effect_ci,adjusted_p
+ST10,RGMA,282,Speech,-0.02 (-0.15-0.11),0.98
+ST10,RGMA,282,Salivation,0.02 (-0.11-0.14),0.971
+ST10,RGMA,282,Swallowing,0.04 (-0.08-0.17),0.84
+ST10,RGMA,282,Handwriting,0.19 (0.06-0.33),0.0865
+ST10,RGMA,282,Cutting food and handling utensils,0.22 (0.08-0.36),0.0549
+ST10,RGMA,282,Dressing and hygiene,0.26 (0.12-0.40),0.00832
+ST10,RGMA,282,Turning in bed and adjusting bed clothes,0.22 (0.09-0.36),0.0408
+ST10,RGMA,282,Walking,0.23 (0.11-0.36),0.0147
+ST10,RGMA,282,Climbing stairs,0.24 (0.09-0.38),0.0601
+ST10,RGMA,282,Dyspnea,0.24 (0.10-0.38),0.102
+ST10,RGMA,282,Orthopnea,0.28 (0.15-0.42),0.0112
+ST10,RGMA,282,Respiratory insufficiency,0.21 (0.10-0.32),0.0276
+ST11,RGMA,242,Speech,-0.04 (-0.18-0.11),0.952
+ST11,RGMA,242,Salivation,0.03 (-0.11-0.16),0.998
+ST11,RGMA,242,Swallowing,-0.04 (-0.18-0.11),0.964
+ST11,RGMA,242,Handwriting,-0.03 (-0.19-0.14),0.93
+ST11,RGMA,242,Cutting food and handling utensils,-0.01 (-0.18-0.16),0.966
+ST11,RGMA,242,Dressing and hygiene,-0.03 (-0.19-0.14),0.859
+ST11,RGMA,242,Turning in bed and adjusting bed clothes,-0.10 (-0.27-0.07),0.518
+ST11,RGMA,242,Walking,-0.06 (-0.22-0.10),0.739
+ST11,RGMA,242,Climbing stairs,-0.08 (-0.26-0.10),0.727
+ST11,RGMA,242,Dyspnea,-0.02 (-0.19-0.16),0.963
+ST11,RGMA,242,Orthopnea,0.03 (-0.13-0.20),0.88
+ST11,RGMA,242,Respiratory insufficiency,0.07 (-0.06-0.19),0.663
