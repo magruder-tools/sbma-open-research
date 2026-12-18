@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680" role="img">
+<title>Figure 8 bounds for simultaneous smaller fiber area and higher staining</title>
+<desc>Only the two faster muscles in the transgenic group have bounds entirely above a majority. In the knock-in model every interval includes one half.</desc>
+<rect width="1100" height="680" fill="white"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="38" y="43" font-size="31" font-weight="700" text-anchor="start" fill="#152f42">A smaller fiber with higher NADH staining</text>
+<text x="38" y="79" font-size="18" font-weight="400" text-anchor="start" fill="#445e70">Probability that both hold for a random model fiber compared with an independent control fiber</text>
+<line x1="40.00" x2="87.00" y1="118" y2="118" stroke="#067367" stroke-width="11"/>
+<text x="100" y="124" font-size="16" font-weight="400" text-anchor="start" fill="#152f42">All pairings and bin orders</text>
+<line x1="366.00" x2="421.00" y1="118" y2="118" stroke="#8499a7" stroke-width="3"/>
+<text x="435" y="124" font-size="16" font-weight="400" text-anchor="start" fill="#152f42">With 3 percentage points of extra uncertainty per cumulative proportion</text>
+<line x1="358.00" x2="358.00" y1="179" y2="531" stroke="#d4dfe4" stroke-width="1"/>
+<text x="358" y="166" font-size="16" font-weight="400" text-anchor="middle" fill="#445e70">0%</text>
+<line x1="490.50" x2="490.50" y1="179" y2="531" stroke="#d4dfe4" stroke-width="1"/>
+<text x="490.5" y="166" font-size="16" font-weight="400" text-anchor="middle" fill="#445e70">25%</text>
+<line x1="623.00" x2="623.00" y1="179" y2="531" stroke="#445e70" stroke-width="1.8"/>
+<text x="623.0" y="166" font-size="16" font-weight="700" text-anchor="middle" fill="#445e70">50%</text>
+<line x1="755.50" x2="755.50" y1="179" y2="531" stroke="#d4dfe4" stroke-width="1"/>
+<text x="755.5" y="166" font-size="16" font-weight="400" text-anchor="middle" fill="#445e70">75%</text>
+<line x1="888.00" x2="888.00" y1="179" y2="531" stroke="#d4dfe4" stroke-width="1"/>
+<text x="888" y="166" font-size="16" font-weight="400" text-anchor="middle" fill="#445e70">100%</text>
+<text x="38" y="166" font-size="14" font-weight="700" text-anchor="start" fill="#445e70">MOUSE MODEL</text>
+<text x="174" y="166" font-size="14" font-weight="700" text-anchor="start" fill="#445e70">MUSCLE</text>
+<text x="990" y="166" font-size="14" font-weight="700" text-anchor="middle" fill="#445e70">RANGE</text>
+<text x="38" y="215" font-size="17" font-weight="700" text-anchor="start" fill="#152f42">Transgenic</text>
+<text x="174" y="215" font-size="17" font-weight="400" text-anchor="start" fill="#152f42">Gastrocnemius</text>
+<line x1="654.62" x2="841.93" y1="209" y2="209" stroke="#8499a7" stroke-width="3"/>
+<line x1="654.62" x2="654.62" y1="203" y2="215" stroke="#8499a7" stroke-width="2"/>
+<line x1="841.93" x2="841.93" y1="203" y2="215" stroke="#8499a7" stroke-width="2"/>
+<line x1="715.25" x2="820.29" y1="209" y2="209" stroke="#067367" stroke-width="13"/>
+<text x="990" y="215" font-size="17" font-weight="700" text-anchor="middle" fill="#067367">67.4–87.2%</text>
+<text x="174" y="268" font-size="17" font-weight="400" text-anchor="start" fill="#152f42">Tibialis anterior</text>
+<line x1="630.20" x2="791.60" y1="262" y2="262" stroke="#8499a7" stroke-width="3"/>
+<line x1="630.20" x2="630.20" y1="256" y2="268" stroke="#8499a7" stroke-width="2"/>
+<line x1="791.60" x2="791.60" y1="256" y2="268" stroke="#8499a7" stroke-width="2"/>
+<line x1="689.95" x2="769.55" y1="262" y2="262" stroke="#067367" stroke-width="13"/>
+<text x="990" y="268" font-size="17" font-weight="700" text-anchor="middle" fill="#067367">62.6–77.7%</text>
+<text x="174" y="321" font-size="17" font-weight="400" text-anchor="start" fill="#152f42">Soleus</text>
+<line x1="358.00" x2="542.07" y1="315" y2="315" stroke="#8499a7" stroke-width="3"/>
+<line x1="358.00" x2="358.00" y1="309" y2="321" stroke="#8499a7" stroke-width="2"/>
+<line x1="542.07" x2="542.07" y1="309" y2="321" stroke="#8499a7" stroke-width="2"/>
+<line x1="364.26" x2="510.95" y1="315" y2="315" stroke="#aa4b20" stroke-width="13"/>
+<text x="990" y="321" font-size="17" font-weight="700" text-anchor="middle" fill="#aa4b20">1.2–28.9%</text>
+<text x="38" y="399" font-size="17" font-weight="700" text-anchor="start" fill="#152f42">Knock-in</text>
+<text x="174" y="399" font-size="17" font-weight="400" text-anchor="start" fill="#152f42">Gastrocnemius</text>
+<line x1="422.38" x2="730.24" y1="393" y2="393" stroke="#8499a7" stroke-width="3"/>
+<line x1="422.38" x2="422.38" y1="387" y2="399" stroke="#8499a7" stroke-width="2"/>
+<line x1="730.24" x2="730.24" y1="387" y2="399" stroke="#8499a7" stroke-width="2"/>
+<line x1="472.88" x2="704.14" y1="393" y2="393" stroke="#445e70" stroke-width="13"/>
+<text x="990" y="399" font-size="17" font-weight="700" text-anchor="middle" fill="#445e70">21.7–65.3%</text>
+<text x="174" y="452" font-size="17" font-weight="400" text-anchor="start" fill="#152f42">Tibialis anterior</text>
+<line x1="496.76" x2="758.58" y1="446" y2="446" stroke="#8499a7" stroke-width="3"/>
+<line x1="496.76" x2="496.76" y1="440" y2="452" stroke="#8499a7" stroke-width="2"/>
+<line x1="758.58" x2="758.58" y1="440" y2="452" stroke="#8499a7" stroke-width="2"/>
+<line x1="551.05" x2="733.11" y1="446" y2="446" stroke="#445e70" stroke-width="13"/>
+<text x="990" y="452" font-size="17" font-weight="700" text-anchor="middle" fill="#445e70">36.4–70.8%</text>
+<text x="174" y="505" font-size="17" font-weight="400" text-anchor="start" fill="#152f42">Soleus</text>
+<line x1="365.06" x2="708.13" y1="499" y2="499" stroke="#8499a7" stroke-width="3"/>
+<line x1="365.06" x2="365.06" y1="493" y2="505" stroke="#8499a7" stroke-width="2"/>
+<line x1="708.13" x2="708.13" y1="493" y2="505" stroke="#8499a7" stroke-width="2"/>
+<line x1="406.74" x2="677.61" y1="499" y2="499" stroke="#445e70" stroke-width="13"/>
+<text x="990" y="505" font-size="17" font-weight="700" text-anchor="middle" fill="#445e70">9.2–60.3%</text>
+<line x1="38.00" x2="1060.00" y1="354" y2="354" stroke="#d4dfe4" stroke-width="1"/>
+<line x1="38.00" x2="1060.00" y1="546" y2="546" stroke="#d4dfe4" stroke-width="1"/>
+<text x="38" y="579" font-size="17" font-weight="700" text-anchor="start" fill="#152f42">Ranges describe the plotted fibers under common weighting. They do not measure uncertainty across mice.</text>
+<text x="38" y="610" font-size="16" font-weight="400" text-anchor="start" fill="#445e70">The 50% line marks a majority. It is not a null model. The two strains were evaluated at different ages.</text>
+<text x="38" y="649" font-size="15" font-weight="400" text-anchor="start" fill="#445e70">P61g   /   Derived from Molotsky et al. (2022), Fig. 8B–O   /   Nine graph calibrations   /   Preliminary</text>
+</g></svg>
