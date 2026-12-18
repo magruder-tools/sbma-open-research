@@ -1,0 +1,11 @@
+setting,max_removed_newly_active,gap_lower_bound
+11DB_24,0,0.1957027
+11DB_24,4,-0.3211068
+11DB_24,6,-0.6238095
+11DB_24,10,-1.3463902
+switch_48_to_72,0,0.7691984
+switch_48_to_72,4,0.0197412
+switch_48_to_72,5,-0.1776965
+switch_48_to_72,6,-0.3794263
+switch_48_to_72,8,-0.7963345
+switch_48_to_72,14,-2.1661757

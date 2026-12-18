@@ -1,0 +1,8 @@
+study,trough,next,trough_cutoff,next_cutoff,universe,n_below,n_above,n_both_min,rebound_min
+06DB,12,24,median,p25,99,49,74,24,0.829
+06DB,12,24,p75,p25,99,74,74,49,0.019
+06DB,12,24,p75,median,99,74,49,24,0.739
+06DB,36,48,median,p25,99,49,73,23,0.709
+06DB,36,48,p75,median,99,73,49,23,0.349
+11DB,24,48,median,p25,42,21,31,10,0.18
+11DB,24,48,p75,median,42,31,21,10,0.25

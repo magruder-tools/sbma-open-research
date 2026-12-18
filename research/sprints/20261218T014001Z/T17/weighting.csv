@@ -1,0 +1,7 @@
+metric,convention,estimate_or_db_min,se_or_db_max,lo95,hi95
+QOL,raw_test_baseline,-0.7060386,-0.7055556,,
+QMG,raw_test_baseline,0.2866911,0.2871795,,
+contrast,change48,0.6392235,0.317688,0.0079843,1.2704628
+contrast,change144,0.5650616,0.2789535,0.010787,1.1193362
+contrast,baseline144,0.4434233,0.2298241,-0.0132322,0.9000788
+contrast,equal_weight,1.3923519,0.7450175,-0.087982,2.8726859

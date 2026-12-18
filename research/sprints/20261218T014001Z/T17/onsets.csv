@@ -1,0 +1,13 @@
+pool,n,event,overall,d0_83,d84_167,d168_251
+active_all,240,hot_flush,38,12,10,0
+active_all,240,libido_decreased,14,14,0,0
+active_all,240,nasopharyngitis,111,29,27,21
+active_all,240,any,226,128,117,109
+active_blind,142,hot_flush,16,8,6,0
+active_blind,142,libido_decreased,8,8,0,0
+active_blind,142,nasopharyngitis,50,22,17,14
+active_blind,142,any,116,81,70,59
+placebo_blind,141,hot_flush,3,1,0,0
+placebo_blind,141,libido_decreased,0,0,0,0
+placebo_blind,141,nasopharyngitis,45,21,12,11
+placebo_blind,141,any,113,66,64,45

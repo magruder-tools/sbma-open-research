@@ -1,0 +1,4 @@
+study,trough,next,universe,n_dip,n_next_at_least_median,overlap_min,rebound_min
+06DB,12,24,99,74,49,24,0.739
+06DB,36,48,99,73,49,23,0.349
+11DB,24,48,42,31,21,10,0.25

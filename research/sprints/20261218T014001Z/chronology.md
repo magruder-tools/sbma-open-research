@@ -114,6 +114,8 @@
 
 - [An external tissue challenge](muscle/M08.md) and [a false positive](muscle/M08b.md) · M08. A narrow panel fails under broader testing. [Equal transcript windows](muscle/M09a.md) and [acute injury controls](muscle/M09bc.md) · M09a–c. Dated correction to the M01/M02 interpretation.
 
+- [Quality of life at two start dates](T17/) · T17. A second blinded comparison weakens the case. [A schedule change predicted a testosterone dip](T18/) · T18. The week-24 prediction held but two other visits remain unresolved.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
