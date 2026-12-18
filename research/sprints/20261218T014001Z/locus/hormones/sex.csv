@@ -1,0 +1,5 @@
+group,n,covered,male_pos,positive_p5,positive_p23,negative_p5,median
+40,40,40,39,38,37,0,0.36289276
+others,2874,2663,1491,1186,827,850,0.020874688
+positive_37,37,37,36,35,34,0,0.36069333
+opposite,8,8,7,6,2,0,0.073089417

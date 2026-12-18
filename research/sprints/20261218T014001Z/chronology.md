@@ -262,6 +262,8 @@
 
 - [A measured-filtration test and a 69-row assay audit](locus/measured/) · L11a–f · prediction failed, denominator and probe checks
 
+- [Hormone treatment lowers two SBMA markers](locus/hormones/) · L12a/b/e/f/g · independent intervention, negative panel comparison, assay checks
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
