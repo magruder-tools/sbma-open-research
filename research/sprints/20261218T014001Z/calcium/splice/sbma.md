@@ -45,3 +45,5 @@ python -B verify.py cache local results --fetch
 ```
 
 The broad screen retains at least one exact 20-base match to either path or strand. Each requested signature contains one, verified by construction. Only exact calls are retained for the main comparison. The four widths, two quality settings, full, half and duplicate-collapsed sets and all comparison results are regenerated. Reuse these caches only with this version of the screen. Group totals and the arithmetic mean of the library percentages differ slightly.
+
+**21:43 UTC follow-up.** [A second model and two earlier ages](ages.md). Relative support is stronger than evidence for any absolute increase.

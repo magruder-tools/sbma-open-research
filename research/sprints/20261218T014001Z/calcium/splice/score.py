@@ -47,12 +47,13 @@ def automaton(d,widths):
     return a
 
 
-def sample(run,p,a):
+def sample(run,p,a,skip=0,extent=N):
     cnt=Counter()
     seen=set()
     with gzip.open(p/(run+'.matches.jsonl.gz'),'rt') as h:
         for line in h:
             j,s,t,q,w=json.loads(line)
+            if not skip<j<=skip+extent:continue
             matches={}
             for i,(bases,phred) in enumerate([(s,q),(t,w)]):
                 for end,(k,key,n) in a.iter(bases):
@@ -72,7 +73,7 @@ def sample(run,p,a):
                 elif overlap:
                     x.add('union')
                     if len(overlap)==2:x.add('both')
-                for part in ['whole','early' if j<=N//2 else 'late']+(['unique'] if new else []):
+                for part in ['whole','early' if j<=skip+extent//2 else 'late']+(['unique'] if new else []):
                     cnt.update((k,Q,part,name) for name in x)
     return cnt
 
