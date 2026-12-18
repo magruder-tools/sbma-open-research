@@ -1,0 +1,31 @@
+24 months. Published paper counts and SDs
+5 7 Welch difference, SE, 95% interval, P 0.39 0.289788 -0.25965 1.03965 0.20938
+5 7 pooled difference, SE, 95% interval, P 0.39 0.298338 -0.274739 1.054739 0.220389
+Registry rounded SDs with either published or displayed registry counts
+5 7 Welch difference, SE, 95% interval, P 0.39 0.29277 -0.27493 1.05493 0.216398
+5 7 pooled difference, SE, 95% interval, P 0.39 0.29277 -0.262332 1.042332 0.212388
+23 21 Welch difference, SE, 95% interval, P 0.39 0.150912 0.08537 0.69463 0.013358
+23 21 pooled difference, SE, 95% interval, P 0.39 0.150912 0.085448 0.694552 0.013325
+For each denominator pair, range stress across rounded input extremes
+5 7 conservative Welch P interval 0.159958 0.3034
+23 21 conservative Welch P interval 0.005245 0.033085
+placebo half of relative change, original, minus one, reversed score -7.2207 -9.9251 19.9248
+active half of relative change, original, minus one, reversed score -1.897 -2.6022 5.3435
+grid 1/ 6
+paper mean and SD compatible in necessary test 6 3.67 True
+paper mean and SD compatible in necessary test 9 3.69 True
+paper mean and SD compatible in necessary test 5 -0.53 True
+paper mean and SD compatible in necessary test 7 -0.14 True
+registry mean -0.25 baseline subset denominators passing [2, 4, 6] registry n passes True
+registry mean 0.06 baseline subset denominators passing [3, 6, 8, 9] registry n passes True
+registry mean -0.53 baseline subset denominators passing [5, 6] registry n passes True
+registry mean -0.14 baseline subset denominators passing [6, 7] registry n passes True
+grid 1/ 12
+paper mean and SD compatible in necessary test 6 3.67 True
+paper mean and SD compatible in necessary test 9 3.69 True
+paper mean and SD compatible in necessary test 5 -0.53 True
+paper mean and SD compatible in necessary test 7 -0.14 True
+registry mean -0.25 baseline subset denominators passing [2, 3, 4, 5, 6] registry n passes True
+registry mean 0.06 baseline subset denominators passing [3, 4, 6, 7, 8, 9] registry n passes True
+registry mean -0.53 baseline subset denominators passing [3, 5, 6] registry n passes True
+registry mean -0.14 baseline subset denominators passing [3, 6, 7, 8, 9] registry n passes True

@@ -186,6 +186,8 @@
 
 - [What correlated diagnoses can do](diagnoses/dependence.md) · G11f. Three simulations fit the same broad distribution but yield different tail frequencies.
 
+- [Swallowing trial denominators](bulbar/film_trial.md) · W15. A recovered journal appendix separates 44 month-24 examinations from 12 participants with baseline changes.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.
