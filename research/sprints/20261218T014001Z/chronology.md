@@ -154,6 +154,8 @@
 
 - [Which bone scans agree?](bone/) · B08b. Regional contrasts, category sensitivity and a same-person US calibration.
 
+- [Injury recall and support during recovery](falls/injury.md) · B08e–f. A three-event cap does not explain the full pattern under simple event sampling.
+
 ## Opening tests
 
 **G01 · 01:42 UTC · Forecast, no new result yet.** How much of a population count of expanded androgen receptor alleles survives an assay check? [GE-01 to GE-05](../../genetic-evidence/) and the [review notes](../../review-notes.md#ge-01) already document threshold sensitivity, different eligible sets and a large UK Biobank exome/genome discrepancy. Repeating the marginal ratios would add little.

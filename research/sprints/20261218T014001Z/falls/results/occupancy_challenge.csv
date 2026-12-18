@@ -1,0 +1,17 @@
+analysis,feasible,metric,lower,upper
+hidden_table,3691,all_triples,43,49
+hidden_table,3691,injured_events_in_triples,60,79
+hidden_table,3691,untouched_triples,0,1
+hidden_table,3691,triple_tail,0.0001484920884,0.0675654096
+hidden_table,3691,pooled_by_number,4.864323047e-05,0.01263027104
+hidden_table,3691,frequency_by_number,3.56410406e-06,0.01194097197
+hidden_table,3691,pooled_by_number_beta54,1.469225779e-06,0.0008510755176
+hidden_table,3691,frequency_by_number_beta54,1.059225433e-07,0.0008925386296
+hidden_table,3691,pooled_by_number_beta11,3.038741113e-11,1.382695323e-07
+hidden_table,3691,frequency_by_number_beta11,2.919386183e-12,1.952883788e-07
+selection,12,P1,0.0001006178397,0.002081821754
+selection,12,P2,0.004011104087,0.04052102712
+selection,12,P4,0.04384669619,0.2296606623
+selection,12,P8,0.1842288701,0.5544628492
+selection,12,lambda_at_0.05,2.134834913,4.204995858
+selection,12,lambda_at_0.5,7.129163093,20.66323421

@@ -1,0 +1,10 @@
+type,events,at_least,min_people,max_people
+grabbed_or_held,59,1,20,51
+grabbed_or_held,59,2,4,29
+grabbed_or_held,59,3,0,19
+grabbed_or_held_or_aid,89,1,30,51
+grabbed_or_held_or_aid,89,2,19,44
+grabbed_or_held_or_aid,89,3,0,29
+independent,33,1,11,33
+independent,33,2,0,16
+independent,33,3,0,11

@@ -65,6 +65,8 @@ A small [force-platform study, n=7, abstract](https://pubmed.ncbi.nlm.nih.gov/31
 
 The most informative existing-data check would be a deidentified aggregate activity-by-cause table for each outcome, with the 11-record residual clarified and within-person estimates reported separately. For future observations, use the same neutral questions for both outcomes. Record activity, first physical event, support or aid, whether the person recovered, injury and observation time. Count all episodes or document an explicit sampling rule. Restrict the key comparison to the same person and activity. If the weakness contrast vanishes, activity or labeling gains support. If observed leg buckling still distinguishes non-recovery from recovery under comparable conditions, a biomechanical explanation becomes more credible. No intervention or individual risk rule follows from the current margins.
 
+[B08e–f · Why did nearly everyone describe an injury?](injury.md)
+
 ## Reproduction
 
 Run `python3 src/recall.py` with Python 3.9+ to regenerate [eight aggregate tables](results). [Source hashes](source_hashes.tsv) include both public figure files. Their repository filenames run in reverse figure order. [Forecast log](forecasts.md) records that the label and activity tests were developed after viewing the margins. [Outcome notes](outcomes.md) retain discarded alternatives.
