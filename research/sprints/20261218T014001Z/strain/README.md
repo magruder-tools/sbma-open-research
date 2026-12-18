@@ -1,6 +1,6 @@
 # Mouse strain markers raise a second question about the quadriceps controls
 
-**X10a–f and X11a–d · 18 December 2026 UTC · AI-assisted, preliminary.** [Prediction and failed calibration](forecast.md) · [Expression](expression.md) · [Sparse muscle subset](mixed.md) · [Methods and replay](methods.md)
+**X10a–f and X11a–d · 18 December 2026 UTC · AI-assisted, preliminary.** [Prediction and failed calibration](forecast.md) · [Expression](expression.md) · [Muscle traces](trace.md) · [Earlier prediction](mixed.md) · [Methods and replay](methods.md)
 
 **Before choosing SBMA targets from the 674-gene recovery list, verify the source of the RNA used for Fig. 7.** All 12 [GSE193539](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193539) sample descriptions specify C57BL/6 quadriceps. At hundreds of **the same positions** in expressed mouse genes, the four nominal wild-type libraries overwhelmingly show an alternative mouse strain's base. The other eight libraries overwhelmingly show the C57BL/6 reference base. This is hard to explain by disease changing how much a muscle gene is expressed.
 
