@@ -2,12 +2,16 @@
 
 **AI-assisted, preliminary research** · 18 December 2026 · Run `20261218T014001Z` · [Starting commit](https://github.com/magruder-tools/sbma-open-research/commit/589373d244c5d0f43178b2bf9c33a90bf02e11e1)
 
+**[Start here · Decisions, objections and the next investigation](brief.md)**
+
 [Decision register](register/) · [All findings, predictions and revisions](chronology.md) · [Independent starting assessment](fresh.md)
 
 ## Decisions under review
 
 | Question | Working conclusion | Evidence |
 |---|---|---|
+| Do the largest apparent expression changes survive direct checks? | The Chua study’s processed Gapdh ratio and a read check disagree. In a separate fly study, shared libraries inflate apparent reversal. | [H10](sumo/) · [H09](fly/) |
+| How much SERCA1 exon skipping is there? | A small relative enrichment in a second model depends on the adult denominator. Check early time points and the prior null. | [P65d](calcium/splice/sbma.md) · [P65g,i](calcium/splice/ages.md) · [P65h,j,k](calcium/splice/channel.md) |
 | Do the muscle transcripts encode what their labels imply? | An exact EDA-A2 coding sequence appears in neonatal mouse muscle despite missing starts in the models. A small Uchl1 exon disappears during alignment. | [P60i,j and P63q,r](ligand/segments/raw.md) · [P65 splice controls](calcium/splice/) |
 | Does a shift to larger fibers predict stronger grip? | Two compounds shift the plotted size distribution in SBMA mice. Their grip trajectories differ. Check cage allocation and treated muscle physiology. | [P63a,e,f](calcium/trial/) · [P63d](calcium/trial/display.md) |
 | Can fiber composition explain higher SLN and lower SERCA1? | Distinguish IIa from IIx. Changing the fast-fiber mix can reproduce the RNA directions. Protein magnitudes remain unresolved. | [P61k–n](calcium/) · [P61o–s](calcium/mixture.md) · [P62a–f](calcium/single/) · [Mouse findings](junction/) |
