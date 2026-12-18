@@ -62,3 +62,5 @@ Kawase reports 18/109 at or below a baseline T-score of −2.5 and 27/109 report
 The original studies support investigating regional differences. They leave unresolved whether limb loading, bone structure, body composition, spinal artifacts or falls drive the pattern. The most informative follow-up is a paired analysis reporting scan regions, side selection, exclusions, normative reference, age-appropriate scores, site covariance and fractures by location with contemporaneous fall exposure. Test whether regional measures add information to central DXA and mobility measures. Whole-body regional DXA cannot by itself demonstrate cortical-selective loss.
 
 [Methods and verification](METHODS.md) · [Forecasts](forecasts.md) · [Results](results) · [Public-source hashes](source_hashes.tsv)
+
+[Related B08c check of the baseline functional rows](tables/)

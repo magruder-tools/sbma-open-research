@@ -1,0 +1,9 @@
+endpoint,source,total,min_paired,max_paired,reported,minimum_other_exclusions
+tongue,main,109,104,104,104,0
+tongue,subgroups,109,104,104,104,0
+mQMG,main,109,104,104,103,1
+mQMG,subgroups,109,104,104,103,1
+walk,main,108,103,104,98,5
+walk,subgroups,102,97,102,98,0
+rise,main,102,97,102,99,0
+rise,subgroups,103,98,103,99,0
