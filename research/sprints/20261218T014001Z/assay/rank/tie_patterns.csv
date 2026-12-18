@@ -1,0 +1,5 @@
+n,k,nonconstant_patterns,min_extreme_arrangements,least_p,largest_abs_rho,patterns_permit_nominal,patterns_permit_40,patterns_permit_320
+14,1,8191,1,0.07142857142857142,1.0,0,0,0
+14,2,8191,1,0.005494505494505495,1.0,7912,0,0
+14,3,8191,1,0.0004578754578754579,1.0,8173,4928,0
+14,4,8191,1,4.1625041625041625e-05,1.0,8187,8018,3660
