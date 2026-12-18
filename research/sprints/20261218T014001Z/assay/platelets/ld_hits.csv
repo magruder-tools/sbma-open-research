@@ -1,0 +1,256 @@
+ld,name,opposite,rep,clusters,triple,region
+exact,ACTN2,False,True,0,0,
+exact,ADAMTS8,False,False,0,0,
+exact,ART3,False,True,0,0,
+exact,CA3,False,True,1,0,rs3811444
+exact,CAPN3,False,True,0,0,
+exact,CDC37,True,False,1,1,rs1354034
+exact,CHCHD10,False,True,0,0,
+exact,CORO6,False,True,0,0,
+exact,CSRP3,False,True,0,0,
+exact,DMD,False,True,0,0,
+exact,DTNB,False,True,0,0,
+exact,DUSP29,False,True,0,0,
+exact,EDA2R,False,True,0,0,
+exact,ENO3,False,True,0,0,
+exact,ENPP2,False,False,0,0,
+exact,FABP3,False,True,0,0,
+exact,GOT1,False,True,0,0,
+exact,HGS,True,True,3,2,rs1354034 / rs342293 / rs3811444
+exact,HHEX,True,True,1,1,rs6993770
+exact,HSPA2,False,True,0,0,
+exact,HSPB6,False,True,0,0,
+exact,IDI2,False,True,0,0,
+exact,KLHL41,False,True,0,0,
+exact,MB,False,True,0,0,
+exact,MEGF10,False,True,0,0,
+exact,MSTN,False,True,0,0,
+exact,MYBPC1,False,True,0,0,
+exact,MYBPC2,False,True,0,0,
+exact,MYL1,False,True,0,0,
+exact,MYL3,False,True,0,0,
+exact,MYLPF,False,True,0,0,
+exact,MYOM2,False,True,0,0,
+exact,MYOM3,False,True,0,0,
+exact,NARS1,True,False,1,1,rs1354034
+exact,NDUFS6,False,True,0,0,
+exact,NEB,False,True,0,0,
+exact,NGRN,False,True,0,0,
+exact,NOS1,False,True,0,0,
+exact,NUDT5,True,True,1,1,rs1354034
+exact,OTUD7B,True,True,2,2,rs1354034 / rs6993770
+exact,PHOSPHO1,False,True,0,0,
+exact,RBFOX3,False,True,0,0,
+exact,RGMA,False,True,1,0,rs1260326
+exact,SORBS1,False,True,0,0,
+exact,SSNA1,True,True,1,1,rs1354034
+exact,THOP1,False,True,0,0,
+exact,TNNI3,False,False,0,0,
+exact,TPM3,False,True,0,0,
+exact,TTN,False,True,0,0,
+exact,UFD1,True,True,0,0,
+exact,USP28,False,True,0,0,
+1,ACTN2,False,True,0,0,
+1,ADAMTS8,False,False,0,0,
+1,ART3,False,True,0,0,
+1,CA3,False,True,1,0,rs3811444
+1,CAPN3,False,True,0,0,
+1,CDC37,True,False,2,2,rs1354034 / rs342293
+1,CHCHD10,False,True,0,0,
+1,CORO6,False,True,0,0,
+1,CSRP3,False,True,0,0,
+1,DMD,False,True,0,0,
+1,DTNB,False,True,0,0,
+1,DUSP29,False,True,0,0,
+1,EDA2R,False,True,0,0,
+1,ENO3,False,True,0,0,
+1,ENPP2,False,False,0,0,
+1,FABP3,False,True,0,0,
+1,GOT1,False,True,0,0,
+1,HGS,True,True,3,2,rs1354034 / rs342293 / rs3811444
+1,HHEX,True,True,1,1,rs6993770
+1,HSPA2,False,True,0,0,
+1,HSPB6,False,True,0,0,
+1,IDI2,False,True,0,0,
+1,KLHL41,False,True,0,0,
+1,MB,False,True,0,0,
+1,MEGF10,False,True,0,0,
+1,MSTN,False,True,0,0,
+1,MYBPC1,False,True,0,0,
+1,MYBPC2,False,True,0,0,
+1,MYL1,False,True,0,0,
+1,MYL3,False,True,0,0,
+1,MYLPF,False,True,0,0,
+1,MYOM2,False,True,0,0,
+1,MYOM3,False,True,0,0,
+1,NARS1,True,False,2,1,rs10876550 / rs1354034
+1,NDUFS6,False,True,0,0,
+1,NEB,False,True,0,0,
+1,NGRN,False,True,0,0,
+1,NOS1,False,True,0,0,
+1,NUDT5,True,True,2,1,rs10876550 / rs1354034
+1,OTUD7B,True,True,2,2,rs1354034 / rs6993770
+1,PHOSPHO1,False,True,0,0,
+1,RBFOX3,False,True,0,0,
+1,RGMA,False,True,1,0,rs1260326
+1,SORBS1,False,True,0,0,
+1,SSNA1,True,True,2,2,rs1354034 / rs342293
+1,THOP1,False,True,0,0,
+1,TNNI3,False,False,0,0,
+1,TPM3,False,True,0,0,
+1,TTN,False,True,0,0,
+1,UFD1,True,True,1,1,rs342293
+1,USP28,False,True,0,0,
+0.95,ACTN2,False,True,0,0,
+0.95,ADAMTS8,False,False,0,0,
+0.95,ART3,False,True,0,0,
+0.95,CA3,False,True,1,0,rs3811444
+0.95,CAPN3,False,True,0,0,
+0.95,CDC37,True,False,2,2,rs1354034 / rs342275 rs342293
+0.95,CHCHD10,False,True,0,0,
+0.95,CORO6,False,True,0,0,
+0.95,CSRP3,False,True,0,0,
+0.95,DMD,False,True,0,0,
+0.95,DTNB,False,True,0,0,
+0.95,DUSP29,False,True,0,0,
+0.95,EDA2R,False,True,0,0,
+0.95,ENO3,False,True,0,0,
+0.95,ENPP2,False,False,0,0,
+0.95,FABP3,False,True,0,0,
+0.95,GOT1,False,True,0,0,
+0.95,HGS,True,True,3,2,rs1354034 / rs342275 rs342293 / rs3811444
+0.95,HHEX,True,True,1,1,rs6993770
+0.95,HSPA2,False,True,0,0,
+0.95,HSPB6,False,True,0,0,
+0.95,IDI2,False,True,0,0,
+0.95,KLHL41,False,True,0,0,
+0.95,MB,False,True,0,0,
+0.95,MEGF10,False,True,0,0,
+0.95,MSTN,False,True,0,0,
+0.95,MYBPC1,False,True,0,0,
+0.95,MYBPC2,False,True,0,0,
+0.95,MYL1,False,True,0,0,
+0.95,MYL3,False,True,0,0,
+0.95,MYLPF,False,True,0,0,
+0.95,MYOM2,False,True,0,0,
+0.95,MYOM3,False,True,0,0,
+0.95,NARS1,True,False,2,1,rs10876550 / rs1354034
+0.95,NDUFS6,False,True,0,0,
+0.95,NEB,False,True,0,0,
+0.95,NGRN,False,True,0,0,
+0.95,NOS1,False,True,0,0,
+0.95,NUDT5,True,True,2,1,rs10876550 / rs1354034
+0.95,OTUD7B,True,True,2,2,rs1354034 / rs6993770
+0.95,PHOSPHO1,False,True,0,0,
+0.95,RBFOX3,False,True,0,0,
+0.95,RGMA,False,True,1,0,rs1260326
+0.95,SORBS1,False,True,0,0,
+0.95,SSNA1,True,True,2,2,rs1354034 / rs342275 rs342293
+0.95,THOP1,False,True,0,0,
+0.95,TNNI3,False,False,0,0,
+0.95,TPM3,False,True,0,0,
+0.95,TTN,False,True,0,0,
+0.95,UFD1,True,True,1,1,rs342275 rs342293
+0.95,USP28,False,True,0,0,
+0.9,ACTN2,False,True,0,0,
+0.9,ADAMTS8,False,False,0,0,
+0.9,ART3,False,True,0,0,
+0.9,CA3,False,True,1,0,rs3811444
+0.9,CAPN3,False,True,0,0,
+0.9,CDC37,True,False,2,2,rs1354034 / rs342275 rs342293
+0.9,CHCHD10,False,True,0,0,
+0.9,CORO6,False,True,0,0,
+0.9,CSRP3,False,True,0,0,
+0.9,DMD,False,True,0,0,
+0.9,DTNB,False,True,0,0,
+0.9,DUSP29,False,True,0,0,
+0.9,EDA2R,False,True,0,0,
+0.9,ENO3,False,True,0,0,
+0.9,ENPP2,False,False,0,0,
+0.9,FABP3,False,True,0,0,
+0.9,GOT1,False,True,0,0,
+0.9,HGS,True,True,3,2,rs1354034 / rs342275 rs342293 / rs3811444
+0.9,HHEX,True,True,1,1,rs6993770
+0.9,HSPA2,False,True,0,0,
+0.9,HSPB6,False,True,0,0,
+0.9,IDI2,False,True,0,0,
+0.9,KLHL41,False,True,0,0,
+0.9,MB,False,True,0,0,
+0.9,MEGF10,False,True,0,0,
+0.9,MSTN,False,True,0,0,
+0.9,MYBPC1,False,True,0,0,
+0.9,MYBPC2,False,True,0,0,
+0.9,MYL1,False,True,0,0,
+0.9,MYL3,False,True,0,0,
+0.9,MYLPF,False,True,0,0,
+0.9,MYOM2,False,True,0,0,
+0.9,MYOM3,False,True,0,0,
+0.9,NARS1,True,False,2,1,rs10876550 / rs1354034
+0.9,NDUFS6,False,True,0,0,
+0.9,NEB,False,True,0,0,
+0.9,NGRN,False,True,0,0,
+0.9,NOS1,False,True,0,0,
+0.9,NUDT5,True,True,2,1,rs10876550 / rs1354034
+0.9,OTUD7B,True,True,2,2,rs1354034 / rs6993770
+0.9,PHOSPHO1,False,True,0,0,
+0.9,RBFOX3,False,True,0,0,
+0.9,RGMA,False,True,1,0,rs1260326
+0.9,SORBS1,False,True,0,0,
+0.9,SSNA1,True,True,2,2,rs1354034 / rs342275 rs342293
+0.9,THOP1,False,True,0,0,
+0.9,TNNI3,False,False,0,0,
+0.9,TPM3,False,True,0,0,
+0.9,TTN,False,True,0,0,
+0.9,UFD1,True,True,1,1,rs342275 rs342293
+0.9,USP28,False,True,0,0,
+0.8,ACTN2,False,True,0,0,
+0.8,ADAMTS8,False,False,0,0,
+0.8,ART3,False,True,0,0,
+0.8,CA3,False,True,2,0,rs3811444 / rs9399137
+0.8,CAPN3,False,True,0,0,
+0.8,CDC37,True,False,2,2,rs1354034 / rs342275 rs342293
+0.8,CHCHD10,False,True,0,0,
+0.8,CORO6,False,True,0,0,
+0.8,CSRP3,False,True,0,0,
+0.8,DMD,False,True,0,0,
+0.8,DTNB,False,True,0,0,
+0.8,DUSP29,False,True,0,0,
+0.8,EDA2R,False,True,0,0,
+0.8,ENO3,False,True,0,0,
+0.8,ENPP2,False,False,0,0,
+0.8,FABP3,False,True,0,0,
+0.8,GOT1,False,True,0,0,
+0.8,HGS,True,True,3,2,rs1354034 / rs342275 rs342293 / rs3811444
+0.8,HHEX,True,True,1,1,rs6993770
+0.8,HSPA2,False,True,0,0,
+0.8,HSPB6,False,True,0,0,
+0.8,IDI2,False,True,0,0,
+0.8,KLHL41,False,True,0,0,
+0.8,MB,False,True,0,0,
+0.8,MEGF10,False,True,0,0,
+0.8,MSTN,False,True,0,0,
+0.8,MYBPC1,False,True,0,0,
+0.8,MYBPC2,False,True,0,0,
+0.8,MYL1,False,True,0,0,
+0.8,MYL3,False,True,0,0,
+0.8,MYLPF,False,True,0,0,
+0.8,MYOM2,False,True,0,0,
+0.8,MYOM3,False,True,0,0,
+0.8,NARS1,True,False,2,1,rs10876550 / rs1354034
+0.8,NDUFS6,False,True,0,0,
+0.8,NEB,False,True,0,0,
+0.8,NGRN,False,True,0,0,
+0.8,NOS1,False,True,0,0,
+0.8,NUDT5,True,True,2,1,rs10876550 / rs1354034
+0.8,OTUD7B,True,True,2,2,rs1354034 / rs6993770
+0.8,PHOSPHO1,False,True,0,0,
+0.8,RBFOX3,False,True,0,0,
+0.8,RGMA,False,True,1,0,rs1260326
+0.8,SORBS1,False,True,0,0,
+0.8,SSNA1,True,True,2,2,rs1354034 / rs342275 rs342293
+0.8,THOP1,False,True,0,0,
+0.8,TNNI3,False,False,0,0,
+0.8,TPM3,False,True,0,0,
+0.8,TTN,False,True,0,0,
+0.8,UFD1,True,True,1,1,rs342275 rs342293
+0.8,USP28,False,True,0,0,
