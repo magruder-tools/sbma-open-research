@@ -1,0 +1,13 @@
+extra_near_in_selected,near_selected,near_other,probability_model_admissible,implied_other_weakness,strict_integer_reversals
+0,66,87,True,0.02902403899,56
+1,67,86,True,0.02186161821,28
+2,68,85,True,0.01444788442,26
+3,69,84,True,0.006769374416,0
+4,70,83,False,-0.00118835413,0
+5,71,82,False,-0.009440813362,0
+6,72,81,False,-0.01800468615,0
+7,73,80,False,-0.02689793866,0
+8,74,79,False,-0.03613994617,0
+9,75,78,False,-0.04575163399,0
+10,76,77,False,-0.05575563559,0
+11,77,76,False,-0.06617647059,0

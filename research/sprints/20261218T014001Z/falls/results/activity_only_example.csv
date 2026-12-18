@@ -1,0 +1,4 @@
+label,probability_in_selected,probability_in_other,minimum_range_for_exact_marginal_fit
+weakness,0.5374986153,0.02902403899,0.5084745763
+balance,0.08308408109,0.5576603523,0.4745762712
+other,0.3794173036,0.4133156087,0.03389830508
