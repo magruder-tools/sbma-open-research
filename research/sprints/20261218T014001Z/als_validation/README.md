@@ -21,6 +21,8 @@ A deliberately crude check ranks tube and age-precision categories by case fract
 
 The ten are ACTN2, ART3, CA3, CSRP3, DUSP29, EDA2R, HSPB6, MEGF10, MYOM3 and NEB. Good separation persists when comparing people within the same sex and tube. These are estimates for new fits using the published list. None independently validates the choice of that list. The original authors tested removal of NEFL. The reverse question here is how much adding 16 other proteins buys.
 
+[P52f–h](collection/) show how well the proteins themselves identify the collection system on held-out plates. [P53](operating/) reconstructs operating counts, including the separate UKB comparison group. [P54](timing/) checks the timing model.
+
 ## P52c · Where does the apparent gain over raw NEFL arise?
 
 ![Difference in AUC and its uncertainty by matching status](pairs.svg)
