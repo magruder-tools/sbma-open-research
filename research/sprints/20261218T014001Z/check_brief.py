@@ -33,6 +33,11 @@ for subset, expected in [('Totally', [284, 273, 49, 36, 17]), ('all', [673, 662,
               for refs in [('W',), ('Mveh',), ('midWT',), ('Mveh', 'midWT')]]
     check('X02 ' + subset + ' eligible, own, male vehicle, two-month, both', [len(keep), *counts], expected)
 
+background = {r['genes']: r for r in rows('comparator/results/background.csv') if r['reference'] == 'Mveh'}
+check('X02 follow-up, farther from male vehicle, listed and unlisted expressed genes',
+      [int(background[g][k]) for g in ('listed_expressed', 'unlisted_expressed') for k in ('farther', 'n')],
+      [444, 507, 10748, 13336])
+
 effect = next(r for r in rows('muscle/results/workbook_overlap.csv')
               if r['age_month'] == '2' and r['subset'] == 'all')
 check('M06 eight weeks, same direction among overlapping rescues',

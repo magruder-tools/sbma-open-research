@@ -1,0 +1,11 @@
+reference,genes,n,farther,farther_pct,median_abs_D,median_abs_T
+W,listed_total,284,11,3.9,1.912,0.396
+W,listed_all,673,11,1.6,3.633,1.583
+W,listed_expressed,507,10,2.0,4.483,2.353
+W,unlisted_matched,3147,1164,37.0,2.146,1.79
+W,unlisted_expressed,13336,4717,35.4,1.739,1.161
+Mveh,listed_total,284,236,83.1,0.349,1.682
+Mveh,listed_all,673,543,80.7,0.387,1.64
+Mveh,listed_expressed,507,444,87.6,0.403,2.153
+Mveh,unlisted_matched,3147,2320,73.7,0.298,0.873
+Mveh,unlisted_expressed,13336,10748,80.6,0.293,1.028

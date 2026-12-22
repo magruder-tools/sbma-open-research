@@ -41,6 +41,22 @@ Among all evaluable total **and** partial recoveries, 662/673 pass against W, 13
 * Seven further single references give 44/284 at one month, 52/284 in female vehicle, 47/283 and 52/279 in two related experiments, and 62, 68 and 71 of 284 in the 5-, 26- and 52-week groups of a knock-in series. Muscle, strain, age and platform differ. The metadata ambiguities of GSE185977 are discussed in [M05a](../muscle/M05.md).
 * **Calibration.** The external WT profiles differ by 0.31 log₂ units at the median among the 284. When a real two-month WT is held out and male vehicle is used instead, 234/283 nonzero matched mutant contrasts retain their sign. Among those with a matched absolute change greater than one log₂ unit, 102/104 keep it. This helps establish transfer of large directions, while illustrating the risk with smaller effects. It does not establish the accuracy of an external rescue estimate. [Reference errors](results/calibration.csv) · [Transfer checks](results/transfer.csv)
 
+## How do genes off the list behave?
+
+**Added 21 December 2026, AI-assisted and post hoc.** The comparison above had no background rate. We asked how many genes end up farther from the reference after nominal treatment, for genes on and off the published list. This uses one outside reference, male vehicle quadriceps, and does not repeat the two-month comparison.
+
+| Genes with at least 5 CPM in any library | n | Farther from original W | Farther from male vehicle |
+|---|---:|---:|---:|
+| Total and partial rescues | 507 | 2.0% | **87.6%** |
+| Off the list, matched on expression in D and male vehicle | 3,147 | 37.0% | **73.7%** |
+| Off the list, all | 13,336 | 35.4% | **80.6%** |
+
+* **What it adds.** The nominal treated libraries sit farther than the saline libraries from outside muscle across most expressed genes. The loss of apparent recovery is therefore largely a broad difference between groups, somewhat stronger among listed genes.
+* **What stays the same.** The listed genes still show no preferential recovery toward outside muscle. The counts of 273, 49, 36 and 17 are unchanged.
+* **What it cannot separate.** Treatment, tissue composition, sample identity and batch could each produce a broad shift. Genes move together, so these percentages carry no P values. Do not read them as evidence of harm from treatment.
+
+Without the 5 CPM filter, 543 of 673 listed genes (80.7%) are farther from male vehicle. [All results](results/background.csv) · [Code](background.py)
+
 ## Sources and verification
 
 * [Prakasam et al. Fig. 7](https://doi.org/10.1038/s41467-023-36186-9), [Supplementary Data 1](https://pmc-oa-opendata.s3.amazonaws.com/PMC9902531.1/41467_2023_36186_MOESM4_ESM.xlsx) sheets 1 and 3 for fold changes and sheet 4 for the original classification. [GSE193539](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193539) raw matrix, first 4, next 3 and last 5 columns according to the published contrast and deposition order. The label caveat is central to the interpretation.
@@ -53,6 +69,7 @@ Among all evaluable total **and** partial recoveries, 662/673 pass against W, 13
 ```sh
 python3 -B baselines.py ../input-cache ../new-results
 python3 -B second.py ../input-cache
+python3 -B background.py ../input-cache ../new-results
 ```
 
 **Current impact 6/10 for deciding whether to prioritize particular mouse genes.** High confidence in the sensitivity calculation, low in the reason for it. This supports the same decision as M05–06. Do not combine the three as separate replications. The best alternative explanation is that unrelated cross-study effects make both external baselines inadequate. Even a perfectly stable value cannot verify the nominal treatment contrast. **Potential 8/10** if a verified sample map and independently assayed matched material lead to a material change in target selection. Reconcile sample identity and reproduce the within-run effects before drawing any inference about functional or therapeutic benefit.
