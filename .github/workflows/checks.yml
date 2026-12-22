@@ -1,0 +1,22 @@
+name: Check saved calculations
+on:
+  push:
+    branches: [main, 'research/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the 57-entry review
+        run: python research/methods/verify_review.py
+      - name: Check each research brief
+        run: |
+          shopt -s globstar nullglob
+          for f in research/sprints/**/check_brief.py; do python "$f"; done
