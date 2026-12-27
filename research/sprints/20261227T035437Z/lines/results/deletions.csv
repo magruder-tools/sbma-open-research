@@ -1,0 +1,11 @@
+mode,statistic,choices,min,q025,median,q975,max,mean
+all,recurrent,6561,0,0,2,7,13,2.46197226
+all,kept_original,6561,0,0,0,1,2,0.317329675
+all,rule,6561,11,16,24,35,44,24.6028045
+all,ctrl_fav,6561,26,28,35,41,42,35.1420515
+all,ctrl_125,6561,16,17,25,31,33,24.6637708
+paired,recurrent,81,0,0,2,6,7,2.08641975
+paired,kept_original,81,0,0,0,1,1,0.296296296
+paired,rule,81,18,20,25,30,32,24.7407407
+paired,ctrl_fav,81,30,30,35,36,36,34
+paired,ctrl_125,81,22,22,25,28,28,24.9382716
