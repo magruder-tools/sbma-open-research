@@ -51,3 +51,9 @@ Run from this directory in the full repository with Python 3.12, pandas, NumPy, 
 python -c 'import cross, pathlib, acquire; p=pathlib.Path("inputs"); p.mkdir(exist_ok=True); acquire.check([v for v in acquire.manifest() if v["key"] in cross.INPUTS],p)'
 python cross.py inputs
 ```
+
+### Independent replay and a denominator discrepancy
+
+A separate reviewer used the two original count matrices and GEO records without the earlier code or results. For the four comparisons involving 52-week AR113Q, treated AR113Q, SCA1 and R6/2, all twelve estimates agree to within **0.035%** after accounting for the library totals used. For example, in treated AR113Q the change in Sln relative to Chrng is 16.7754 when all count rows enter the denominator, versus 16.7698 using 55,258 of 55,492 rows with unique, present gene names. All four target genes have unique names. These sample-specific denominators can affect ratios of group averages. They cancel from the ratio within one sample.
+
+The reviewer omitted one mouse total for the influence check. The main table instead omits one from **each** group together, giving wider possible ranges here. [Independent standard-library code](reconcile.py) reproduces the reviewer's point estimates at their reported precision, the main point estimates and the two-at-a-time extrema. [All 12 comparisons](results/reconcile.csv). Run `python3 reconcile.py inputs` after the commands above. The two calculations use the same animals.
