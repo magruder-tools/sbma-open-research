@@ -47,3 +47,5 @@ Slide 13 also reports that the five largest nuclear mAR decreases were all in th
 The position of the 50% cutoff and treatment allocation matter. The chart can favor treatment on its binary classification while leaving open whether a randomly selected treated observation usually exceeds a randomly selected placebo observation. Neither question is equivalent to the registered protein-change comparison.
 
 **Evidence priority.** High confidence in the arithmetic conditional on the chart reading. Moderate confidence that these figures describe the intended trial subsets. Low confidence about individual agreement, clinical importance or mechanism. The highest-value new information is a blinded, arm-specific joint table with explicit missing categories and continuous paired changes. No individual records are required to check the main counts.
+
+[H4 · Which existing muscle studies could support a linked comparison?](registry.md)
