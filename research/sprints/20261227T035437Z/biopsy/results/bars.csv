@@ -1,0 +1,13 @@
+slide,measure,group,plotted,favorable_side,other_side
+13,mAR,treated,17,9,8
+13,mAR,placebo,6,1,5
+15,walk,treated,17,11,6
+15,walk,placebo,6,4,2
+15,SBMAFRS,treated,17,10,7
+15,SBMAFRS,placebo,6,1,5
+15,CK,treated,17,14,3
+15,CK,placebo,6,0,6
+15,myoglobin,treated,17,11,6
+15,myoglobin,placebo,6,1,5
+15,QoL_PF,treated,17,13,4
+15,QoL_PF,placebo,6,2,4
