@@ -1,0 +1,2 @@
+raw_genes,columns,lines,library_min,library_max,detected_min,detected_max,pca_genes,pc1,pc2,nearest_same_line,nearest_same_line_and_arm,median_within_over_other,max_within_over_other
+78936,24,4,27939383,41170562,26921,31034,28190,0.214354275,0.14270552,24,18,0.733517216,1.20350843
