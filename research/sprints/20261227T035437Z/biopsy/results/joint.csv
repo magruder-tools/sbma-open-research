@@ -1,0 +1,8 @@
+group,all_favorable,min,max,denominator
+treated,CK+mAR,6,9,17
+treated,mAR+walk+SBMAFRS,0,9,17
+treated,walk+SBMAFRS+QoL_PF,0,10,17
+treated,CK+mAR+walk+SBMAFRS+QoL_PF,0,9,17
+treated,CK+mAR+walk,0,9,17
+treated,CK+mAR+SBMAFRS,0,9,17
+treated,CK+mAR+QoL_PF,2,9,17

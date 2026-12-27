@@ -1,0 +1,5 @@
+rule,unseen_controls,pairs,win_min,win_max,fraction_min,fraction_max
+threshold_only,0,102,45,94,0.441176471,0.921568627
+threshold_only,2,136,45,128,0.330882353,0.941176471
+threshold_plus_top_five,0,102,50,94,0.490196078,0.921568627
+threshold_plus_top_five,2,136,50,128,0.367647059,0.941176471
