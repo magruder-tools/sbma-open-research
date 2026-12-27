@@ -36,3 +36,5 @@ We use the largest possible standard error SE(T) + w SE(D) for each T + wD, from
 ## Next check recorded at 06:16 UTC
 
 We have seen the workbook estimates and initial Eda2r checks. The first predictions were about Eda2r. The calcium pair was chosen from these results, with knowledge of the [prior fiber-composition work](../../20261218T014001Z/calcium/). We expect the Sln to Atp2a1 RNA ratio within treated muscle to remain high compared with wild type, even if one animal per group is excluded. This check should eliminate a shared sample scaling factor. We expect a contrast between the two genes under median ratios. Test whether it survives other scales, and whether a change in fiber mix or denervation can mimic the pattern. Specify which of those hypotheses are actually distinguishable with available data.
+
+[Count reanalysis · Which conclusion survives changing the pump RNA?](ratio.md)
