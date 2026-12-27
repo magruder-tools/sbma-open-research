@@ -35,3 +35,5 @@ Use a local copy of S1. Python 3.12 with xlrd, NumPy, SciPy and pandas. Keep ass
 - [threshold.py](threshold.py) calculates the denominator bound and [proxy-age sensitivity](results/age_threshold.csv). Tolerance is the allowed difference in whole years between test age and the proxy, applied separately to each observation. It is an assumption.
 
 All summaries are aggregate. The same participants underlie multiple estimates. No treatment decision or individual prognosis follows.
+
+[How the result compares with other SBMA cohorts and an external age curve](context.md)
