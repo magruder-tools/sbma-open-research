@@ -1,0 +1,6 @@
+stage,alleles,sites,genes,transversion_genes
+recurrent_reference,15,15,6,2
+multi_offset,12,12,5,2
+one_fifth,6,6,5,2
+exact_unique,1,1,1,1
+strict_unique_no_catalog,0,0,0,0

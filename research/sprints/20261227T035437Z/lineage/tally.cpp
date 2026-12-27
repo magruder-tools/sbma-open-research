@@ -89,10 +89,10 @@ template<class F> int fastq(const string& path,int limit,F emit){
     return n;
 }
 
-vector<Key> recurrent(const string& path){
+vector<Key> recurrent(const string& path, int limit){
     vector<Key> all;
     all.reserve(121000000);
-    fastq(path,1000000,[&](Key z,int,bool,int){all.push_back(z);});
+    fastq(path,limit,[&](Key z,int,bool,int){all.push_back(z);});
     sort(all.begin(),all.end());
     size_t w=0;
     for(size_t i=0,j;i<all.size();i=j){
@@ -221,11 +221,13 @@ vector<Marker> cDNA(const string& path,const vector<Key>& keys,const vector<int>
     return out;
 }
 
-vector<Marker> discover(const string& folder){
+vector<Marker> discover(const string& folder, bool reverse=false){
     auto file=[&](string id){return folder+"/"+id+".partial.gz";};
     vector<Marker> m;
     {
-        vector<Key> one=recurrent(file("SRR17582220")),two=recurrent(file("SRR17582219"));
+        int n=reverse?0:1000000;
+        vector<Key> one=recurrent(file(reverse?"SRR6829626":"SRR17582220"),n);
+        vector<Key> two=recurrent(file(reverse?"SRR6829632":"SRR17582219"),n);
         vector<pair<Key,int>> raw;
         for(size_t i=0,j=0;i<one.size() && j<two.size();){
             if(one[i]<two[j]) ++i;
@@ -309,8 +311,9 @@ void count(const vector<Marker>& m,const string& path,int limit,const string& ou
 
 int main(int argc,char** argv){
     if(argc==4&&string(argv[1])=="discover") panel(discover(argv[2]),argv[3]);
+    else if(argc==4&&string(argv[1])=="reverse") panel(discover(argv[2],true),argv[3]);
     else if(argc==6&&string(argv[1])=="count")
         count(readpanel(argv[2]),argv[3],stoi(argv[4]),argv[5]);
-    else throw runtime_error("discover folder panel | count panel fastq.gz max_reads_0_for_all out.tsv");
+    else throw runtime_error("discover or reverse folder panel | count panel fastq.gz max_reads_0_for_all out.tsv");
     return 0;
 }

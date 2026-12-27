@@ -28,3 +28,29 @@ python3 compare.py "$cache" "$scratch" "$results"
 ```
 
 The intermediate panel and detailed counts are local files. No sequencing reads accompany this record.
+
+## Additional genome and reverse checks
+
+The [input manifest](inputs.tsv) supplies SHA-256 for the prefixes and transcript files. Compare with the regenerated manifest. The genome and two variant catalogs are checked separately by [reference.py](reference.py). [uniqueness.cpp](uniqueness.cpp) scans the GRCm38 primary assembly in both orientations with the center base masked. Exact uniqueness additionally requires the expected central base and chromosome. Strict uniqueness rules out any second genomic placement within one flank substitution. [catalog.py](catalog.py) also excludes a catalog SNP anywhere in the 31-base window in A_J or C57BL_6NJ. The latter is a different substrain from the C57BL/6J reference. A negative list is not proof of absence. The genomic filter also rejects genuine splice-spanning words without a contiguous genomic match.
+
+```sh
+cmp inputs.tsv "$cache/inputs.tsv"
+python3 reference.py "$cache"
+g++ -O3 -std=c++17 -Wall -Wextra uniqueness.cpp -lz -o "$scratch/unique"
+genome="$cache/Mus_musculus.GRCm38.dna.primary_assembly.fa.gz"
+"$scratch/unique" "$scratch/panel.tsv" "$genome" "$scratch/hits.tsv"
+python3 catalog.py "$cache" "$scratch"
+python3 specificity.py "$cache" "$scratch" "$results"
+rev="$scratch/reverse"
+mkdir -p "$rev"
+"$scratch/tally" reverse "$cache" "$rev/panel.tsv"
+"$scratch/unique" "$rev/panel.tsv" "$genome" "$rev/hits.tsv"
+python3 catalog.py "$cache" "$rev"
+python3 score_reads.py "$scratch/tally" "$cache" "$rev"
+python3 replay.py "$cache" "$rev"
+python3 reverse.py "$cache" "$rev" "$results"
+```
+
+The reverse run uses all available complete reads in the two fixed MN1 prefixes. It requires the same recurrent bases at multiple offsets, chosen without W, a depth of at least three and a fraction of at least .20 in each. These filters precede the shared-site requirement in W, Neuro2a and NSC-34. The new executable also regenerated the original 91-row panel byte for byte. Both panels were checked on 31 libraries with the separate string implementation. Distinguish alternate groups from genuinely new reference cell lines.
+
+The mouse comparison is [summarized here](README.md).
