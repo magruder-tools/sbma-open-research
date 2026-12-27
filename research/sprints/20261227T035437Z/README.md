@@ -11,3 +11,5 @@ The first decision is whether small, independent AI reviews can handle extractio
 The main scientific questions concern the choice of a control, differential effects of specimen handling, and whether a measurement can distinguish outcomes that matter to patients. Record forecasts before each new test where possible. Label retrospective work. Prefer a small number of independently reproducible results, including negative or invalidating tests, over a larger catalog of hypotheses.
 
 This branch is a working copy. The previous sprint remains intact. No release or mailing is implied.
+
+[What the reviewers caught and missed](quality/) · [Questions before the next tests](questions.md)
