@@ -63,14 +63,13 @@ def amplification(x,t):
     return 1+span
 
 
-def main(folder,out):
+def cohorts(folder):
     src=[]
     for mouse,z,ok,base in samples(folder):
         sub=z.loc[ok&base].copy()
         sub['mouse']=mouse
         src.append(sub)
     w=pd.concat(src[:3],ignore_index=True)
-    targets=[(z.mouse.iloc[0],z[GENES].sum().to_numpy(dtype=float)) for z in src[3:]]
     # These are deliberately increasingly flexible references, excluding Sln and both pumps.
     rules={'mouse':[], 'myosin':['subtype'],'myosin_Chrng':['subtype','Chrng'],
            'myosin_Ankrd1':['subtype','Ankrd1'],'myosin_junction':['subtype','junction'],
@@ -79,8 +78,16 @@ def main(folder,out):
     w['junction']=w.Col22a1+w.Chrne
     w['repair']=w.Myog+w.Scn5a+w.Runx1
     for k in ['Chrng','Ankrd1','junction','repair']:
-        w[k]=(w[k]>0).astype(int)
+        w[k+'_det']=(w[k]>0).astype(int)
+    rules={label:[s if s in ['subtype','depth_bin'] else s+'_det' for s in v]
+           for label,v in rules.items()}
     w['depth_bin']=np.floor(2*np.log2(w.umi-w[GENES].sum(axis=1)))
+    return w,src[3:],rules
+
+
+def main(folder,out):
+    w,mutants,rules=cohorts(folder)
+    targets=[(z.mouse.iloc[0],z[GENES].sum().to_numpy(dtype=float)) for z in mutants]
     rows=[]
     for name,labels in rules.items():
         a=w.groupby(['mouse']+labels).agg(n=('umi','size'),**{k:(k,'sum') for k in GENES})

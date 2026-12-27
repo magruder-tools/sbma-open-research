@@ -50,7 +50,8 @@ def test(z,marker,adjust):
     obs=q @ r
     assert np.isclose(null.sum(),1) and np.isclose(null @ np.arange(len(null)),mu)
     return dict(measure=marker,scheme=adjust,n=len(h),sln_detect=q.sum(),partner_detect=r.sum(),
-                overlap=obs,expected=mu,excess=obs-mu,ratio=obs/mu if mu else np.nan,
+                overlap=obs,sln_in_partner=int(a[r>0].sum()),sln_total=int(a.sum()),
+                expected=mu,excess=obs-mu,ratio=obs/mu if mu else np.nan,
                 p_upper=null[obs:].sum(),p_lower=null[:obs+1].sum())
 
 
