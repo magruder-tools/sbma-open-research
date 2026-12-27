@@ -40,3 +40,5 @@ We have seen the workbook estimates and initial Eda2r checks. The first predicti
 [Count reanalysis · Which conclusion survives changing the pump RNA?](ratio.md)
 
 [Untreated nuclei · Can a rare cell group explain the pattern?](nuclei.md)
+
+[External checks · What do denervation, acute injury and other disease models show?](external.md)
