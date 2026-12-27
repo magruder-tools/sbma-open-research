@@ -1,0 +1,4 @@
+index,gene,chrom,tv,exact,within_one,unique_exact,unique_strict,W_share_votes,W_all_votes,MN1_share_votes,MN1_all_votes,N2a_share_votes,N2a_all_votes,NSC34_share_votes,NSC34_all_votes
+30,Eef2,10,False,1,4,1,0,434,611,2,4,119,309,367,433
+78,Lars2,9,True,3,4,0,0,1128,1132,80,80,542,548,132,134
+86,Lars2,9,True,5,5,0,0,1078,1086,206,212,447,453,133,134

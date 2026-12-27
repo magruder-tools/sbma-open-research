@@ -1,0 +1,5 @@
+rule,min_per_group,sites,genes_common,chromosomes,against,omit,min,max
+primary,3,3,2,2,N2a,gene,-0.00205397429,0.114886731
+primary,3,3,2,2,N2a,chrom,-0.00205397429,0.114886731
+primary,3,3,2,2,NSC34,gene,-0.347575058,-0.00295691355
+primary,3,3,2,2,NSC34,chrom,-0.347575058,-0.00295691355
