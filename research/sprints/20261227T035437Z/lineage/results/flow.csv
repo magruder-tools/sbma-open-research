@@ -1,0 +1,5 @@
+stage,sites,genes,chromosomes,transversion_sites,transversion_genes
+common_reference_and_recurrent,91,84,19,38,36
+multiple_offsets_in_discovery,88,81,19,37,35
+fraction_in_discovery,80,74,19,33,32
+support_and_fraction_in_other_W,64,58,17,29,28
