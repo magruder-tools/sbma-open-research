@@ -1,0 +1,4 @@
+species,assembly,transcript,protein,full_length,second_methionine,remaining_including_M,longest_Q_before_second_M,CDS_verified
+human,GRCh38,ENST00000374690.9,ENSP00000363822.3,920,191,730,23,True
+mouse,GRCm39,ENSMUST00000052837.9,ENSMUSP00000052648.8,899,170,730,3,True
+mouse,GRCm38,ENSMUST00000052837.8,ENSMUSP00000052648.7,899,170,730,3,False

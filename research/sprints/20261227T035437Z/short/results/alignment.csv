@@ -1,0 +1,5 @@
+match,mismatch,gap,human_pos,all_mouse_destinations,mouse_pos,all_human_destinations
+2,-1,-2,191,170,170,191
+1,-1,-1,191,170,170,191
+2,-2,-4,191,170,170,191
+3,-1,-5,191,170,170,191

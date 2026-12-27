@@ -1,0 +1,54 @@
+# A high short-to-long receptor ratio can have two explanations
+
+**27 December 2026 · Independent analysis of published figures, sequences and earlier evidence.** [Chierichetti et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC13669589/) report that a deliberately expressed shorter androgen receptor, AR-A, can mitigate effects of expanded receptor in cell and fly models of spinal and bulbar muscular atrophy (SBMA). They also report a prominent short receptor band in mouse spinal cord and brainstem. The first result makes the second worth testing carefully.
+
+**Decision.** Retain AR-A as a mechanistic lead. Defer interpreting the tissue band as a measure of protective translation. There are two separate hurdles. Which protein accounts for the band? Does a higher ratio reflect more of that protein? The plotted ratio cannot settle either question.
+
+[Initial questions](plan.md) · [Forecast after seeing the figure](ratio-plan.md) · [Observation-count check](count-plan.md) · [Calculations and reproduction](methods.md)
+
+## S1 · Read all three plots together
+
+In Fig. 1E and F, A denotes the short band relative to Ponceau, B the long band relative to Ponceau, and R the reported short-to-long ratio. In F the long band corresponds to expanded receptor. These are approximate **bar heights** from three-month-old males. The last column compares F with E on the printed scales.
+
+| Tissue | Measurement | E, control | F, knock-in | F/E with ±3-pixel range |
+|---|---|---:|---:|---:|
+| Spinal cord | Short A | 1.75 | 1.12 | 0.64 (0.59–0.69) |
+| | Long B | 1.20 | 0.24 | 0.20 (0.11–0.30) |
+| | Ratio R | 2.26 | 7.59 | 3.36 (3.10–3.65) |
+| Brainstem | Short A | 0.91 | 1.67 | 1.84 (1.69–2.02) |
+| | Long B | 0.84 | 0.13 | 0.15 (0.02–0.30) |
+| | Ratio R | 2.22 | 11.45 | 5.15 (4.81–5.53) |
+
+The forecasts held on the figure scales. In spinal cord the short signal is lower in F and the long one falls further. In brainstem the short signal is higher and the long one is lower. In both tissues the weak long band matters. All three visible knock-in ratio dots in each tissue exceed one, even allowing ±5 pixels. That feature survives the sensitivity check.
+
+**Limits.** The errors above cover digitization only. Long-band testis values look fixed at one within both panels. Without the normalization rule and a common calibration, do not interpret F/E as an absolute concentration change. The significance brackets shown in F compare tissues within that panel. We found no labeled direct E-versus-F test in Fig. 1. A representative blot and a group mean cannot reveal cellular origin. [Bar data](results/figure_means.csv) · [Tolerance ranges](results/folds.csv)
+
+## S2 · One low denominator carries unusual weight
+
+In control brainstem, dividing the two means gives about **1.08**. The mean of the plotted ratios is **2.22**. An animal-specific ratio gives a weak long band considerable influence. With the same four specimens and common proportional scales, consider every possible way of pairing the unlabelled dots. At ±3 pixels and equal scales, only 16 of 576 assignments in brainstem and 1 of 576 in spinal cord satisfy the product constraint used here. In every compatible assignment the highest ratio accompanies the lowest long-band value. That conclusion survives ±5 pixels and a common conversion factor allowed anywhere from 0.5 to 2.
+
+The highest control brainstem ratio contributes about **67%** of the sum. Omitting it as a sensitivity check would move the mean from 2.22 to about 0.98 (0.88–1.09). In control spinal cord, the corresponding contribution is 50%. In knock-in brainstem, the **short signal itself** is also sensitive to one observation. Its highest visible value contributes about 71% of the sum and the other two average about 0.74. There is no basis here to discard any value. [Leverage](results/influence.csv) · [Matching bounds](results/dot_compatibility.csv)
+
+## S3 · How many observations are displayed?
+
+The Results and legend report four mice per group. The four control graphs for A and R in these tissues show four dots apiece. The corresponding knock-in graphs show three distinct dots apiece in both encodings of the figure. An independent AI reader estimated about four with uncertainty of one, illustrating the need for an arithmetic check.
+
+**The three visible values recover the knock-in means and SEMs within two pixels.** Given those three, even a hidden fourth value anywhere on or off the axis cannot simultaneously recover the mean and ordinary sample SEM in any of these four graphs within ±3 pixels on every dot, bar edge and cap. At ±5 pixels the two brainstem results still hold. Hiding each real fourth dot in the control panels in turn never produced a false exclusion at ±2 or wider. [Derivation, assumptions and controls](methods.md#can-a-hidden-fourth-observation-fit)
+
+This pertains to the displayed summaries only. A mouse can be enrolled without yielding a usable measurement. The underlying values, valid counts by tissue, any exclusions, the meaning of each symbol and the normalization rule would resolve much of this uncertainty. We cannot reconstruct the authors' statistical analysis from the image.
+
+## S4 · Protein identity is unresolved
+
+* **What supports downstream initiation?** [Wilson and McPhaul (1994)](https://pubmed.ncbi.nlm.nih.gov/8108393/) reported two forms in human genital skin fibroblasts, with a shorter band migrating like a product from a mutant receptor. Their [1996 survey](https://pubmed.ncbi.nlm.nih.gov/8809738/) found predominantly full-length immunoreactivity in adult tissues. [Zoppi et al. (1993)](https://pubmed.ncbi.nlm.nih.gov/8450040/) reported possible downstream initiation in a premature-stop context. More strikingly, [Barbaro et al. (2007)](https://pubmed.ncbi.nlm.nih.gov/17408421/) reported an N-terminally shortened form on multi-epitope blots in a person with an early frameshift disrupting the ordinary full-length product. This is difficult to explain solely by cleavage of intact full-length protein in that setting. Neither genetic context establishes how normal adult spinal tissue produces the band.
+* **What challenges identification by size?** [Gregory, He and Wilson (2001)](https://pubmed.ncbi.nlm.nih.gov/11719283/) described an 84-kDa species lacking the ligand-binding domain and a distinct 92-kDa species in transfected cells. The latter persisted when the second methionine was changed and ran slightly differently from an expressed internal-start product. They attributed both to cleavage during extraction or storage. Their preparations and bands differ from the 2026 study. The recent investigators used protease inhibitors and showed migration alongside expressed AR-A ([S1A](https://pmc-oa-opendata.s3.amazonaws.com/PMC13669589.1/mmc1.docx)). These precautions support a size match and reduce a handling concern. They cannot identify an endogenous translation start. We used indexed abstracts for the older reports here, including Gregory et al., whose full text we could not retrieve.
+* **Is the proposed start plausible?** Yes. In the [reference sequences](results/numbering.csv) the second methionine is at human position 191 and native mouse position 170. Each leaves 730 amino acids including that methionine. The mapping is reciprocal over [four alignment scoring schemes](results/alignment.csv). S1B depicts 919 and 899 residues for the long forms, whereas the selected human reference has 920. Historical labels include 188 and 189. Repeat length and reference choice affect numbering. Identify the actual sequence before comparing positions. Critically, the study's Animal models section describes **human exon 1** in both mouse groups, 24Q and 113Q. Do not apply native mouse numbering to either animal group by default.
+* **What would settle it?** Tissue-matched evidence for initiation at the downstream site, an independently characterized native protein terminus and matched information on cleavage and handling. A shared internal peptide or total AR RNA cannot distinguish the origins. A terminus alone may also be generated by cleavage. Establish identity and quantities on a shared scale before asking whether a particular isoform predicts disease severity.
+
+## S5 · What survives for treatment research?
+
+1. **The cell result deserves separate credit.** Fig. 5A–C includes controls with matched quantities of mutant-receptor plasmid and empty vector. Simply reducing plasmid input does not explain every reported difference. The authors also report an aggregate readout by flow cytometry and partial suppression of a fly eye phenotype (Figs. 5D and 7). Plasmid ratios are poor proxies for steady-state protein ratios, as their own blots and discussion illustrate. These experiments test introduced products. They do not establish a protective endogenous feedback mechanism or benefit in people.
+2. **Reporter activity depends on context.** [Gao and McPhaul (1998)](https://pubmed.ncbi.nlm.nih.gov/9605928/) reported broadly similar activity at matched expression in model reporters. Chierichetti et al. report lower AR-A-alone activity in their reporter (Fig. 5E and adjacent Results). In the early frameshift case above the shorter form was insufficient for Wolffian duct development. Developmental androgen action, reporter activity and adult neuromuscular function are different endpoints.
+3. **Check which form each assay sees.** Chierichetti et al. used [ab52615](https://www.abcam.com/en-us/products/primary-antibodies/androgen-receptor-antibody-ep670y-ab52615) in tissue and describe detection of both forms. For Fig. 5's selective aggregate readout they report [ab133273](https://www.abcam.com/en-us/products/primary-antibodies/androgen-receptor-antibody-epr15352-ab133273) against the first 100 residues. The public product pages withhold the exact immunogens. [Sangotra et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC12664462/) list [06-680, PG-21](https://www.sigmaaldrich.com/US/en/product/mm/06680) for Western blotting and immunocytochemistry. The vendor specifies the N-terminal modulation region and the original [Prins et al. report](https://pubmed.ncbi.nlm.nih.gov/1954898/) describes PG-21 against rat residues 1–21. An assay dependent on that epitope would miss the proposed internal-start form. That gives no evidence of how much short protein remained in the [human cultures](../lines/). We do not know the equivalent specificity for the [clinical biopsy assay](../biopsy/).
+4. **Keep AR45 separate.** This [alternative splice isoform](https://pmc.ncbi.nlm.nih.gov/articles/PMC8378820/) is a different molecular species. Its evidence should not be counted as replication of AR-A.
+
+The immediate research priority is to obtain analyzable band intensities, assay-specific counts and information that can discriminate protein origins. No clinical recommendation follows from these experiments.

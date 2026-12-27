@@ -1,0 +1,6 @@
+file	bytes	sha256	url
+Homo_sapiens.GRCh38.pep.all.fa.gz	14943401	c51944dc7e44a72d7370d208a24a038d5a4672f8d2af32b5ea9df039b8e2ffd5	https://ftp.ensembl.org/pub/release-113/fasta/homo_sapiens/pep/Homo_sapiens.GRCh38.pep.all.fa.gz
+Mus_musculus.GRCm38.pep.all.fa.gz	11719183	f28f0cf8889eba826d4c67ce1cabbce3ab6ee4ebba4143c00d46b0b8e7c614b6	https://ftp.ensembl.org/pub/release-102/fasta/mus_musculus/pep/Mus_musculus.GRCm38.pep.all.fa.gz
+Mus_musculus.GRCm39.pep.all.fa.gz	11239807	e998da5136e0fcb2ff276cd1b08366bf061b1a43b8fe6cb952359621089d1717	https://ftp.ensembl.org/pub/release-113/fasta/mus_musculus/pep/Mus_musculus.GRCm39.pep.all.fa.gz
+Homo_sapiens.GRCh38.cds.all.fa.gz	23163561	65675f404b2c406de21beae01b04e7a04f83204f380b9050f59d5d6ae222bf79	https://ftp.ensembl.org/pub/release-113/fasta/homo_sapiens/cds/Homo_sapiens.GRCh38.cds.all.fa.gz
+Mus_musculus.GRCm39.cds.all.fa.gz	17130980	5e3808de40cbcbe29f637a8c3b901c6313faa9f53950e3e99628e5d12750bc0d	https://ftp.ensembl.org/pub/release-113/fasta/mus_musculus/cds/Mus_musculus.GRCm39.cds.all.fa.gz
