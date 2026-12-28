@@ -8,3 +8,5 @@ als_md	GSE215424	GSE215424-GPL24676_series_matrix.txt.gz	2065	af51da361713c6d867
 als	GSE215424	GSE215424_RAW.tar	2744320	3b7c9fa5339d81fef1a4a635513f2475fb899cb0765cb2ca338ed051c4001955	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE215nnn/GSE215424/suppl/GSE215424_RAW.tar
 cells	GSE297069	GSE297069_gene_expected_count.annot.txt.gz	2549626	483ac8e7e620951cbb30c97437088bfb491fee6a6c0b997814722b54099481d5	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297069/suppl/GSE297069_gene_expected_count.annot.txt.gz
 cells_md	GSE297069	GSE297069_series_matrix.txt.gz	3539	b89e31471350e09b9c25eaacbc0854eff752d40ba9babbab0f9223063181d344	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE297nnn/GSE297069/matrix/GSE297069_series_matrix.txt.gz
+gap_md	GSE122261	GSE122261_series_matrix.txt.gz	1143147	b0e9a2b5336e28fcac60a71e82c69f36a5f166e82019c7975b00780857544457	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE122nnn/GSE122261/matrix/GSE122261_series_matrix.txt.gz
+gap_list	GSE122261	filelist.txt	862	755a61c1bad7a219a8e9d396ba03325d0528c5758286413e2fdedd06448841bb	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE122nnn/GSE122261/suppl/filelist.txt

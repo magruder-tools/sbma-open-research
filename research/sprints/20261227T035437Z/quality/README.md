@@ -11,3 +11,9 @@
 **How sensitive is the shared list?** On sheet `Fig2 B.D+Fig3`, 40 of 46 shared hits have the same sign and six have opposite signs. Including the 50% boundary adds one concordant assay, ENPP2. Dropping the detection threshold yields 43 concordant and eight discordant hits. Using the overlap alone would have missed a panel-definition error.
 
 **Decision.** Continue bounded calculations and independent challenges. Require a direct check of the underlying denominators and design before using any conclusion. Do not extrapolate an accuracy rate or a monetary saving from three hand-picked examples. Agent count is a workload measure. Experimental independence depends on the underlying samples.
+
+## Closeout · 28 December 2026 UTC
+
+Twenty focused reviewer assignments were recorded across successive rounds. They were tasks, not twenty independent experimental replications or a validated accuracy benchmark. We limited parallel work when readers missed cutoffs, confused rosters or used different treatment contrasts. For example, a four-line calculation returned zero passes for the combined rule even after a revision. The checked [count analysis](../lines/) found 26 of 72 under the stated primary settings. An independent reader also estimated about four symbols with uncertainty of one in each of the [receptor plots](../short/). An explicit test of the plotted means and error bars was more informative.
+
+No conclusion depends on a majority vote. Results were checked against primary records or calculations. The private working notes include superseded readings. There was no controlled comparison of total usage or accuracy against a single-model run.

@@ -42,3 +42,5 @@ We have seen the workbook estimates and initial Eda2r checks. The first predicti
 [Untreated nuclei · Can a rare cell group explain the pattern?](nuclei.md)
 
 [External checks · What do denervation, acute injury and other disease models show?](external.md)
+
+[Further controls · Aging, unloading, ALS and both treatment arms in human induced muscle](holdout.md) · [Open follow-up plan](ar-plan.md)
