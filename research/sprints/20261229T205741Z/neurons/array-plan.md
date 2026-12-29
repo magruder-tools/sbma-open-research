@@ -1,0 +1,5 @@
+# Compare the spinal cord signal across normalizations
+
+**22:05 UTC.** We have seen the Uts2 row of the published GSE39865 matrix, the 2026 Fig. 8c Uts2 row and the probe identity results. A previous paper reports the increase. Novelty here would lie in verification and better constraints, not discovery of high Uts2.
+
+Compare the three 97Q groups to age-matched 24Q transgenic controls, in addition to the pooled wild-type references. Reconstruct deposited ExpressionStat signals and presence calls. Independently compute a transparent approximate RMA-style summary using perfect-match coordinates, between-array quantile normalization and robust probe summarization, with and without a background correction. Compare a single vs all 24Q ages as reference. Keep sets separate for duplicated gene names. Inspect sensitivity to unmatched Uts2 probes. Compare 2026 source labels to its main text, especially for P7. Check what remains after comparison with Chat and Mnx1 if both are above background. Do not decide a signal is absent because of one platform’s floor. No new differential expression fits or claim to reproduce the authors' software exactly.
