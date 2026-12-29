@@ -6,3 +6,6 @@ GSE142612	GSE142612_series_matrix.txt.gz	2612	737e453bf9e52bd652afae28ba304e54a2
 GSE39865	GSE39865_RAW.tar	357017600	7fd7b881c2a5410f7c26d77323c0ccbfaad060935b47f744cadccd117a8af27a	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE39nnn/GSE39865/suppl/GSE39865_RAW.tar
 GSE39865	GSE39865_series_matrix.txt.gz	3654864	7d71d9957691884c8f271733452099966cdca62337af2d3585279d716c155408	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE39nnn/GSE39865/matrix/GSE39865_series_matrix.txt.gz
 paper	41467_2026_70244_MOESM4_ESM.xlsx	13470341	bef4ace991abdb7b7ced3561bbf58c81133cdbb2a5235965f5619037d7329fc5	https://pmc-oa-opendata.s3.amazonaws.com/PMC13031292.1/41467_2026_70244_MOESM4_ESM.xlsx
+mouse102	Mus_musculus.GRCm38.cdna.all.fa.gz	52200594	2947b18c23ca387ca5509a298c8feaa09b719c0110852851892e973da60ff655	https://ftp.ensembl.org/pub/release-102/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
+aux	mouse4302probe_2.18.0.tar.gz	6843063	c1267793705f59426c2fcc18462f53a64ef645ca62b1647599ae8f8a924cb686	https://bioconductor.org/packages/3.20/data/annotation/src/contrib/mouse4302probe_2.18.0.tar.gz
+paper20	13041_2020_561_MOESM3_ESM.xlsx	68818	4dbc1332d19cd99ecdab3765501c28d045ff86a3a84744ce001cb2c67a941b1a	https://pmc-oa-opendata.s3.amazonaws.com/PMC7029484.1/13041_2020_561_MOESM3_ESM.xlsx
