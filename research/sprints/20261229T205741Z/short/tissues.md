@@ -4,6 +4,8 @@
 
 **A reusable check.** Compare the count distribution at the junction leaving exon 1b with the one entering it. They cross gaps of 74,233 and 22,073 bases respectively. In one common data resource a single supporting read can be reported at the shorter gap, while the longer one needs two. A ratio or an absence call based on those junctions can mislead precisely when RNA is sparse.
 
+[Worked example](read-floors.md) · In the earlier data alone, changing one cutoff reverses which junction is found in more skeletal muscle samples. The same change leaves a large outgoing excess in two cardiac tissues.
+
 ## Holding the samples fixed
 
 The [earlier and later Snaptron GTEx compilations](https://snaptron.cs.jhu.edu/data.html) are based on recount2 and recount3. At first, 66/475 skeletal muscle libraries supported the outgoing junction in the older compilation versus 27/881 in the newer one. We then matched unique sample identifiers with identical tissue labels. Restricting to **474 shared skeletal muscle samples** gives the following results. Matching by run accession independently yields the same outgoing counts.

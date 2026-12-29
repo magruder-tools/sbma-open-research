@@ -39,6 +39,22 @@ for group,sizes in [('primary',[15,446,0,0]),('timecourse',[25,541,0,1])]:
     assert [len(rows)]+[sum(int(q[k]) for q in rows) for k in ['canonical_region','v2_exon','margin']]==sizes
 assert [int(one('short','caps',id=k)['v2_exon']) for k in ['CNhs11789','CNhs10621','CNhs10629','CNhs13454']]==[12,15,0,0]
 assert all(q['within_margin']=='False' for q in get('short','peaks'))
+# Post hoc comparison of positive samples at the two sides of exon 1b.
+def sides(tissue,key='SAMPID',enter='incoming'):
+    def pair(j,cut):
+        a=one('short','matched',key=key,tissue=tissue,junction=j,min_reads=cut)
+        return vals(a,'n','pos1','pos2')
+    (n,i,j),(n2,k,l),(n3,m,o),(n4,p,q)=[pair(name,cut) for name in (enter,'outgoing') for cut in (1,2)]
+    assert n==n2==n3==n4
+    return [n,m-i,p-i,p-k,o-j,q-l],[i,i,k,j,l]
+for key in ('SAMPID','Run'):
+    assert sides('Muscle - Skeletal',key)==([474,45,-1,18,-9,14],[21,21,2,25,2])
+    assert sides('Muscle - Skeletal',key,'any_in')==([474,30,-16,14,-24,9],[36,36,6,40,7])
+assert sides('Heart - Left Ventricle')[0]==[270,166,124,131,129,137]
+assert sides('Heart - Atrial Appendage')[0]==[217,115,60,68,62,72]
+assert sides('Prostate')[0]==[118,3,-8,6,-10,3]
+assert sides('Prostate',enter='any_in')[0][1:3]==[-4,-15]
+assert sides('Brain - Spinal cord (cervical c-1)')[0]==[76,-1,-2,0,-2,0]
 # Plasma
 p=get('plasma','panel')
 assert len(p)==len(set(r['Protein'] for r in p))==40

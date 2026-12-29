@@ -8,7 +8,7 @@ The short human receptor called AR-A in a [2026 SBMA study](https://pmc.ncbi.nlm
 
 The transcript issue is less obvious. The [2021 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC8378820/) correctly cites ENST00000396043.2. The .2, .3 and .4 records predict 388, 92 and 612 residues. Every base of the old short RNA also occurs in the two later transcripts and a longer RefSeq RNA. A read in the shared interval cannot identify which 5′ end was used. [Version crosswalk](short/)
 
-In 474 matched public skeletal muscle samples, support for the alternate junction appears in **66 versus 16** samples across two processing releases. At two or more reads this narrows to **20 versus 16**. Outside AR we predicted and found three length-dependent count thresholds compatible with the aligner’s documented defaults. Independent cap data make heart a useful positive comparison. Neither source identifies a protein or an SBMA-specific change. [GTEx check](short/tissues.md) · [Cap data](short/caps.md)
+In 474 matched public skeletal muscle samples, support for the alternate junction appears in **66 versus 16** samples across two processing releases. At two or more reads this narrows to **20 versus 16**. Outside AR we predicted and found three length-dependent count thresholds compatible with the aligner’s documented defaults. Independent cap data make heart a useful positive comparison. Neither source identifies a protein or an SBMA-specific change. [GTEx check](short/tissues.md) · [How a threshold reverses a comparison](short/read-floors.md) · [Cap data](short/caps.md)
 
 ## 2. Separate muscle injury from prediction of disability
 

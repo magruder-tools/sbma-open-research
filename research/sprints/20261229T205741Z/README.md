@@ -7,7 +7,7 @@
 | For a researcher asking | Read first | Data and verification |
 |---|---|---|
 | Which short androgen receptor is this? | [AR-A, AR45 and the transcript-version problem](short/) · [Protein matches](short/protein.md) | [Transcript versions](short/results/releases.csv) · [Exact containment](short/results/containment.csv) |
-| Can a missing junction be a software effect? | [474 matched muscle samples](short/tissues.md) · [RNA-start atlas](short/caps.md) | [Matched results](short/results/matched.csv) · [Count thresholds](short/results/floor_totals.csv) · [Methods](short/methods.md) |
+| Can a missing junction be a software effect? | [474 matched muscle samples](short/tissues.md) · [A reversal under different reporting rules](short/read-floors.md) · [RNA-start atlas](short/caps.md) | [Matched results](short/results/matched.csv) · [Count thresholds](short/results/floor_totals.csv) · [Methods](short/methods.md) |
 | Which plasma measurements merit another look? | [Two-site evidence](plasma/) · [Korean panel](plasma/korea.md) | [40-marker table](plasma/results/panel.csv) · [Column guide](plasma/columns.md) · [Methods](plasma/methods.md) |
 | Can visit timing affect a marker? | [Exercise and 16,248 ambiguous half-hour labels](plasma/activity.md) | [Generate the hour key](plasma/time_key.py) · [Per-marker results](plasma/results/activity.csv) |
 | Is sarcolipin high simply because receptor RNA is low? | [Knockout and treated mice](muscle/) · [Diet, controls and survival](muscle/diet.md) | [Matched-scale RNA](muscle/results/matched.csv) · [Rank sensitivity](muscle/results/rank_filters.csv) · [Methods](muscle/methods.md) |
