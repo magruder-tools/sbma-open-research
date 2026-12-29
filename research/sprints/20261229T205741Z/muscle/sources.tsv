@@ -10,3 +10,5 @@ GSE68441	GSE68441_RAW.tar	177838080	40f8f896304b3f5ac0a963ab5b59da8ed21a2e36448c
 mouse102	Mus_musculus.GRCm38.cdna.all.fa.gz	52200594	2947b18c23ca387ca5509a298c8feaa09b719c0110852851892e973da60ff655	https://ftp.ensembl.org/pub/release-102/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
 GSE305395	GSE305395_07587-ZY_gene_expected_count.csv.gz	1636149	06a817a63978a221a7400816434c06f21a8918f6ee0961e9003cdf483347ae55	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305395/suppl/GSE305395_07587-ZY_gene_expected_count.csv.gz
 GSE305395	GSE305395_family.soft.gz	4397	d6855e1cdb9ea75f2863a04b69a57dfb62671ec6ab3aca2319bf4af6ad0c2fec	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305395/soft/GSE305395_family.soft.gz
+diet	PMC4911374.1.pdf	5309134	65cdb8bbb97fee7a06430ad6b26194539583c45b369c45f13b48d24637878050	https://pmc-oa-opendata.s3.amazonaws.com/PMC4911374.1/PMC4911374.1.pdf
+diet	401_2016_1550_MOESM4_ESM.xlsx	225904	6b1e4520abb6cfe5bc83693fb270f5d03ccad4ef6845c02dc517ae4fa375c086	https://pmc-oa-opendata.s3.amazonaws.com/PMC4911374.1/401_2016_1550_MOESM4_ESM.xlsx

@@ -1,0 +1,7 @@
+panel,rule,n,both,common_only,matched_only,neither,common,matched
+selected,closer,836,399,53,134,250,452,533
+selected,half,836,62,21,81,672,83,143
+all,closer,25944,7278,3622,4829,10215,10900,12107
+all,half,25944,1748,2575,3710,17911,4323,5458
+other,closer,25108,6879,3569,4695,9965,10448,11574
+other,half,25108,1686,2554,3629,17239,4240,5315
