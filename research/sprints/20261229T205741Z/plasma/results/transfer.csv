@@ -1,0 +1,61 @@
+panel,above_LOD_at_least,site,listed,measured,agrees,match_05,match_8,match_39
+named,0,NIH,8,7,4,2,1,1
+named,0,UCL,8,7,5,0,0,0
+named,0,both,8,7,4,0,0,0
+named,50,NIH,8,7,4,2,1,1
+named,50,UCL,8,7,5,0,0,0
+named,50,both,8,7,4,0,0,0
+named,80,NIH,8,6,4,2,1,1
+named,80,UCL,8,7,5,0,0,0
+named,80,both,8,6,4,0,0,0
+named,90,NIH,8,4,3,2,1,1
+named,90,UCL,8,7,5,0,0,0
+named,90,both,8,4,3,0,0,0
+all visible,0,NIH,38,21,9,3,,1
+all visible,0,UCL,38,21,12,0,,0
+all visible,0,both,38,21,8,0,,0
+all visible,50,NIH,38,19,8,2,,1
+all visible,50,UCL,38,21,12,0,,0
+all visible,50,both,38,19,7,0,,0
+all visible,80,NIH,38,15,8,2,,1
+all visible,80,UCL,38,21,12,0,,0
+all visible,80,both,38,15,7,0,,0
+all visible,90,NIH,38,10,6,2,,1
+all visible,90,UCL,38,21,12,0,,0
+all visible,90,both,38,10,6,0,,0
+predominant,0,NIH,18,11,7,2,,1
+predominant,0,UCL,18,11,8,0,,0
+predominant,0,both,18,11,6,0,,0
+predominant,50,NIH,18,10,6,1,,1
+predominant,50,UCL,18,11,8,0,,0
+predominant,50,both,18,10,5,0,,0
+predominant,80,NIH,18,7,6,1,,1
+predominant,80,UCL,18,11,8,0,,0
+predominant,80,both,18,7,5,0,,0
+predominant,90,NIH,18,4,4,1,,1
+predominant,90,UCL,18,11,8,0,,0
+predominant,90,both,18,4,4,0,,0
+shared,0,NIH,3,3,1,1,,0
+shared,0,UCL,3,3,2,0,,0
+shared,0,both,3,3,1,0,,0
+shared,50,NIH,3,3,1,1,,0
+shared,50,UCL,3,3,2,0,,0
+shared,50,both,3,3,1,0,,0
+shared,80,NIH,3,3,1,1,,0
+shared,80,UCL,3,3,2,0,,0
+shared,80,both,3,3,1,0,,0
+shared,90,NIH,3,2,1,1,,0
+shared,90,UCL,3,3,2,0,,0
+shared,90,both,3,2,1,0,,0
+other visible,0,NIH,30,14,5,1,,0
+other visible,0,UCL,30,14,7,0,,0
+other visible,0,both,30,14,4,0,,0
+other visible,50,NIH,30,12,4,0,,0
+other visible,50,UCL,30,14,7,0,,0
+other visible,50,both,30,12,3,0,,0
+other visible,80,NIH,30,9,4,0,,0
+other visible,80,UCL,30,14,7,0,,0
+other visible,80,both,30,9,3,0,,0
+other visible,90,NIH,30,6,3,0,,0
+other visible,90,UCL,30,14,7,0,,0
+other visible,90,both,30,6,3,0,,0
