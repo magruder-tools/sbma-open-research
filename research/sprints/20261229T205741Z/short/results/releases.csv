@@ -1,0 +1,6 @@
+release,transcript,peptide,type,residues,same_as_NP_001011645_1,matches_canonical_N,matches_canonical_C
+95,ENST00000396043.2,ENSP00000379358.2,protein_coding,388,True,1,381
+100,ENST00000396043.2,ENSP00000379358.2,protein_coding,388,True,1,381
+103,ENST00000396043.3,ENSP00000379358.3,nonsense_mediated_decay,92,False,0,0
+113,ENST00000396043.4,ENSP00000379358.4,nonsense_mediated_decay,612,False,539,0
+115,ENST00000396043.4,ENSP00000379358.4,nonsense_mediated_decay,612,False,539,0

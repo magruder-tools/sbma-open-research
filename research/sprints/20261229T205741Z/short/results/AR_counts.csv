@@ -1,0 +1,9 @@
+compilation,junction,span,recorded_samples,one,two,three,four_plus
+1,incoming,22073,314,285,25,1,3
+1,plus3,22076,192,164,22,4,2
+1,outgoing,74233,992,629,183,64,116
+1,direct,96493,5833,1603,1103,799,2328
+2,incoming,22073,811,718,76,13,4
+2,plus3,22076,483,411,54,14,4
+2,outgoing,74233,670,0,332,137,201
+2,direct,96493,9689,0,2163,1571,5955

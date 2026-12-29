@@ -1,0 +1,5 @@
+source,nt,contains_entire_v2,v2_starts_at,repeat_feature,entire_first_exon,incoming_center,outgoing_center,AR45_CDS_starts,AR45_CDS_last,upstream_match,from_CDS_match
+RefSeq,10257,True,2194,696,1,2140,2327,2308,3474,2307,7950
+95,1728,True,1,,,,134,115,1281,114,1614
+103,1837,True,110,,,56,243,224,1390,223,1614
+113,4523,True,2796,1298,603,2742,2929,2910,4076,2307,1614
