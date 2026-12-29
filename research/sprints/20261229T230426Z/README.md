@@ -5,7 +5,7 @@
 ## Starting points
 
 * [First questions and evidence rules](questions.md)
-* [Muscle responses during repeated nerve stimulation](transmission/plan.md)
+* [Which muscle changes the answer?](transmission/) · [Why changing units matters](transmission/scale.md) · [Methods and replay](transmission/methods.md)
 * [Previous analyses](../20261229T205741Z/) · [27 December](../20261227T035437Z/) · [18 December](../20261218T014001Z/) · [Source register and clarifications](../../README.md)
 
 Each analysis will distinguish primary observations, fresh calculations, inferences and findings that did not hold. Earlier sources are retained. This dated branch leaves the main release unchanged.

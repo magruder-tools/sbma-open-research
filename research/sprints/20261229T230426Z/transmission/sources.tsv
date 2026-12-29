@@ -1,0 +1,5 @@
+file	bytes	sha256	url	doi	pmid	retracted_at_check	license_at_check	checked_utc
+PMC13325735.pdf	1209463	32866664f56fab9c1aa078755b35154d0d2910d1731e8cac80a8c031313d9fb5	https://pmc-oa-opendata.s3.amazonaws.com/PMC13325735.1/PMC13325735.1.pdf	10.1016/j.cnp.2026.06.011	42394962	False	CC BY	2026-12-29
+PMC3543907.pdf	617087	f8a61b65452003c9904496f112a6ad4d06b26a13a00ec799ddfdeeafdd456848	https://pmc-oa-opendata.s3.amazonaws.com/PMC3543907.1/PMC3543907.1.pdf	10.3988/jcn.2013.9.1.32	23346158	False	CC BY-NC	2026-12-29
+PMC11909418.pdf	1438607	1303e981c286306b4cedab319a6c5da02a29c27c0ae72ad9f5f18d5a372cb439	https://pmc-oa-opendata.s3.amazonaws.com/PMC11909418.1/PMC11909418.1.pdf	10.1016/j.cnp.2025.02.003	40092497	False	CC BY-NC-ND	2026-12-29
+PMC11303971.pdf	1013480	6f686f07a65d5187b86a9843e3a9e1c7512df0afe4961d49e57a483799043adc	https://pmc-oa-opendata.s3.amazonaws.com/PMC11303971.1/PMC11303971.1.pdf	10.1016/j.cnp.2024.06.003	39113924	False	CC BY-NC-ND	2026-12-29

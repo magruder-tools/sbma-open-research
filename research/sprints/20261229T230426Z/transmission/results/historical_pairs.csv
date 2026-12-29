@@ -1,0 +1,13 @@
+comparison,rule,paired,TR_greater,TR_smaller,ties,exact_p,median_gap_pp
+TR_vs_FCU,gt5,14,5,2,7,0.453125,10.3
+TR_vs_FCU,gt10,14,6,0,8,0.03125,10.3
+TR_vs_FCU,signed,14,11,3,0,0.05737304688,10.3
+TR_vs_ADQ,gt5,14,5,1,8,0.21875,10.25
+TR_vs_ADQ,gt10,14,8,0,6,0.0078125,10.25
+TR_vs_ADQ,signed,14,12,2,0,0.01293945312,10.25
+TR_vs_OO,gt5,13,7,0,6,0.015625,11.9
+TR_vs_OO,gt10,13,7,0,6,0.015625,11.9
+TR_vs_OO,signed,13,11,2,0,0.0224609375,11.9
+TR_vs_NA,gt5,13,3,1,9,0.625,13.5
+TR_vs_NA,gt10,13,6,1,6,0.125,13.5
+TR_vs_NA,signed,13,11,2,0,0.0224609375,13.5
