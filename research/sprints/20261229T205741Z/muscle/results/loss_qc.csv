@@ -1,0 +1,2 @@
+records,unique_ids,unique_symbols,positive_lengths,cached_cells,max_length_error,max_multiplier_error,WT_factor_min,WT_factor_max,KO_factor_min,KO_factor_max,compared_fits,spearman_KO_vs_WT,median_abs_log2_fit_deviation
+48709,48709,48457,32120,256960,2.328306437e-10,5.329070518e-15,0.9427730801,1.196014357,0.738005776,1.213738883,14334,0.9996001655,0.001139905294
