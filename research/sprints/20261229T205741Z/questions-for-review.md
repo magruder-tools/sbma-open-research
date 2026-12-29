@@ -1,0 +1,11 @@
+# Five requests that could settle the main uncertainties
+
+**29 December 2026 · For scientific review.** No individual identifiers or raw clinical records are needed for these initial questions.
+
+1. **AR isoform analysts.** Which exact annotation and transcript versions underlie the [AR-2 measurements](short/)? Can an existing summary distinguish RNAs beginning at 1b from those entering 1b from the first exon? A count at the shared outgoing junction or a common downstream epitope cannot decide this. Evidence for an intact cap linked to the remaining transcript and a corresponding protein would raise confidence.
+2. **Clinical biomarker teams.** For [the two-site proteins](plasma/), can the site provide numbers above the detection limit separately for cases and controls, timing relative to activity and a same-visit definition for r, t and P? A longitudinal analysis on held-out participants showing added prediction beyond baseline function and CK would justify prioritizing an injury-linked candidate for progression research.
+3. **Muscle groups.** In already studied specimens, are [sarcolipin and both pumps](muscle/) available on the same protein scale with innervation and function measures? The comparison of two RNA studies does not distinguish a delayed response to damage from current receptor levels. A persistent relationship within comparable tissue would be more informative than another cross-model rank.
+4. **Motor-neuron groups.** Is a matched summary available by independent donor, fraction and maturation or subtype for [UTS2](neurons/)? Could the EKA and EKN3 control labels be reconciled? Agreement of a disease difference within comparable neurons and in the intended peptide product would change the current priority.
+5. **Source-data curators.** Which sample set and processing version underlie [Fig. 8d, cells N/Q/T 6–11](neurons/p7.md)? Can [Supplementary Table 2g](plasma/activity.md) identify immediate and 30-minute recovery explicitly? The first question remains unresolved. For the second, independent coefficients give a proposed row key that can be compared with the original export.
+
+These are questions for verification. Alternate processing versions, labels or denominators can explain discrepancies.
