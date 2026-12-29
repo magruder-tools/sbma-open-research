@@ -8,3 +8,5 @@ GPL11202	GPL11202.soft	25573417	7ad970b5f32b1924411676957c9d3209b536bf639721ffe6
 GSE61886	GSE61886_RAW.tar	42444800	2e22d89baff9fe9f2fffeefb88b4e23f503be05e35d577e1b9afc86d78935e7b	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE61nnn/GSE61886/suppl/GSE61886_RAW.tar
 GSE68441	GSE68441_RAW.tar	177838080	40f8f896304b3f5ac0a963ab5b59da8ed21a2e36448c8904777cea7614578240	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE68nnn/GSE68441/suppl/GSE68441_RAW.tar
 mouse102	Mus_musculus.GRCm38.cdna.all.fa.gz	52200594	2947b18c23ca387ca5509a298c8feaa09b719c0110852851892e973da60ff655	https://ftp.ensembl.org/pub/release-102/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
+GSE305395	GSE305395_07587-ZY_gene_expected_count.csv.gz	1636149	06a817a63978a221a7400816434c06f21a8918f6ee0961e9003cdf483347ae55	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305395/suppl/GSE305395_07587-ZY_gene_expected_count.csv.gz
+GSE305395	GSE305395_family.soft.gz	4397	d6855e1cdb9ea75f2863a04b69a57dfb62671ec6ab3aca2319bf4af6ad0c2fec	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE305nnn/GSE305395/soft/GSE305395_family.soft.gz

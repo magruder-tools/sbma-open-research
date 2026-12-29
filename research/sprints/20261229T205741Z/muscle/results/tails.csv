@@ -1,0 +1,13 @@
+contrast,set,total,plus_plus,minus_minus,plus_minus,minus_plus
+ASO_WT,all,12299,3217,3173,3026,2883
+ASO_WT,twofoldKO,97,20,58,9,10
+ASO_WT,twofold_other,477,149,176,72,80
+ASO_WT,twofold_both,50,12,35,3,0
+disease_WT,all,12299,3223,3236,3020,2820
+disease_WT,twofoldKO,97,19,58,10,10
+disease_WT,twofold_other,678,209,245,107,117
+disease_WT,twofold_both,52,11,35,4,2
+ASO_disease,all,12299,3200,2702,3043,3354
+ASO_disease,twofoldKO,97,17,38,12,30
+ASO_disease,twofold_other,151,36,35,43,37
+ASO_disease,twofold_both,16,3,5,2,6
