@@ -1,0 +1,11 @@
+screen,other,correction,selected,signs_agree,same_and_pass,same_and_pass_with_LOD
+NIH,UCL,unadjusted,185,120,60,59
+NIH,UCL,bonf,185,120,36,35
+NIH,UCL,holm,185,120,36,35
+NIH,UCL,by,185,120,41,40
+NIH,UCL,bh,185,120,48,47
+UCL,NIH,unadjusted,280,77,49,46
+UCL,NIH,bonf,280,77,36,34
+UCL,NIH,holm,280,77,37,35
+UCL,NIH,by,280,77,42,40
+UCL,NIH,bh,280,77,44,41
