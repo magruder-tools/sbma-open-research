@@ -1,0 +1,14 @@
+# Does the next mexiletine trial test what improved in MEXPRESS?
+
+**29 December 2026, 23:33 UTC.** This is an exploratory analysis. I have read the main report, [protocol](https://pmc.ncbi.nlm.nih.gov/articles/PMC6144396/), key rows of [Tables 3, 4, S4, S5 and S6](https://pmc.ncbi.nlm.nih.gov/articles/PMC9639628/) and the current [parallel study record](https://clinicaltrials.gov/study/NCT06862596). The primary latency result was negative. In the later registry, the four-week ALSFRS-R score is primary. The earlier cold-specific grip and release count is different from grip strength. It does not appear among the English registry outcomes.
+
+## Observed before computation
+
+The reported ALSFRS-R change contrast is 0.60 in each period, with a 0.51 mixed model estimate. The cold grip and release contrast is positive in both periods. Tongue pressure is positive in one and negative in the other. The authors discuss possible carryover and prior leuprorelin exposure. All five patients with prior use were in the mexiletine-first sequence. A first mental calculation using the sequence averages suggests that patients without prior treatment in that same sequence also had a negative tongue contrast. Do the exact sums support this? Can a small group explain the entire finding?
+
+## Predictions and tests
+
+* Reconcile every Table 4 endpoint with matched changes, baseline imbalances, sequence estimates and first-period contrasts. Check the inferred means and SDs against independent partitions. I expect the tongue contrast to be more sensitive to definition and treatment sequence than either the ALSFRS-R or the count under cold exposure. Separate a direct test of temperature interaction from a difference in nominal significance. Vary assumptions on the missing covariance before calling a difference specific to cold.
+* Derive the missing same-sequence subgroup and variance bounds. Prior use is observational. No inference of interaction or recommendation for combined use. Require uncertainty calculations before any priority change.
+* The functional scores and grip and release counts are discrete. Can the rounded sample moments from two different partitions bound the number of people with a larger change on one treatment? I expect a majority may be possible but not compelled for ALSFRS-R. I am less sure for the cold count. Allow disagreement between tables, missing measurements and rounding. Do not release individual reconstructions. Compare with a simpler first-period analysis.
+* For the listed parallel study, map outcomes and population changes and vary scale variability and true between-arm differences. A pilot raw mean and an adjusted coefficient can both be worth checking, neither is the truth. Mark the registry snapshot date, avoid implying knowledge of unposted results, and distinguish rapid symptomatic change from a durable effect on clinical decline.
