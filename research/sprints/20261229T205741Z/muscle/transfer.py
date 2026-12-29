@@ -5,7 +5,7 @@ from bridge import read,factors
 from itertools import product
 import sys
 
-def external(folder,pl,x):
+def training(folder,pl,x):
     a,b,l=read(folder)
     k=l.ko_name.eq(l.aso_name)&l.ko_name.ne('')&l.ko_name.notna()
     k&=~l.ko_name.duplicated(keep=False)&~l.aso_name.duplicated(keep=False)
@@ -15,12 +15,16 @@ def external(folder,pl,x):
     n=x.groupby(pl.GENE_SYMBOL).size()
     J=J[J.index.isin(g.index)]
     assert J.index.is_unique and 'Sln' in J.index
-    v=np.log2(a[J.i]/factors(a)['MR'])
-    u=np.log2(b[J.j]/factors(b)['MR'])
+    z={k:(np.log2(a[J.i]/factors(a)[k]),np.log2(b[J.j]/factors(b)[k])) for k in ('MR','CPM')}
+    return g.loc[J.index],n.loc[J.index],z
+
+def external(folder,pl,x):
+    g,n,z=training(folder,pl,x)
+    v,u=z['MR']
     d=u[:,4:8].mean(1)-u[:,:4].mean(1)
     r=u[:,8:].mean(1)-u[:,:4].mean(1)
     o=v[:,4:].mean(1)-v[:,:4].mean(1)
-    return g.loc[J.index],n.loc[J.index],dict(disease=d,residual=r,treated_minus_affected=r-d,loss=o)
+    return g,n,dict(disease=d,residual=r,treated_minus_affected=r-d,loss=o)
 
 def stat(scores,L):
     a,c,b,d=[scores[L[k].dropna()].to_numpy() for k in ARMS]

@@ -57,7 +57,7 @@ def rank_checks(a,b,L,out):
                              sln_gap_fixed_scaling=v[s]))
     write(out,'rank_filters',sr);write(out,'rank_others',top);write(out,'rank_omit',drop)
     print(pd.DataFrame(drop).groupby('filter').positive_rank.agg(['min','max','median',lambda x:(x==1).sum()]),flush=True)
-def external(a,L,externalfolder,out,old):
+def readers(externalfolder,old):
     sys.path.insert(0,str(old/'muscle'))
     from state_inputs import all_cohorts
     from state_axis import pairs
@@ -71,6 +71,10 @@ def external(a,L,externalfolder,out,old):
             assert sha256(k.read_bytes()).hexdigest()==r['sha256'],r['key']
             seen.add(r['key'])
     assert seen==set(checks)
+    return all_cohorts,pairs
+
+def external(a,L,externalfolder,out,old):
+    all_cohorts,pairs=readers(externalfolder,old)
     # Use only unique symbols in the shared KO / 52-week reference.
     x0=a/a.sum(0)*1.e6
     small=L[(L.ko_name==L.aso_name)&~L.ko_name.duplicated(False)&L.ko_name.notna()]
