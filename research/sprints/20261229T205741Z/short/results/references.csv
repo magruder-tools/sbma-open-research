@@ -1,0 +1,13 @@
+identifier,length,shared_left,shared_right,candidate_22_at,prefix_from_candidate,identical_proposed,identical_AR45,canonical_C_terminal_50,canonical_N_terminal_21
+P10275-1,920,920,920,191,730,False,False,True,True
+P10275-2,388,1,381,,,False,True,True,False
+P10275-3,644,628,0,191,438,False,False,False,True
+P10275-4,648,629,0,191,439,False,False,False,True
+ENSP00000379358.4,612,539,0,191,349,False,False,False,True
+ENSP00000363822.3,920,920,920,191,730,False,False,True,True
+ENSP00000484033.2,920,920,920,191,730,False,False,True,True
+ENSP00000421155.1,644,628,0,191,438,False,False,False,True
+ENSP00000425199.1,600,590,0,191,400,False,False,False,True
+ENSP00000479013.1,572,539,0,191,349,False,False,False,True
+ENSP00000379359.3,734,724,0,191,534,False,False,False,True
+proposed_second_M,730,1,730,1,730,True,False,True,False

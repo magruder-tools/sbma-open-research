@@ -1,0 +1,14 @@
+series	file	bytes	sha256	url
+PMC10267514	LSA-2023-01972_TableS1.xlsx	1996717	71b33bf0a72d68755a5be4e5864db03e9b9c40de77e72d9fa68129476d85b138	https://pmc-oa-opendata.s3.amazonaws.com/PMC10267514.1/LSA-2023-01972_TableS1.xlsx
+PMC10267514	LSA-2023-01972_TableS2.xlsx	575948	70ec051ee68ac25ddc4e45f825e8566e89d86802154104126c83e962c7c453ed	https://pmc-oa-opendata.s3.amazonaws.com/PMC10267514.1/LSA-2023-01972_TableS2.xlsx
+PMC13404309	13059_2026_4120_MOESM1_ESM.xlsx	16199898	38a75fe4dabd2510bd098f19c75a3750b9be60d9947cd6acf1789f23d868eec7	https://pmc-oa-opendata.s3.amazonaws.com/PMC13404309.1/13059_2026_4120_MOESM1_ESM.xlsx
+PMC13404309	13059_2026_4120_MOESM2_ESM.xlsx	1017620	4f57d17df121da90129bd9b6d7f3c07d0599c310e22a2d254575fd0e974d697c	https://pmc-oa-opendata.s3.amazonaws.com/PMC13404309.1/13059_2026_4120_MOESM2_ESM.xlsx
+PMC13404309	13059_2026_4120_MOESM3_ESM.xlsx	1012904	a35aadfd8347fd849ab4d0e52148f5e81beafcb3e89ca13139ab78a1e7c52506	https://pmc-oa-opendata.s3.amazonaws.com/PMC13404309.1/13059_2026_4120_MOESM3_ESM.xlsx
+ref	Homo_sapiens.GRCh38.pep.all.fa.gz	14943401	c51944dc7e44a72d7370d208a24a038d5a4672f8d2af32b5ea9df039b8e2ffd5	https://ftp.ensembl.org/pub/release-113/fasta/homo_sapiens/pep/Homo_sapiens.GRCh38.pep.all.fa.gz
+ref	Mus_musculus.GRCm39.pep.all.fa.gz	11239807	e998da5136e0fcb2ff276cd1b08366bf061b1a43b8fe6cb952359621089d1717	https://ftp.ensembl.org/pub/release-113/fasta/mus_musculus/pep/Mus_musculus.GRCm39.pep.all.fa.gz
+alternate	uniprot_sprot_varsplic.fasta.gz	8586697	e179cb067e3943a99c262fa9715f320a39cea87d4cb06e3ae9a330fb5da6e403	https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz
+alternate	P10275v311.txt	199759	0a1b5f7e6cf2b790935189122fe924faf7a3d28902b858e5fa096b7c43cf1c95	https://rest.uniprot.org/unisave/P10275?format=txt&versions=311
+alternate	P10275-2.fa	480	64dba8b9de9053597653e06d0340662780ec61cf9ff38a26e151b8b07c83109a	https://rest.uniprot.org/uniprotkb/P10275-2.fasta
+alternate	NP_001011645.1.fa	454	bb61e58e7d389fccef39c128e5c4dc65d2f3ad7e3007381c8ce0d11b6540a3cb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_001011645.1&db=protein&report=fasta&retmode=text
+alternate	NP_000035.2.fa	991	f1efe5f71e3a63e0d8684df239e94d03bd2e764d6c212951bd09cddeaaea1270	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_000035.2&db=protein&report=fasta&retmode=text
+alternate	NP_001011645.1.gp	10453	3039196eea822dbf855ff84b8fccab14b131ad39e4497cf6889dee153afc74de	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_001011645.1&db=protein&report=genpept&retmode=text

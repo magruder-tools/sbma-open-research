@@ -1,0 +1,4 @@
+dataset,table_rows,distinct_predicted_ids,linked_to_S1,distinct_non_MET_parent_accessions,parent_AR,any_AR,candidate_prefix_in_MET,S1_rows,S1_distinct_sequences
+GB2,4034,470,470,3542,False,0,0,453341,206437
+HeLa,4325,451,451,3857,False,0,0,453341,206437
+either,8359,794,794,4775,False,0,0,453341,206437

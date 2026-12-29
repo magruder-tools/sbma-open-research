@@ -1,0 +1,3 @@
+species,full_length,start,suffix,after_tryptic_site,first_cut,second_cut,third_cut,small_second
+human,920,191,730,False,20,22,32,False
+mouse,899,170,730,False,34,36,46,False
