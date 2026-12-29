@@ -1,0 +1,10 @@
+series	file	bytes	sha256	url
+GSE216372	GSE216372_series_matrix.txt.gz	2375	9f74b26936ac541225b1990c9717b44c46741cbb89a0040d3db3440a2920bf3b	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE216nnn/GSE216372/matrix/GSE216372_series_matrix.txt.gz
+GSE68441	GSE68441_series_matrix.txt.gz	2552466	d48700fbb035e550680a0cac3b4edffc75abb81c830c383a93fe35cf27c3bc35	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE68nnn/GSE68441/matrix/GSE68441_series_matrix.txt.gz
+GSE61886	GSE61886_series_matrix.txt.gz	1691044	ce1103b262947c163330a47e87de16030c6af37d58f1434f474f1470a006eefa	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE61nnn/GSE61886/matrix/GSE61886_series_matrix.txt.gz
+GSE216372	GSE216372_all_genes_all_samples_ARKO_vs_WT.xlsx	15955318	f51565e6828fac9f1815707c0ebc8b87505a42dc0f50d63f27538720935ec94d	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE216nnn/GSE216372/suppl/GSE216372_all_genes_all_samples_ARKO_vs_WT.xlsx
+GPL6371	GPL6371_family.soft.gz	11596960	4d40db6cfe111d668c457fc059e444edacaa108ce2b41cd1a80e31c62be91dff	https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL6nnn/GPL6371/soft/GPL6371_family.soft.gz
+GPL11202	GPL11202.soft	25573417	7ad970b5f32b1924411676957c9d3209b536bf639721ffe67de651269c5de758	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL11202&targ=self&form=text&view=full
+GSE61886	GSE61886_RAW.tar	42444800	2e22d89baff9fe9f2fffeefb88b4e23f503be05e35d577e1b9afc86d78935e7b	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE61nnn/GSE61886/suppl/GSE61886_RAW.tar
+GSE68441	GSE68441_RAW.tar	177838080	40f8f896304b3f5ac0a963ab5b59da8ed21a2e36448c8904777cea7614578240	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE68nnn/GSE68441/suppl/GSE68441_RAW.tar
+mouse102	Mus_musculus.GRCm38.cdna.all.fa.gz	52200594	2947b18c23ca387ca5509a298c8feaa09b719c0110852851892e973da60ff655	https://ftp.ensembl.org/pub/release-102/fasta/mus_musculus/cdna/Mus_musculus.GRCm38.cdna.all.fa.gz
