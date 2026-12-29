@@ -1,0 +1,5 @@
+# Are differences in public detection due only to the extra samples?
+
+**22:32 UTC · after initial tissue totals.** Two Snaptron GTEx compilations show 66/475 versus 27/881 skeletal muscle libraries with any alternate-to-next-exon support and 175/271 versus 229/492 in left ventricle. This is a direct warning about reading across pipelines. Public GTEx tissue medians and the GTEx long-read annotation and counts have been seen. We have not linked libraries across compilations.
+
+For each release use only GTEx sample IDs that occur once in that release, verify the tissue assignments and check sensitivity to matching run accession instead if possible. Report overlap for any support and at least two reads, on the common samples, for the direct path, the upstream junction, its alternative acceptor three bases away and the downstream junction. I expect the detection loss in skeletal muscle to persist after matching. Treat incomplete identifiers and label changes explicitly. Analyze tissue totals and report aggregate data only. Avoid claiming one pipeline gives the truth.
