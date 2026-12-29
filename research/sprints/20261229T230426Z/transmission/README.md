@@ -5,6 +5,7 @@
 **Research decision.** Keep a shoulder and hand comparison when assessing existing recordings. Keep both shoulder results if available. Record first and later raw amplitudes, plus the percentage. The evidence does not establish a diagnostic rule, that transmission failure causes fatigue or that altering this response improves daily life. This is a secondary analysis of published aggregate evidence.
 
 * [Why changing units matters, including an exact numerical counterexample](scale.md)
+* [A counterexample in ALS and why the sign matters](comparison.md) · [Local aggregate summary code](response_summary.py)
 * [Methods, limitations and replay instructions](methods.md) · [source versions](sources.tsv)
 * [Early expectations](plan.md) · [follow-up predictions](amplitude-plan.md) · [project index](../README.md)
 
