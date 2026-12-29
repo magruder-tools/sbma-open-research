@@ -1,0 +1,3 @@
+transcript,exons,first,last,incoming,plus3,outgoing,direct,next
+ENST00000374690.8,8,67544032,67724288,False,False,False,True,True
+ENST00000396043.2,8,67568889,67723989,False,False,True,False,True

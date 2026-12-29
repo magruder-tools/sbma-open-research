@@ -1,0 +1,253 @@
+key,tissue,junction,min_reads,n,pos1,pos2,yes_yes,yes_no,no_yes,no_no,support1,support2,same_count_positive
+SAMPID,ALL_SAME_TISSUE,incoming,1,9187,279,343,269,10,74,8834,314,386,258
+SAMPID,ALL_SAME_TISSUE,incoming,2,9187,26,35,21,5,14,9147,314,386,21
+SAMPID,ALL_SAME_TISSUE,incoming,5,9187,2,2,2,0,0,9185,314,386,2
+SAMPID,ALL_SAME_TISSUE,plus3,1,9187,173,213,172,1,41,8973,208,256,164
+SAMPID,ALL_SAME_TISSUE,plus3,2,9187,26,29,23,3,6,9155,208,256,20
+SAMPID,ALL_SAME_TISSUE,plus3,5,9187,1,2,0,1,2,9184,208,256,0
+SAMPID,ALL_SAME_TISSUE,outgoing,1,9187,892,327,322,570,5,8290,2099,1425,210
+SAMPID,ALL_SAME_TISSUE,outgoing,2,9187,337,327,300,37,27,8823,2099,1425,210
+SAMPID,ALL_SAME_TISSUE,outgoing,5,9187,79,73,72,7,1,9107,2099,1425,27
+SAMPID,ALL_SAME_TISSUE,direct,1,9187,5496,4512,4375,1121,137,3554,21659,25862,1490
+SAMPID,ALL_SAME_TISSUE,direct,2,9187,3920,4512,3870,50,642,4625,21659,25862,1490
+SAMPID,ALL_SAME_TISSUE,direct,5,9187,1479,2029,1451,28,578,7130,21659,25862,317
+SAMPID,ALL_SAME_TISSUE,next,1,9187,6254,6328,6226,28,102,2831,32504,34184,3986
+SAMPID,ALL_SAME_TISSUE,next,2,9187,4844,5008,4798,46,210,4133,32504,34184,2796
+SAMPID,ALL_SAME_TISSUE,next,5,9187,2391,2545,2321,70,224,6572,32504,34184,1043
+SAMPID,ALL_SAME_TISSUE,any_in,1,9187,438,530,427,11,103,8646,522,642,400
+SAMPID,ALL_SAME_TISSUE,any_in,2,9187,60,78,53,7,25,9102,522,642,45
+SAMPID,ALL_SAME_TISSUE,any_in,5,9187,3,4,2,1,2,9182,522,642,2
+SAMPID,ALL_SAME_TISSUE,both,1,9187,94,47,36,58,11,9082,110,69,31
+SAMPID,ALL_SAME_TISSUE,both,2,9187,10,13,8,2,5,9172,110,69,7
+SAMPID,ALL_SAME_TISSUE,both,5,9187,1,1,1,0,0,9186,110,69,1
+SAMPID,Muscle - Skeletal,incoming,1,474,21,25,21,0,4,449,26,30,19
+SAMPID,Muscle - Skeletal,incoming,2,474,2,2,1,1,1,471,26,30,1
+SAMPID,Muscle - Skeletal,incoming,5,474,1,1,1,0,0,473,26,30,1
+SAMPID,Muscle - Skeletal,plus3,1,474,17,18,17,0,1,456,24,26,15
+SAMPID,Muscle - Skeletal,plus3,2,474,4,4,4,0,0,470,24,26,2
+SAMPID,Muscle - Skeletal,plus3,5,474,1,1,0,1,1,472,24,26,0
+SAMPID,Muscle - Skeletal,outgoing,1,474,66,16,16,50,0,408,98,40,13
+SAMPID,Muscle - Skeletal,outgoing,2,474,20,16,15,5,1,453,98,40,13
+SAMPID,Muscle - Skeletal,outgoing,5,474,2,1,1,1,0,472,98,40,0
+SAMPID,Muscle - Skeletal,direct,1,474,408,369,363,45,6,60,1871,2259,104
+SAMPID,Muscle - Skeletal,direct,2,474,337,369,334,3,35,102,1871,2259,104
+SAMPID,Muscle - Skeletal,direct,5,474,150,206,147,3,59,265,1871,2259,30
+SAMPID,Muscle - Skeletal,next,1,474,437,439,436,1,3,34,2674,2762,241
+SAMPID,Muscle - Skeletal,next,2,474,397,404,396,1,8,69,2674,2762,209
+SAMPID,Muscle - Skeletal,next,5,474,238,255,234,4,21,215,2674,2762,103
+SAMPID,Muscle - Skeletal,any_in,1,474,36,40,36,0,4,434,50,56,33
+SAMPID,Muscle - Skeletal,any_in,2,474,6,7,6,0,1,467,50,56,4
+SAMPID,Muscle - Skeletal,any_in,5,474,2,2,1,1,1,471,50,56,1
+SAMPID,Muscle - Skeletal,both,1,474,13,4,4,9,0,461,18,11,3
+SAMPID,Muscle - Skeletal,both,2,474,2,2,2,0,0,472,18,11,1
+SAMPID,Muscle - Skeletal,both,5,474,1,1,1,0,0,473,18,11,1
+SAMPID,Heart - Left Ventricle,incoming,1,270,8,9,7,1,2,260,9,10,7
+SAMPID,Heart - Left Ventricle,incoming,2,270,1,1,1,0,0,269,9,10,1
+SAMPID,Heart - Left Ventricle,incoming,5,270,0,0,0,0,0,270,9,10,0
+SAMPID,Heart - Left Ventricle,plus3,1,270,5,5,5,0,0,265,5,5,5
+SAMPID,Heart - Left Ventricle,plus3,2,270,0,0,0,0,0,270,5,5,0
+SAMPID,Heart - Left Ventricle,plus3,5,270,0,0,0,0,0,270,5,5,0
+SAMPID,Heart - Left Ventricle,outgoing,1,270,174,138,137,37,1,95,1020,892,70
+SAMPID,Heart - Left Ventricle,outgoing,2,270,132,138,131,1,7,131,1020,892,70
+SAMPID,Heart - Left Ventricle,outgoing,5,270,60,57,57,3,0,210,1020,892,20
+SAMPID,Heart - Left Ventricle,direct,1,270,203,180,177,26,3,64,920,1020,54
+SAMPID,Heart - Left Ventricle,direct,2,270,163,180,159,4,21,86,920,1020,54
+SAMPID,Heart - Left Ventricle,direct,5,270,57,90,57,0,33,180,920,1020,11
+SAMPID,Heart - Left Ventricle,next,1,270,226,226,226,0,0,44,2197,2163,106
+SAMPID,Heart - Left Ventricle,next,2,270,206,210,206,0,4,60,2197,2163,90
+SAMPID,Heart - Left Ventricle,next,5,270,147,152,145,2,7,116,2197,2163,52
+SAMPID,Heart - Left Ventricle,any_in,1,270,13,14,12,1,2,255,14,15,12
+SAMPID,Heart - Left Ventricle,any_in,2,270,1,1,1,0,0,269,14,15,1
+SAMPID,Heart - Left Ventricle,any_in,5,270,0,0,0,0,0,270,14,15,0
+SAMPID,Heart - Left Ventricle,both,1,270,12,12,10,2,2,256,13,13,10
+SAMPID,Heart - Left Ventricle,both,2,270,1,1,1,0,0,269,13,13,1
+SAMPID,Heart - Left Ventricle,both,5,270,0,0,0,0,0,270,13,13,0
+SAMPID,Heart - Atrial Appendage,incoming,1,217,8,10,8,0,2,207,8,10,8
+SAMPID,Heart - Atrial Appendage,incoming,2,217,0,0,0,0,0,217,8,10,0
+SAMPID,Heart - Atrial Appendage,incoming,5,217,0,0,0,0,0,217,8,10,0
+SAMPID,Heart - Atrial Appendage,plus3,1,217,4,4,3,1,1,212,4,4,3
+SAMPID,Heart - Atrial Appendage,plus3,2,217,0,0,0,0,0,217,4,4,0
+SAMPID,Heart - Atrial Appendage,plus3,5,217,0,0,0,0,0,217,4,4,0
+SAMPID,Heart - Atrial Appendage,outgoing,1,217,123,72,72,51,0,94,296,251,47
+SAMPID,Heart - Atrial Appendage,outgoing,2,217,68,72,64,4,8,141,296,251,47
+SAMPID,Heart - Atrial Appendage,outgoing,5,217,15,14,14,1,0,202,296,251,7
+SAMPID,Heart - Atrial Appendage,direct,1,217,170,147,141,29,6,41,522,628,53
+SAMPID,Heart - Atrial Appendage,direct,2,217,122,147,121,1,26,69,522,628,53
+SAMPID,Heart - Atrial Appendage,direct,5,217,33,52,33,0,19,165,522,628,14
+SAMPID,Heart - Atrial Appendage,next,1,217,200,203,200,0,3,14,1019,1079,123
+SAMPID,Heart - Atrial Appendage,next,2,217,175,182,173,2,9,33,1019,1079,106
+SAMPID,Heart - Atrial Appendage,next,5,217,93,98,89,4,9,115,1019,1079,49
+SAMPID,Heart - Atrial Appendage,any_in,1,217,12,14,11,1,3,202,12,14,11
+SAMPID,Heart - Atrial Appendage,any_in,2,217,0,0,0,0,0,217,12,14,0
+SAMPID,Heart - Atrial Appendage,any_in,5,217,0,0,0,0,0,217,12,14,0
+SAMPID,Heart - Atrial Appendage,both,1,217,8,8,5,3,3,206,8,8,5
+SAMPID,Heart - Atrial Appendage,both,2,217,0,0,0,0,0,217,8,8,0
+SAMPID,Heart - Atrial Appendage,both,5,217,0,0,0,0,0,217,8,8,0
+SAMPID,Prostate,incoming,1,118,14,16,13,1,3,101,14,19,10
+SAMPID,Prostate,incoming,2,118,0,3,0,0,3,115,14,19,0
+SAMPID,Prostate,incoming,5,118,0,0,0,0,0,118,14,19,0
+SAMPID,Prostate,plus3,1,118,9,11,9,0,2,107,11,12,8
+SAMPID,Prostate,plus3,2,118,2,1,1,1,0,116,11,12,1
+SAMPID,Prostate,plus3,5,118,0,0,0,0,0,118,11,12,0
+SAMPID,Prostate,outgoing,1,118,17,6,5,12,1,100,24,13,5
+SAMPID,Prostate,outgoing,2,118,6,6,5,1,1,111,24,13,5
+SAMPID,Prostate,outgoing,5,118,0,0,0,0,0,118,24,13,0
+SAMPID,Prostate,direct,1,118,114,112,112,2,0,4,813,1055,25
+SAMPID,Prostate,direct,2,118,109,112,109,0,3,6,813,1055,25
+SAMPID,Prostate,direct,5,118,70,91,70,0,21,27,813,1055,14
+SAMPID,Prostate,next,1,118,115,115,115,0,0,3,1247,1348,46
+SAMPID,Prostate,next,2,118,112,114,112,0,2,4,1247,1348,45
+SAMPID,Prostate,next,5,118,97,98,97,0,1,20,1247,1348,33
+SAMPID,Prostate,any_in,1,118,21,25,20,1,5,92,25,31,16
+SAMPID,Prostate,any_in,2,118,3,4,2,1,2,113,25,31,1
+SAMPID,Prostate,any_in,5,118,0,0,0,0,0,118,25,31,0
+SAMPID,Prostate,both,1,118,5,1,1,4,0,113,6,2,0
+SAMPID,Prostate,both,2,118,1,1,0,1,1,116,6,2,0
+SAMPID,Prostate,both,5,118,0,0,0,0,0,118,6,2,0
+SAMPID,Brain - Spinal cord (cervical c-1),incoming,1,76,2,2,2,0,0,74,2,2,2
+SAMPID,Brain - Spinal cord (cervical c-1),incoming,2,76,0,0,0,0,0,76,2,2,0
+SAMPID,Brain - Spinal cord (cervical c-1),incoming,5,76,0,0,0,0,0,76,2,2,0
+SAMPID,Brain - Spinal cord (cervical c-1),plus3,1,76,0,0,0,0,0,76,0,0,0
+SAMPID,Brain - Spinal cord (cervical c-1),plus3,2,76,0,0,0,0,0,76,0,0,0
+SAMPID,Brain - Spinal cord (cervical c-1),plus3,5,76,0,0,0,0,0,76,0,0,0
+SAMPID,Brain - Spinal cord (cervical c-1),outgoing,1,76,1,0,0,1,0,75,1,0,0
+SAMPID,Brain - Spinal cord (cervical c-1),outgoing,2,76,0,0,0,0,0,76,1,0,0
+SAMPID,Brain - Spinal cord (cervical c-1),outgoing,5,76,0,0,0,0,0,76,1,0,0
+SAMPID,Brain - Spinal cord (cervical c-1),direct,1,76,27,13,11,16,2,47,42,35,7
+SAMPID,Brain - Spinal cord (cervical c-1),direct,2,76,8,13,7,1,6,62,42,35,7
+SAMPID,Brain - Spinal cord (cervical c-1),direct,5,76,1,1,1,0,0,75,42,35,1
+SAMPID,Brain - Spinal cord (cervical c-1),next,1,76,33,35,33,0,2,41,58,63,28
+SAMPID,Brain - Spinal cord (cervical c-1),next,2,76,15,16,15,0,1,60,58,63,11
+SAMPID,Brain - Spinal cord (cervical c-1),next,5,76,2,2,2,0,0,74,58,63,2
+SAMPID,Brain - Spinal cord (cervical c-1),any_in,1,76,2,2,2,0,0,74,2,2,2
+SAMPID,Brain - Spinal cord (cervical c-1),any_in,2,76,0,0,0,0,0,76,2,2,0
+SAMPID,Brain - Spinal cord (cervical c-1),any_in,5,76,0,0,0,0,0,76,2,2,0
+SAMPID,Brain - Spinal cord (cervical c-1),both,1,76,0,0,0,0,0,76,0,0,0
+SAMPID,Brain - Spinal cord (cervical c-1),both,2,76,0,0,0,0,0,76,0,0,0
+SAMPID,Brain - Spinal cord (cervical c-1),both,5,76,0,0,0,0,0,76,0,0,0
+Run,ALL_SAME_TISSUE,incoming,1,9339,280,345,270,10,75,8984,315,390,259
+Run,ALL_SAME_TISSUE,incoming,2,9339,26,36,21,5,15,9298,315,390,21
+Run,ALL_SAME_TISSUE,incoming,5,9339,2,2,2,0,0,9337,315,390,2
+Run,ALL_SAME_TISSUE,plus3,1,9339,175,216,174,1,42,9122,211,261,166
+Run,ALL_SAME_TISSUE,plus3,2,9339,27,31,24,3,7,9305,211,261,21
+Run,ALL_SAME_TISSUE,plus3,5,9339,1,2,0,1,2,9336,211,261,0
+Run,ALL_SAME_TISSUE,outgoing,1,9339,899,329,324,575,5,8435,2109,1430,212
+Run,ALL_SAME_TISSUE,outgoing,2,9339,339,329,302,37,27,8973,2109,1430,212
+Run,ALL_SAME_TISSUE,outgoing,5,9339,79,73,72,7,1,9259,2109,1430,27
+Run,ALL_SAME_TISSUE,direct,1,9339,5527,4534,4396,1131,138,3674,21807,26042,1499
+Run,ALL_SAME_TISSUE,direct,2,9339,3937,4534,3887,50,647,4755,21807,26042,1499
+Run,ALL_SAME_TISSUE,direct,5,9339,1486,2036,1458,28,578,7275,21807,26042,317
+Run,ALL_SAME_TISSUE,next,1,9339,6290,6362,6260,30,102,2947,32775,34441,4008
+Run,ALL_SAME_TISSUE,next,2,9339,4870,5031,4821,49,210,4259,32775,34441,2810
+Run,ALL_SAME_TISSUE,next,5,9339,2405,2558,2335,70,223,6711,32775,34441,1049
+Run,ALL_SAME_TISSUE,any_in,1,9339,440,534,429,11,105,8794,526,651,402
+Run,ALL_SAME_TISSUE,any_in,2,9339,62,82,55,7,27,9250,526,651,47
+Run,ALL_SAME_TISSUE,any_in,5,9339,3,4,2,1,2,9334,526,651,2
+Run,ALL_SAME_TISSUE,both,1,9339,96,48,37,59,11,9232,113,71,32
+Run,ALL_SAME_TISSUE,both,2,9339,11,14,9,2,5,9323,113,71,8
+Run,ALL_SAME_TISSUE,both,5,9339,1,1,1,0,0,9338,113,71,1
+Run,Muscle - Skeletal,incoming,1,474,21,25,21,0,4,449,26,30,19
+Run,Muscle - Skeletal,incoming,2,474,2,2,1,1,1,471,26,30,1
+Run,Muscle - Skeletal,incoming,5,474,1,1,1,0,0,473,26,30,1
+Run,Muscle - Skeletal,plus3,1,474,17,18,17,0,1,456,24,26,15
+Run,Muscle - Skeletal,plus3,2,474,4,4,4,0,0,470,24,26,2
+Run,Muscle - Skeletal,plus3,5,474,1,1,0,1,1,472,24,26,0
+Run,Muscle - Skeletal,outgoing,1,474,66,16,16,50,0,408,98,40,13
+Run,Muscle - Skeletal,outgoing,2,474,20,16,15,5,1,453,98,40,13
+Run,Muscle - Skeletal,outgoing,5,474,2,1,1,1,0,472,98,40,0
+Run,Muscle - Skeletal,direct,1,474,409,370,364,45,6,59,1875,2263,105
+Run,Muscle - Skeletal,direct,2,474,338,370,335,3,35,101,1875,2263,105
+Run,Muscle - Skeletal,direct,5,474,150,206,147,3,59,265,1875,2263,30
+Run,Muscle - Skeletal,next,1,474,437,439,436,1,3,34,2685,2773,241
+Run,Muscle - Skeletal,next,2,474,398,405,397,1,8,68,2685,2773,210
+Run,Muscle - Skeletal,next,5,474,239,256,235,4,21,214,2685,2773,104
+Run,Muscle - Skeletal,any_in,1,474,36,40,36,0,4,434,50,56,33
+Run,Muscle - Skeletal,any_in,2,474,6,7,6,0,1,467,50,56,4
+Run,Muscle - Skeletal,any_in,5,474,2,2,1,1,1,471,50,56,1
+Run,Muscle - Skeletal,both,1,474,13,4,4,9,0,461,18,11,3
+Run,Muscle - Skeletal,both,2,474,2,2,2,0,0,472,18,11,1
+Run,Muscle - Skeletal,both,5,474,1,1,1,0,0,473,18,11,1
+Run,Heart - Left Ventricle,incoming,1,271,8,9,7,1,2,261,9,10,7
+Run,Heart - Left Ventricle,incoming,2,271,1,1,1,0,0,270,9,10,1
+Run,Heart - Left Ventricle,incoming,5,271,0,0,0,0,0,271,9,10,0
+Run,Heart - Left Ventricle,plus3,1,271,5,5,5,0,0,266,5,5,5
+Run,Heart - Left Ventricle,plus3,2,271,0,0,0,0,0,271,5,5,0
+Run,Heart - Left Ventricle,plus3,5,271,0,0,0,0,0,271,5,5,0
+Run,Heart - Left Ventricle,outgoing,1,271,175,138,137,38,1,95,1021,892,70
+Run,Heart - Left Ventricle,outgoing,2,271,132,138,131,1,7,132,1021,892,70
+Run,Heart - Left Ventricle,outgoing,5,271,60,57,57,3,0,211,1021,892,20
+Run,Heart - Left Ventricle,direct,1,271,204,180,177,27,3,64,921,1020,54
+Run,Heart - Left Ventricle,direct,2,271,163,180,159,4,21,87,921,1020,54
+Run,Heart - Left Ventricle,direct,5,271,57,90,57,0,33,181,921,1020,11
+Run,Heart - Left Ventricle,next,1,271,227,227,227,0,0,44,2203,2171,106
+Run,Heart - Left Ventricle,next,2,271,207,211,207,0,4,60,2203,2171,90
+Run,Heart - Left Ventricle,next,5,271,148,153,146,2,7,116,2203,2171,52
+Run,Heart - Left Ventricle,any_in,1,271,13,14,12,1,2,256,14,15,12
+Run,Heart - Left Ventricle,any_in,2,271,1,1,1,0,0,270,14,15,1
+Run,Heart - Left Ventricle,any_in,5,271,0,0,0,0,0,271,14,15,0
+Run,Heart - Left Ventricle,both,1,271,12,12,10,2,2,257,13,13,10
+Run,Heart - Left Ventricle,both,2,271,1,1,1,0,0,270,13,13,1
+Run,Heart - Left Ventricle,both,5,271,0,0,0,0,0,271,13,13,0
+Run,Heart - Atrial Appendage,incoming,1,218,8,10,8,0,2,208,8,10,8
+Run,Heart - Atrial Appendage,incoming,2,218,0,0,0,0,0,218,8,10,0
+Run,Heart - Atrial Appendage,incoming,5,218,0,0,0,0,0,218,8,10,0
+Run,Heart - Atrial Appendage,plus3,1,218,4,4,3,1,1,213,4,4,3
+Run,Heart - Atrial Appendage,plus3,2,218,0,0,0,0,0,218,4,4,0
+Run,Heart - Atrial Appendage,plus3,5,218,0,0,0,0,0,218,4,4,0
+Run,Heart - Atrial Appendage,outgoing,1,218,124,72,72,52,0,94,297,251,47
+Run,Heart - Atrial Appendage,outgoing,2,218,68,72,64,4,8,142,297,251,47
+Run,Heart - Atrial Appendage,outgoing,5,218,15,14,14,1,0,203,297,251,7
+Run,Heart - Atrial Appendage,direct,1,218,171,148,142,29,6,41,523,630,53
+Run,Heart - Atrial Appendage,direct,2,218,122,148,121,1,27,69,523,630,53
+Run,Heart - Atrial Appendage,direct,5,218,33,52,33,0,19,166,523,630,14
+Run,Heart - Atrial Appendage,next,1,218,201,204,201,0,3,14,1027,1087,124
+Run,Heart - Atrial Appendage,next,2,218,176,183,174,2,9,33,1027,1087,107
+Run,Heart - Atrial Appendage,next,5,218,94,99,90,4,9,115,1027,1087,50
+Run,Heart - Atrial Appendage,any_in,1,218,12,14,11,1,3,203,12,14,11
+Run,Heart - Atrial Appendage,any_in,2,218,0,0,0,0,0,218,12,14,0
+Run,Heart - Atrial Appendage,any_in,5,218,0,0,0,0,0,218,12,14,0
+Run,Heart - Atrial Appendage,both,1,218,8,8,5,3,3,207,8,8,5
+Run,Heart - Atrial Appendage,both,2,218,0,0,0,0,0,218,8,8,0
+Run,Heart - Atrial Appendage,both,5,218,0,0,0,0,0,218,8,8,0
+Run,Prostate,incoming,1,118,14,16,13,1,3,101,14,19,10
+Run,Prostate,incoming,2,118,0,3,0,0,3,115,14,19,0
+Run,Prostate,incoming,5,118,0,0,0,0,0,118,14,19,0
+Run,Prostate,plus3,1,118,9,11,9,0,2,107,11,12,8
+Run,Prostate,plus3,2,118,2,1,1,1,0,116,11,12,1
+Run,Prostate,plus3,5,118,0,0,0,0,0,118,11,12,0
+Run,Prostate,outgoing,1,118,17,6,5,12,1,100,24,13,5
+Run,Prostate,outgoing,2,118,6,6,5,1,1,111,24,13,5
+Run,Prostate,outgoing,5,118,0,0,0,0,0,118,24,13,0
+Run,Prostate,direct,1,118,114,112,112,2,0,4,815,1065,25
+Run,Prostate,direct,2,118,109,112,109,0,3,6,815,1065,25
+Run,Prostate,direct,5,118,70,91,70,0,21,27,815,1065,14
+Run,Prostate,next,1,118,115,115,115,0,0,3,1256,1356,47
+Run,Prostate,next,2,118,112,114,112,0,2,4,1256,1356,46
+Run,Prostate,next,5,118,97,98,97,0,1,20,1256,1356,34
+Run,Prostate,any_in,1,118,21,25,20,1,5,92,25,31,16
+Run,Prostate,any_in,2,118,3,4,2,1,2,113,25,31,1
+Run,Prostate,any_in,5,118,0,0,0,0,0,118,25,31,0
+Run,Prostate,both,1,118,5,1,1,4,0,113,6,2,0
+Run,Prostate,both,2,118,1,1,0,1,1,116,6,2,0
+Run,Prostate,both,5,118,0,0,0,0,0,118,6,2,0
+Run,Brain - Spinal cord (cervical c-1),incoming,1,76,2,2,2,0,0,74,2,2,2
+Run,Brain - Spinal cord (cervical c-1),incoming,2,76,0,0,0,0,0,76,2,2,0
+Run,Brain - Spinal cord (cervical c-1),incoming,5,76,0,0,0,0,0,76,2,2,0
+Run,Brain - Spinal cord (cervical c-1),plus3,1,76,0,0,0,0,0,76,0,0,0
+Run,Brain - Spinal cord (cervical c-1),plus3,2,76,0,0,0,0,0,76,0,0,0
+Run,Brain - Spinal cord (cervical c-1),plus3,5,76,0,0,0,0,0,76,0,0,0
+Run,Brain - Spinal cord (cervical c-1),outgoing,1,76,1,0,0,1,0,75,1,0,0
+Run,Brain - Spinal cord (cervical c-1),outgoing,2,76,0,0,0,0,0,76,1,0,0
+Run,Brain - Spinal cord (cervical c-1),outgoing,5,76,0,0,0,0,0,76,1,0,0
+Run,Brain - Spinal cord (cervical c-1),direct,1,76,27,13,11,16,2,47,42,35,7
+Run,Brain - Spinal cord (cervical c-1),direct,2,76,8,13,7,1,6,62,42,35,7
+Run,Brain - Spinal cord (cervical c-1),direct,5,76,1,1,1,0,0,75,42,35,1
+Run,Brain - Spinal cord (cervical c-1),next,1,76,33,35,33,0,2,41,58,63,28
+Run,Brain - Spinal cord (cervical c-1),next,2,76,15,16,15,0,1,60,58,63,11
+Run,Brain - Spinal cord (cervical c-1),next,5,76,2,2,2,0,0,74,58,63,2
+Run,Brain - Spinal cord (cervical c-1),any_in,1,76,2,2,2,0,0,74,2,2,2
+Run,Brain - Spinal cord (cervical c-1),any_in,2,76,0,0,0,0,0,76,2,2,0
+Run,Brain - Spinal cord (cervical c-1),any_in,5,76,0,0,0,0,0,76,2,2,0
+Run,Brain - Spinal cord (cervical c-1),both,1,76,0,0,0,0,0,76,0,0,0
+Run,Brain - Spinal cord (cervical c-1),both,2,76,0,0,0,0,0,76,0,0,0
+Run,Brain - Spinal cord (cervical c-1),both,5,76,0,0,0,0,0,76,0,0,0

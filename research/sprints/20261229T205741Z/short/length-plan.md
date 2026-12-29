@@ -1,0 +1,5 @@
+# A length-based prediction from the matched samples
+
+**22:34 UTC, after AR results only.** At the 74,233-base intron leaving exon 1b, 66 versus 16 matched skeletal muscle samples had one or more supporting reads, falling to 20 versus 16 at two or more. The longer direct intron also shows no singletons in those samples in the newer compilation. The shorter incoming and next introns do show them. A possible explanation is STAR's length-dependent reporting threshold. This is currently from memory. Verify documentation, actual pipeline and whether an annotation exception applies.
+
+Test outside AR, in the two short windows chr1:10000000-10010000 and chr12:50000000-50010000, plus chrX:75000000-75010000. Include all overlapping introns. Predict that in the newer compilation there are no or exceptionally few single-read sample calls above 50,000 bases, and that calls of two reads become scarce above 100,000. Compare the earlier compilation as a control. Check the longest distance and note any exceptions, multiple mapping or different sources before any mechanistic claim. An incidental exact threshold cannot establish the reason for any individual zero.

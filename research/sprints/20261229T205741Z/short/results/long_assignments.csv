@@ -1,0 +1,3 @@
+transcript,n,FLAIR_count,GENCODE_count,FLAIR_positive,GENCODE_positive,both_positive,both_ge2,FLAIR_max,GENCODE_max
+ENST00000374690.8,92,2280,54,79,32,32,12,175,7
+ENST00000396043.2,92,36,47,17,19,15,6,8,14

@@ -12,3 +12,16 @@ alternate	P10275-2.fa	480	64dba8b9de9053597653e06d0340662780ec61cf9ff38a26e151b8
 alternate	NP_001011645.1.fa	454	bb61e58e7d389fccef39c128e5c4dc65d2f3ad7e3007381c8ce0d11b6540a3cb	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_001011645.1&db=protein&report=fasta&retmode=text
 alternate	NP_000035.2.fa	991	f1efe5f71e3a63e0d8684df239e94d03bd2e764d6c212951bd09cddeaaea1270	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_000035.2&db=protein&report=fasta&retmode=text
 alternate	NP_001011645.1.gp	10453	3039196eea822dbf855ff84b8fccab14b131ad39e4497cf6889dee153afc74de	https://www.ncbi.nlm.nih.gov/sviewer/viewer.fcgi?id=NP_001011645.1&db=protein&report=genpept&retmode=text
+metadata	v1.tsv	23676733	c3a6695a19d9e63ef30d70b670377c1840c94761a513b98f2563eb85f9d927ab	https://snaptron.cs.jhu.edu/data/gtex/samples.tsv
+metadata	v2.tsv	24948102	145d6335e306b1c4fe5d83944657e1753cdf3b9c497b963f177091dba5391fce	https://snaptron.cs.jhu.edu/data/gtexv2/samples.tsv
+ann	flair_filter_transcripts.gtf.gz	14022086	c30ff2a1d8c80539eab0edabc25028e6faa1a5112303eb6d508fc72a95775d2a	https://storage.googleapis.com/adult-gtex/long-read-data/v9/long-read-RNA-seq/flair_filter_transcripts.gtf.gz
+ann	gtexJ10.json	190374	a40a84d1df95b1c176c729c77f43ac5840d0b6796b95e20bb59a39d21af8edbd	https://gtexportal.org/api/v2/expression/medianJunctionExpression?datasetId=gtex_v10&gencodeId=ENSG00000169083.18&itemsPerPage=2500
+ann	gtexJ8.json	199498	7646b2280d8e468578557666f9d663e106077356f3b8f368f67439f9a4e6e048	https://gtexportal.org/api/v2/expression/medianJunctionExpression?datasetId=gtex_v8&gencodeId=ENSG00000169083.16&itemsPerPage=2500
+ann	gtexTr10.json	90222	42a57a836e9f964837b79abc845f82cba29150e090d1fb404d3a8910ba741883	https://gtexportal.org/api/v2/expression/medianTranscriptExpression?datasetId=gtex_v10&gencodeId=ENSG00000169083.18&itemsPerPage=2500
+ann	gtexTr8.json	102701	04b989d1bde675a2f8856a03e269b032cc513d7807bd108fb13e15265bb42d8b	https://gtexportal.org/api/v2/expression/medianTranscriptExpression?datasetId=gtex_v8&gencodeId=ENSG00000169083.16&itemsPerPage=2500
+ann	quantification_flair_filter.counts.txt.gz	7261599	dd345ac1597c5b8e462019a1a0bd355e65aa2e5a80a91c8618a40e4abf8f39a4	https://storage.googleapis.com/adult-gtex/long-read-data/v9/long-read-RNA-seq/quantification_flair_filter.counts.txt.gz
+ann	quantification_gencode.counts.txt.gz	5374270	2a295abe3e1e6b2016ea18ffc4a1a8fb65f3ab42b645af9de3a567a60f25790b	https://storage.googleapis.com/adult-gtex/long-read-data/v9/long-read-RNA-seq/quantification_gencode.counts.txt.gz
+ann	snap.txt	90141	be6995ca56f84d016c9c34258cd62c703099cb75266daafe98c7e3962a390137	https://snaptron.cs.jhu.edu/gtex/snaptron?regions=chrX:67566200-67600000&header=1
+ann	snapR3.txt	135836	17f1bd702a8c2388247fb4ea3a1d0711909471d580f5337c0c6e46fd70407aa8	https://snaptron.cs.jhu.edu/gtexv2/snaptron?regions=chrX:67566200-67600000&header=1
+ann	adjacent1.txt	85365	5c50c5c5220fc4e12522904f78d8407ba73574d9eb14b376886c5c8647327b92	https://snaptron.cs.jhu.edu/gtex/snaptron?regions=chrX:67656000-67656500&header=1
+ann	adjacent2.txt	164669	cf8be775b4c6aa59b454ca54f6064413018c0363d307675a85d18ece3fc7e748	https://snaptron.cs.jhu.edu/gtexv2/snaptron?regions=chrX:67656000-67656500&header=1
