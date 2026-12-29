@@ -11,9 +11,9 @@ TARGETS=['Sln','Atp2a1','Atp2a2','Chrng','Eda2r','Ar','Pla2g4b','Gask1b','Gask1b
 TARGETS=list(dict.fromkeys(TARGETS))
 PLATFORMS={'GSE61886':'GPL6371','GSE68441':'GPL11202'}
 DEN=['Atp2a1','Atp2a2','Chrng']
-def source(folder, series):
+def source(folder, series, manifest=HERE/'sources.tsv'):
     files={}
-    with (HERE/'sources.tsv').open() as f:
+    with manifest.open() as f:
         items=list(csv.DictReader(f,delimiter='\t'))
     for r in items:
         if r['series'] not in series:continue
