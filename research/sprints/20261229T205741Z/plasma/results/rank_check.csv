@@ -1,0 +1,5 @@
+score,wins,pairs,fraction,as_high,placements,omit_one_min,omit_one_max
+lower bound,23,30,0.76666666667,31,286,0.65,0.9
+minimum shift,18,30,0.6,99,286,0.4,0.7
+weaker site evidence,24,30,0.8,23,286,0.7,0.95
+minimum detection,13,30,0.43333333333,189,286,0.35,0.6
