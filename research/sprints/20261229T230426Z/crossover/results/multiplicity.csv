@@ -1,0 +1,9 @@
+family,tests,endpoint,reported,holm
+T4_secondary,15,ALSFRS_R,0.094,1
+T4_secondary,15,tongue_kPa,0.023,0.322
+T4_secondary,15,cycles_room,0.872,1
+T4_secondary,15,cycles_cold,0.002,0.03
+T4_secondary_and_S3,45,ALSFRS_R,0.094,1
+T4_secondary_and_S3,45,tongue_kPa,0.023,1
+T4_secondary_and_S3,45,cycles_room,0.872,1
+T4_secondary_and_S3,45,cycles_cold,0.002,0.09

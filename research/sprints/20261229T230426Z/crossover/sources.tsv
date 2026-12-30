@@ -1,0 +1,9 @@
+file	bytes	sha256	url	doi	pmid	retracted_at_check	license_at_check	checked_utc
+PMC9639628.pdf	1001184	cff6fac5b00f9468fbde513ba63a5ed3d8e7b0535b40ff78c0594a06bd718df4	https://pmc-oa-opendata.s3.amazonaws.com/PMC9639628.1/PMC9639628.1.pdf	10.1002/acn3.51667	36208052	False	CC BY-NC-ND	2026-12-29
+PMC6144396.pdf	388916	7c15341b546266374f6edd62003548af9a1aad4e8be7b1563f441abede4bf3ce	https://pmc-oa-opendata.s3.amazonaws.com/PMC6144396.1/PMC6144396.1.pdf	10.1136/bmjopen-2018-023041	30206090	False	CC BY-NC	2026-12-29
+ACN3-9-1702-s001.pdf	418826	5d3766c1efe0bbf46a3822162b2ff2211dc0c993f21a8a86855211dd32353cdd	https://pmc-oa-opendata.s3.amazonaws.com/PMC9639628.1/ACN3-9-1702-s001.pdf	10.1002/acn3.51667	36208052	False	CC BY-NC-ND	2026-12-29
+NCT06862596.json	10680	3fb3007930529d1ff20fe7003a0bf5de6ffdfa0255498684b0b212a08949aefe	https://clinicaltrials.gov/api/v2/studies/NCT06862596				US registry API	2026-12-29
+UMIN000026150-en.html	36343	3ac53c3a31ae57177484048c4a010bbbcd3d14c3adcee7b0139a0f4e58483e32	https://center6.umin.ac.jp/cgi-open-bin/ctr/ctr.cgi?function=brows&action=brows&recptno=R000028606&type=summary&language=E				Japan registry record	2026-12-29
+UMIN000026150-ministry-en.html	15445	29bfc5e7cbe68e64fe73f650331c0e2a93d19515379c4bb444fdc52e4b44cd4a	https://rctportal.mhlw.go.jp/en/detail?trial_id=UMIN000026150				Japan registry record	2026-12-29
+jRCTs041180106-ministry-en.html	15275	4e592c376d8bfa63654830c0b4859a84f9f294e5c4928d4dbaa152dec8649da5	https://rctportal.mhlw.go.jp/en/detail?trial_id=jRCTs041180106				Japan registry record	2026-12-29
+jRCT2041240174-ministry-en.html	14676	496d3b61c78500b3d4e0eea469bb98e8fc840318382ffc920e33aaae46479249	https://rctportal.mhlw.go.jp/en/detail?trial_id=jRCT2041240174				Japan registry record	2026-12-29

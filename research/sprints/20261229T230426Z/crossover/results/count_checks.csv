@@ -1,0 +1,5 @@
+endpoint,positive_total_D,squared_total_D,marginal_lower,combined_lower,combined_upper,distinct_splits_of_second_moment
+ALSFRS_R,12,46,4,7,13,5
+SBMAFRS,4,76,1,4,15,11
+cycles_cold,37,249,6,8,17,27
+cycles_room,28,616,2,6,18,98

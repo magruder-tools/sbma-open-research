@@ -1,0 +1,9 @@
+endpoint,event,first_M_min,first_M_max,first_P_min,first_P_max,diff_min,diff_max,fisher_outer_min,fisher_outer_max
+ALSFRS_R,gain,4,4,0,0,4,4,0.0866873065,0.0866873065
+ALSFRS_R,decline,1,1,3,3,-2,-2,0.5820433437,0.5820433437
+SBMAFRS,gain,3,3,1,7,-4,2,0.178895408,1
+SBMAFRS,decline,4,4,1,6,-2,3,0.3034055728,1
+cycles_cold,gain,9,10,4,9,0,6,0.01083591331,1
+cycles_cold,decline,0,1,0,3,-3,1,0.2105263158,1
+cycles_room,gain,7,9,2,9,-2,7,0.005477494642,1
+cycles_room,decline,0,2,1,6,-6,1,0.01083591331,1

@@ -1,0 +1,11 @@
+comparison,minimum,maximum
+more_gain_on_M,8,13
+more_gain_on_P,1,4
+equal,4,10
+ahead_M_ge2,2,7
+ahead_P_ge2,1,2
+descriptive_sign_p,0.00341796875,0.2265625
+P1_gain,0,0
+P2_gain,2,2
+M1_gain,4,4
+M2_gain,4,6

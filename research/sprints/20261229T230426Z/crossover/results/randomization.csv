@@ -1,0 +1,2 @@
+endpoint,first_M_gain,first_P_gain,first_M_decline,first_P_decline,fisher_two_sided,assignments,absolute_mean_at_least_observed,unstratified_permutation_p
+ALSFRS_R,4,0,1,3,0.0866873065,184756,37092,0.2007620862
