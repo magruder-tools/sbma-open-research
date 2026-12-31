@@ -6,6 +6,8 @@ Which existing observations could change what the field measures, or which biolo
 
 A [comparison against all archived counts](trajectory/supplement.md) identifies a one-to-one mismatch between 336 names and numerical rows in a published SBMA table. We [reproduced both published totals and all 679 numerical rows](trajectory/refit.md) after matching by count vectors. [Recomputed SBMA results](trajectory/results/new_fit_sbma.csv) · [Recomputed SCA1 control](trajectory/results/new_fit_sca1.csv) · [Other predictions and failed tests](trajectory/related.md)
 
+[Nine sample patterns recur across two mouse RNA deposits](trajectory/pairing.md). Accounting for possible shared controls substantially weakens some cross-study findings. [One library has a distinctive pattern of sex markers](trajectory/t01.md), and removing it strengthens the direction of a selected 13-gene panel.
+
 ## Work in progress
 
 - [Research questions and decision rules](questions.md)

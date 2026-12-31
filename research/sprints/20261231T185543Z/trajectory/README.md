@@ -76,4 +76,6 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 
 [Do the two deposits share a pattern at the individual sample level?](overlap-plan.md)
 
-[Three control groups have matching individual patterns across the datasets](dependence-plan.md) · [Expression comparisons](results/mouse_pair_arm_pairs.csv) · [Exact fragments in the untreated groups](results/overlap_full_summary.csv)
+[Nine possible control pairs change interpretation of the two deposits](pairing.md) · [Expression comparisons](results/mouse_pair_arm_pairs.csv) · [Exact fragments in the untreated groups](results/overlap_full_summary.csv)
+
+[An external check of REST-regulated genes](rest-specific-plan.md)
