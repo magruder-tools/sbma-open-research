@@ -1,0 +1,4 @@
+name,url,bytes,sha256,bases,indices,matches,unequal_counts
+BR001762,https://www.ebi.ac.uk/ena/browser/api/fasta/BR001762,711770,e87cfcab01529ad1bfe64397c4d4ecee548703786f4e172fd1fbbfa2385cc894,700018,12735,40144,0
+X,https://ftp.ensembl.org/pub/release-102/fasta/mus_musculus/dna/Mus_musculus.GRCm38.dna.chromosome.X.fa.gz,49381343,9b0444aa950338c406460c0a6ec22969a9aae3939d435455e34334739b0942c3,171031299,12735,147326,0
+Y,https://ftp.ensembl.org/pub/release-102/fasta/mus_musculus/dna/Mus_musculus.GRCm38.dna.chromosome.Y.fa.gz,26655672,57402fc9b2b61a9685532023c9d72ee030e838c1f4ed13bfbe1e5b962a5a4e60,91744698,12735,43991,0

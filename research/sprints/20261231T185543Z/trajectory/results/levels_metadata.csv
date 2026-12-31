@@ -1,0 +1,32 @@
+series,gsm,title,level,age,group,pair,column,candidate_meta,candidate_titles
+GSE174709,GSM5324539,P8 brachial motor neuros rep1,Brachial,P8,WT,,,,
+GSE174709,GSM5324540,P8 brachial motor neuros rep2,Brachial,P8,WT,,,,
+GSE174709,GSM5324541,P8 brachial motor neuros rep3,Brachial,P8,WT,,,,
+GSE174709,GSM5324542,P8 thoracic motor neuros rep1,Thoracic,P8,WT,,,,
+GSE174709,GSM5324543,P8 thoracic motor neuros rep2,Thoracic,P8,WT,,,,
+GSE174709,GSM5324544,P8 thoracic motor neuros rep3,Thoracic,P8,WT,,,,
+GSE174709,GSM5324545,P8 lumbar motor neuros rep1,Lumbar,P8,WT,,,,
+GSE174709,GSM5324546,P8 lumbar motor neuros rep2,Lumbar,P8,WT,,,,
+GSE174709,GSM5324547,P8 lumbar motor neuros rep3,Lumbar,P8,WT,,,,
+GSE135539,GSM4015529,Sample 1: wt control 156 cervical,cervical,day 485,WT Batch 1,156,Sample_1,,
+GSE135539,GSM4015530,Sample 2: wt control 156 lumbar,lumbar,day 485,WT Batch 1,156,Sample_2,,
+GSE135539,GSM4015531,Sample 3: wt control 181 cervical,cervical,day 468,WT Batch 1,181,Sample_3,,
+GSE135539,GSM4015532,Sample 4: wt control 181 lumbar,lumbar,day 468,WT Batch 1,181,Sample_4,,
+GSE135539,GSM4015533,Sample 5: wt control 220 cervical,cervical,day 448,WT Batch 1,220,Sample_5,,
+GSE135539,GSM4015534,Sample 6: wt control 220 lumbar,lumbar,day 448,WT Batch 1,220,Sample_6,,
+GSE135539,GSM4015535,Sample 7: wt control 182 cervical,cervical,day 468,WT Batch 1,182,Sample_7,,
+GSE135539,GSM4015536,Sample 8: wt control 182 lumbar,lumbar,day 468,WT Batch 1,182,Sample_8,,
+GSE135539,GSM4015571,Sample 43: wt control 250 cervical,cervical,day 507,WT Batch 2,250,Sample_43,,
+GSE135539,GSM4015572,Sample 44: wt control 250 lumbar,lumbar,day 507,WT Batch 2,250,Sample_44,,
+GSE108775,,,cervical,P0,V2a-,,P0_C_tom_neg_2_S11_R1_001,GSM2913122|GSM2913123,V2a- cervical rep 1|V2a- cervical rep 2
+GSE108775,,,cervical,P0,V2a-,,P0_C_tom_neg_3_S19_R1_001,GSM2913122|GSM2913123,V2a- cervical rep 1|V2a- cervical rep 2
+GSE108775,,,cervical,P1,V2a-,,P1_C_tom_neg_1_S3_R1_001,GSM2913124,V2a- cervical rep 3
+GSE108775,,,lumbar,P0,V2a-,,P0_L_tom_neg_2_S15_R1_001,GSM2913128|GSM2913129,V2a- lumbar rep 1|V2a- lumbar rep 2
+GSE108775,,,lumbar,P0,V2a-,,P0_L_tom_neg_3_S23_R1_001,GSM2913128|GSM2913129,V2a- lumbar rep 1|V2a- lumbar rep 2
+GSE108775,,,lumbar,P1,V2a-,,P1_L_tom_neg_1_S7_R1_001,GSM2913130,V2a- lumbar rep 3
+GSE108775,,,cervical,P0,V2a+,,P0_C_tom_pos_2_S12_R1_001,GSM2913125|GSM2913126,V2a+ cervical rep 1|V2a+ cervical rep 2
+GSE108775,,,cervical,P0,V2a+,,P0_C_tom_pos_3_S20_R1_001,GSM2913125|GSM2913126,V2a+ cervical rep 1|V2a+ cervical rep 2
+GSE108775,,,cervical,P1,V2a+,,P1_C_tom_pos_1_S4_R1_001,GSM2913127,V2a+ cervical rep 3
+GSE108775,,,lumbar,P0,V2a+,,P0_L_tom_pos_2_S16_R1_001,GSM2913131|GSM2913132,V2a+ lumbar rep 1|V2a+ lumbar rep 2
+GSE108775,,,lumbar,P0,V2a+,,P0_L_tom_pos_3_S24_R1_001,GSM2913131|GSM2913132,V2a+ lumbar rep 1|V2a+ lumbar rep 2
+GSE108775,,,lumbar,P1,V2a+,,P1_L_tom_pos_1_S8_R1_001,GSM2913133,V2a+ lumbar rep 3

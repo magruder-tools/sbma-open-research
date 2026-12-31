@@ -1,0 +1,2 @@
+file,url,sha256,bytes,bsd_sum,bsd_blocks,indices,index_sha256,total_bases
+Mus_musculus.GRCm38.dna.primary_assembly.fa.gz,https://ftp.ensembl.org/pub/release-102/fasta/mus_musculus/dna/Mus_musculus.GRCm38.dna.primary_assembly.fa.gz,285bc481d583ab65b13d91853bf743acf950710afb3302264a4b4f116b6049c1,805984352,20889,787095,12735,4075c7c1319d4cf838c0987452daa1131361083b00a44b2a3abb6e052124dcc2,2730871774
