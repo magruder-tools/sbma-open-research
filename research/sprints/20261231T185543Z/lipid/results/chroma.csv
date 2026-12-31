@@ -1,0 +1,7 @@
+threshold,status,layouts,n,dS_dF,S0_dF
+35,ok,1,19,0.4211254,-0.1280415
+40,ok,1,19,0.4213402,-0.1274651
+45,ok,1,19,0.4217852,-0.1283759
+50,ok,1,19,0.4208791,-0.1288506
+55,marker_count_failed,,,,
+60,marker_count_failed,,,,
