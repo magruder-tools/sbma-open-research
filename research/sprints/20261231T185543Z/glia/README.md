@@ -2,7 +2,7 @@
 
 **Exploratory reanalysis of 70,046 spinal cord nuclei in an SBMA mouse model.** The most striking pattern reported in oligodendrocytes, which support nerve fibers and make myelin, also appears in other non-neuronal cell groups from the same tubes. A change shared among glia, an RNA sampling effect and a mixture of both remain plausible. This matters when choosing which proposed signaling mechanism to pursue.
 
-**New comparison** · [Independent references and the test using immune cells](origins.md) · [Technical audit](reference-methods.md)
+**Follow-up** · [Imaging, tissue and cell-line tests](ancillary.md) · [Independent references and the test using immune cells](origins.md) · [Technical audit](reference-methods.md)
 
 [Iida et al., 2025](https://doi.org/10.1172/jci.insight.182123) reported that genes related to synapses and ion channels rise early and fall late in spinal cord oligodendrocytes in AR-97Q mice. The paper also presents cell-model, protein, imaging and human tissue evidence. The present analysis starts by asking what the nuclear RNA itself establishes. In each of eight libraries, the authors pooled tissue from four mice before separating nuclei. This gives one pool per genotype and age. The results below describe those pools. They do not estimate how much mice vary.
 

@@ -1,0 +1,5 @@
+week,workbook_n,source_total,source_common,source_up,source_down,source_ratio,n,nuclear_up,cell_up,both_up,both_down,fraction,chance_margins,kappa,rank_association,effect_either_direction,effect_both_up,effect_both_down,nominal_either_direction,nominal_both_up,nominal_both_down,adjusted_either_direction,adjusted_both_up,adjusted_both_down
+3,508,511,454,1,217,0.480176211,455,5,234,1,217,0.479120879,0.486028257,-0.0134392181,0.0858550561,131,1,69,91,0,45,55,0,26
+6,675,1184,526,96,141,0.450570342,527,203,278,95,141,0.447817837,0.493682691,-0.0905851983,-0.0389811729,206,42,53,111,17,35,61,3,26
+9,791,1928,624,54,258,0.5,664,134,314,59,275,0.503012048,0.516167078,-0.0271891993,0.0487003913,204,27,89,135,11,66,85,3,46
+13,1456,3386,1215,78,375,0.372839506,1213,225,693,78,373,0.371805441,0.455144155,-0.152955529,-0.181209671,470,20,150,272,9,69,157,2,38
