@@ -6,6 +6,8 @@
 
 The membership and direction of entire blocks survive. Quantitative rankings do not. Of the 10, 20 and 50 largest absolute log₂ effects across the 572 SBMA rows, respectively **0, 2 and 7** genes retain a place in that selection under count matching. The ten most significant negative rows by adjusted p-value also have zero overlap by name. This is consequential for anyone prioritizing targets or building a quantitative signature. It does not by itself invalidate analyses based only on the complete unranked set. The authors’ original analysis files and the timing and source of the mismatch are unknown.
 
+**Update from a separate DESeq2 fit.** The [new analysis](refit.md) recovers all 620 and 118 selected genes and reproduces all 679 published numeric rows after matching by counts. The gene-list length differences are fully accounted for by 48 and 11 identifiers beginning with ENSG. [New SBMA estimates](results/new_fit_sbma.csv) · [New SCA1 estimates](results/new_fit_sca1.csv)
+
 ## What the numbers establish
 
 The column convention in this section is **corrected versus parental**. A negative number indicates lower RNA in corrected cells. [Our prediction checks](related.md) use the opposite ratio. Row numbers count the spreadsheet header as row 1.
@@ -37,7 +39,7 @@ The four numbers beside CALCB match BMPER exactly after reversing normalization.
 4. Check all 24 permutations of each sheet’s columns. With factors kept with their columns, the next best candidate identifies only 12 of 572 SBMA rows and 3 of 107 SCA1 rows. Moving only the values does worse. [Column controls](results/supplement_columns.csv)
 5. In the 336 negative rows, Spearman correlation between printed log₂ effect and a simple archived log₂ ratio with a one-count offset is **−0.435** using the printed names and **+0.99991** using the matched names. With no offset, 332 of 332 finite ratios agree within 0.05 log₂ units. Four involve a zero group mean. The printed statistics equal coefficient divided by standard error to within 1.2 × 10⁻¹³ across the SBMA rows. The printed two-sided p-values agree with those statistics to relative error below 7 × 10⁻¹³. Internal consistency alone would miss the problem.
 
-The article reports 620 and 118 differences. These versions of the tables list 572 and 107 unique genes. Every listed entry has adjusted p < 0.05 and absolute log₂ effect > 0.60. The row reassignment does not explain the difference in totals. Different filters, definitions or versions remain possible.
+The article reports 620 and 118 differences. These versions of the tables list 572 and 107 unique genes. Every listed entry has adjusted p < 0.05 and absolute log₂ effect > 0.60. The row reassignment does not explain the difference in totals. The subsequent [model check](refit.md) accounts for the totals while leaving the authors’ display choices unverified.
 
 ## What to request
 

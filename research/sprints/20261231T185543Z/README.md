@@ -2,6 +2,10 @@
 
 Which existing observations could change what the field measures, or which biological leads it pursues? This is a working record of AI-assisted research on spinal and bulbar muscular atrophy (SBMA, Kennedy disease). It uses public evidence, reports limitations and keeps null results. It provides no medical advice.
 
+## New evidence for reuse
+
+A [comparison against all archived counts](trajectory/supplement.md) identifies a one-to-one mismatch between 336 names and numerical rows in a published SBMA table. We [reproduced both published totals and all 679 numerical rows](trajectory/refit.md) after matching by count vectors. [Recomputed SBMA results](trajectory/results/new_fit_sbma.csv) · [Recomputed SCA1 control](trajectory/results/new_fit_sca1.csv) · [Other predictions and failed tests](trajectory/related.md)
+
 ## Work in progress
 
 - [Research questions and decision rules](questions.md)
