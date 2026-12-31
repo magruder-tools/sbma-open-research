@@ -67,3 +67,5 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 [A sex-marker outlier and a figure label to verify](t01-plan.md) · [All sample markers](results/cord_linked.csv) · [Cross-checks](cord_audit.py)
 
 [Which contrast the two reported PCR p-values support, plus two source-table checks](fig10.md) · [Plan to check the direction in a separate expression series](axis-plan.md)
+
+[Targeted read check and influence of one testosterone-group sample](t01.md) · [Reproducing the analysis](read-methods.md)
