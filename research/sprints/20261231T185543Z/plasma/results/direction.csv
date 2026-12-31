@@ -1,0 +1,7 @@
+signature,selection,n,median_gap,percent_positive_gap,percent_opposite
+beta_H,positive_nominal,482,0.68761562,91.078838,70.539419
+beta_H,negative_nominal,72,0.13472855,70.833333,34.722222
+beta_H,not_nominal,590,0.10565973,62.881356,30.169492
+beta_FTC,positive_nominal,15,0.38545541,93.333333,53.333333
+beta_FTC,negative_nominal,50,0.08634207,58,22
+beta_FTC,not_nominal,1079,0.26899018,75.810936,48.563485

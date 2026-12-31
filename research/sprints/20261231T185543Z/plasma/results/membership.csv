@@ -1,0 +1,11 @@
+group,table,n,NIH_up_UCL_down,median_gap,median_cells,platelet_list
+joint_same,listed,7,0,0.12228912,0.036217546,0
+joint_same,other,33,0,-0.10374663,0.005436549,0
+joint_opposite,listed,6,6,1.4595879,0.12568706,5
+joint_opposite,other,0,0,,,0
+all,listed,810,593,0.74142904,0.091017906,423
+all,other,1130,364,0.14867786,0.01562922,63
+new,listed,370,282,0.78802827,0.087707056,198
+new,other,420,128,0.18418177,0.012179536,25
+new_no_joint,listed,361,278,0.78883212,0.087766797,195
+new_no_joint,other,398,128,0.18418177,0.012375672,25
