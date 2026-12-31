@@ -29,3 +29,12 @@ PRJEB101001_3.xml	62319	0ddb29e4c67a531df69f59b9071ab88be2ad4e70676f849cb961c03f
 E-MTAB-15765.json	22584	9bbb480c3c29273e0a1c1ed80b3e0637c6cb46e99eb5003b04e1f2cbd147936f	https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-15765				BioStudies public catalog	2026-12-31
 E-MTAB-15768.json	31064	31a851f05c4d803f600bf3f2f015c55f1df4454c28007444bf2762d75dee6f6f	https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-15768				BioStudies public catalog	2026-12-31
 E-MTAB-6986.json	17685	bb14f861eb8249a3a820fab9b22268b4b73565013964dc43a77e0e46a165dc55	https://www.ebi.ac.uk/biostudies/api/v1/studies/E-MTAB-6986				BioStudies public catalog	2026-12-31
+HOM_MouseHumanSequence.rpt	15099058	f824a9b19408052b1f02fc0869e858e51979f1c7b787ffa9085996ae78c424b3	https://www.informatics.jax.org/downloads/reports/HOM_MouseHumanSequence.rpt				MGI public report	2026-12-31
+BM_6.CEL	10056674	38d64d741943c10690b88ab85cbc2becfb1507c4c1f6bb00f2019e930eb0abf3	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/986/E-MTAB-6986/Files/BM_6.CEL				E-MTAB-6986 public repository	2026-12-31
+BM_7.CEL	10056874	59a333036170befe5c01446a4d9f586a69f23e45cb3f76657d497ee716971c2b	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/986/E-MTAB-6986/Files/BM_7.CEL				E-MTAB-6986 public repository	2026-12-31
+BM_1.CEL	10056962	f94fb5194715a5ed76a33e2581dc034badcba46306e90bed60976b607b829ece	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/986/E-MTAB-6986/Files/BM_1.CEL				E-MTAB-6986 public repository	2026-12-31
+BM_5.CEL	10057078	2c8f89c563d611b20c5da415ecb42d023c022c232bef3621c06431e89a3d5979	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/986/E-MTAB-6986/Files/BM_5.CEL				E-MTAB-6986 public repository	2026-12-31
+BM_2.CEL	10057086	79f6a6a2227012ed196d0afd0f28fcd79f40e9af763b8e0b25b8ff9e23021fd9	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/986/E-MTAB-6986/Files/BM_2.CEL				E-MTAB-6986 public repository	2026-12-31
+BM_12.CEL	10057218	0db41a118dade9cf083b67f3e880c924a72fa825c57d5bad608ad6c8e8c77e6f	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/986/E-MTAB-6986/Files/BM_12.CEL				E-MTAB-6986 public repository	2026-12-31
+BM_11.CEL	10057286	aace825d38d00cd8af035d85be78dc607068363ac34f3fa186bc6ba5534821c8	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/986/E-MTAB-6986/Files/BM_11.CEL				E-MTAB-6986 public repository	2026-12-31
+BM_8.CEL	10057722	7d34e18198db2c95880decb36c7b95a7f2b33e431b35355ed6c5dcc69995cccc	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/986/E-MTAB-6986/Files/BM_8.CEL				E-MTAB-6986 public repository	2026-12-31

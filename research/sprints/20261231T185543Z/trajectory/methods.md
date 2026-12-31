@@ -1,0 +1,19 @@
+# Reproducing the motor neuron file audit
+
+**Inputs.** The [manifest](sources.tsv) identifies the original public files, access dates, sizes and SHA-256 values. [BioStudies](https://www.ebi.ac.uk/biostudies/arrayexpress) indexes E-MTAB-15765, E-MTAB-15768 and E-MTAB-6986. The first two reference [Devine et al.](https://doi.org/10.1101/2025.09.17.674754) and are dated 1 August 2026 in BioStudies. The associated ENA filenames show a first public date of 31 July 2026. We queried BioStudies by DOI/title, checked public file listings and retrieved the sources from EBI. The search used a local read-only adapter where the shared REST helper was unavailable. Calculations use the original files. The archive metadata may change. A new response should be versioned and rechecked separately if the checksum differs.
+
+Run with Python 3.12, NumPy, SciPy and pandas. Commands assume this directory. INPUT denotes a dedicated local directory of downloads. The scripts require the exact input checksums. The optional downloader includes the CEL files for the separate embryonic array investigation.
+
+```sh
+python3 source.py INPUT
+python3 metadata.py INPUT REPLAY
+python3 estimates.py INPUT REPLAY
+```
+
+The [sample audit](metadata.py) reads metadata only. The first script after download outputs [agreement counts](results/archive_checks.csv) and [joint stage and group counts](results/group_crosswalk.csv). It compares recorded raw-read checksums by filename with the original submitted-file fields. Archive-converted FASTQ files can legitimately have different digests. None were used to infer cell or animal identity. The mouse individual field is trimmed of spaces. Its genotype token and the complete age plus genotype are counted separately. For humans, day 28 with and without a T suffix are separate stage categories. The additive design includes all stage indicators and all group indicators, with one conventional redundancy allowed. Occupied cells measure rank for the fully interacted design.
+
+[estimates.py](estimates.py) preserves literal missing tokens. Stable IDs must match the full human ENSG or mouse ENSMUSG prefix with eleven digits. No stable gene ID repeats in any file. The row-label check for mice additionally keeps identical NA-like labels as a bookkeeping comparison only. The union of symbol or alias (including FAM155A and NALF1) and Entrez ID is used for target lookup, with target IDs from [MGI](https://www.informatics.jax.org/downloads/reports/HOM_MouseHumanSequence.rpt). CHMP7 is an additional reference from the older embryonic study. UTS2B and UTS2R are distinct from UTS2. No expression estimate is assigned to an unlisted gene.
+
+For a statistic t, compare the printed p-value p with 2Φ(−|t|), with 2Φ(−|β / SE|) and in mice with the upper tail of a chi-square variate at t for integer degrees of freedom 1 through 20. The relative error tolerance of 0.0051 allows conventional three-significant-digit rounding. Continuous error summaries and all candidates appear in [the table](results/distributions.csv). Gene overlaps use a simple inner join on stable ID. When stage contrasts are available for the same ID, count equality in the stored numbers and strict sign disagreement, then compute Spearman correlation. Comparing β / SE to a threshold is a diagnostic without multiplicity correction. We do not refit or infer which null hypothesis the authors tested.
+
+The [DESeq2 documentation](https://github.com/thelovelab/DESeq2/blob/4a39c0169c773fc13ea8796236e6238807983629/R/results.R#L77-L85) gives the general interpretation of an omnibus likelihood-ratio test shown with one coefficient. This supports a plausible interpretation and does not identify the fitted model. The mouse IDF also includes an alignment description referring to the human reference genome. Archive species, mouse IDs and study design make this a further field to clarify. We cannot establish the actual alignment reference from this sentence.
