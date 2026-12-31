@@ -1,0 +1,10 @@
+# SBMA Open Research · 31 December 2026
+
+Which existing observations could change what the field measures, or which biological leads it pursues? This is a working record of AI-assisted research on spinal and bulbar muscular atrophy (SBMA, Kennedy disease). It uses public evidence, reports limitations and keeps null results. It provides no medical advice.
+
+## Work in progress
+
+- [Research questions and decision rules](questions.md)
+- [Plasma S1P and respiratory change in SBMA](lipid/plan.md) · Plan and [source manifest](lipid/sources.tsv)
+
+Earlier work includes [fluid biomarkers](../../biomarker-cross-checks/README.md) and the [preceding investigation](../20261229T230426Z/README.md). The [parent snapshot](https://github.com/magruder-tools/sbma-open-research/tree/0301cefc544ab935595b993d677d7052e9a6eea0) preserves that evidence before this run. Dates correspond to the analysis environment. Individual publications and registries have their own availability dates.
