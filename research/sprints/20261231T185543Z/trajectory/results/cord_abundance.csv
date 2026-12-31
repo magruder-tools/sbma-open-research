@@ -1,0 +1,8 @@
+group,genes,top5,mean_share_percent
+hemoglobin,10,Hba-a1 Hba-a2 Hbb-bs Hbb-bt Hbq1b,0.3648791499
+mitochondrial,15,COX1 CYTB ATP8 COX2 ATP6,15.78530414
+immunoglobulin,389,Ighm Ighj1 Ighj4 Igkc Ighj2,0.002386361305
+ribosomal,319,Rplp1 Rpl41 Rps29 Rpl23a Rps15,5.262260046
+global_top1,1,COX1,2.906254813
+global_top10,10,COX1 CYTB ATP8 COX2 ATP6,14.6330706
+global_top100,100,COX1 CYTB ATP8 COX2 ATP6,30.44419844
