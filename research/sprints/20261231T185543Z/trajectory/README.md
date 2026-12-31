@@ -71,3 +71,5 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 [Targeted read check and influence of one testosterone-group sample](t01.md) · [Reproducing the analysis](read-methods.md)
 
 [Testing expression changes in a separate group of animals](axis.md) · [A possible regional confound for Mid1](par-plan.md) · [External maturation comparison](patel-plan.md)
+
+[All 42 libraries and the unusual direction of Mid1 matches](strand-plan.md) · [Counts by marker](results/read_union_markers.csv)
