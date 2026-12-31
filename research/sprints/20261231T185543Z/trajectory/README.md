@@ -57,3 +57,5 @@ When transferred to two older human cohorts, this pattern [reversed in one study
 An additional one-background comparison [supports the direction for PRKG1](related.md). The observed discrepancy between a published supplement and archived counts prompted [two further checks](reconciliation-plan.md).
 
 [Independent processing of two series](counts.md) confirms the large single-gene discrepancies and weakens the ARHGEF4 prediction.
+
+[BCOR and the possibility of a line-specific effect](bcor.md) · [Test of a developmental motor neuron program](pool-plan.md)

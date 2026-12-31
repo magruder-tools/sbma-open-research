@@ -1,0 +1,5 @@
+comparison,counts,reference,distinct_named,hit_stable,hit_label,dual,competing,matched,both_or_source,median10,median10_in_both
+SBMA,deposited,10486,8877,791,8624,0,0,9415,9415,7373,7027
+SCA1,deposited,10486,8877,791,8624,0,0,9415,9415,7146,7027
+SBMA,ncbi,10486,8877,791,8624,0,0,9415,8465,7094,6794
+SCA1,ncbi,10486,8877,791,8624,0,0,9415,8465,6884,6794
