@@ -26,6 +26,8 @@ About 0.25 remains of the raw correlation after allowing separate means for the 
 
 [Missing outcomes, held-out estimates and an independent reading of Fig. 4](stress.md)
 
+[Which walking observations count? Functional scale, CK and the model formulas](mobility.md)
+
 ### Reproduce and challenge
 
 1. See the [original question](plan.md), [method and assumptions](methods.md) and [source checksums](sources.tsv). Obtain the two public PDFs under their original filenames from the links in the manifest.

@@ -34,9 +34,9 @@ def image(src,folder):
         assert img.size==((1238,2431) if main else (1180,2310))
         return np.asarray(img.convert('RGB'))
 
-def circle_centers(im,j,sign,threshold):
+def circle_centers(im,j,sign,threshold,region=None):
     # Blue marker = -1, orange = 1. Black regression and gray bands have low chroma.
-    x0,x1,y0,y1=CROP[j]
+    x0,x1,y0,y1=CROP[j] if region is None else region
     crop=im[y0:y1,x0:x1,:].astype(float)
     color=(crop[:,:,0]-crop[:,:,2])*sign
     axis=np.arange(-13,14)

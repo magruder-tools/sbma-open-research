@@ -1,0 +1,7 @@
+walkers,n,starting_S1P,fast_minus_slow,low,high
+zero_inclusive,21,False,-141.226,-280.5736,-1.878406
+zero_inclusive,21,True,-129.2458,-271.0144,12.52278
+initial_positive,20,False,-142.2104,-286.3012,1.880468
+initial_positive,20,True,-130.0283,-277.1995,17.14289
+both_positive,17,False,-144.4622,-297.4293,8.504936
+both_positive,17,True,-142.3282,-302.9602,18.30386
