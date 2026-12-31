@@ -61,3 +61,5 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 [BCOR and the possibility of a line-specific effect](bcor.md) · [Test of a developmental motor neuron program](pool-plan.md)
 
 [Two spinal levels give opposite Fam135b directions in mouse development](pool.md)
+
+[Transfer to 42 whole spinal cord samples in SBMA mouse studies](cord.md) · [Follow-up on two Mid1 changes](mid-rest-plan.md)
