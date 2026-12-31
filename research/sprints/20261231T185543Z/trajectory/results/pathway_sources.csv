@@ -1,0 +1,9 @@
+code,term,version,records,distinct_proteins,distinct_symbols
+R-HSA-72172,mRNA Splicing,R-HSA-72172.5,128,212,212
+R-HSA-72163,mRNA Splicing - Major Pathway,R-HSA-72163.6,111,204,204
+R-HSA-69278,"Cell Cycle, Mitotic",R-HSA-69278.6,643,529,522
+R-HSA-611105,Respiratory electron transport,R-HSA-611105.8,165,159,159
+R-HSA-163210,Formation of ATP by chemiosmotic coupling,R-HSA-163210.5,9,20,20
+GO:0005681,spliceosomal complex,QuickGO snapshot,1688,526,256
+GO:0005681_noIEA,spliceosomal complex,QuickGO snapshot,1270,203,203
+GO:0005681_direct,spliceosomal complex,QuickGO snapshot,687,346,180
