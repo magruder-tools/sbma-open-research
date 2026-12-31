@@ -1,0 +1,5 @@
+label,class_total,series_samples,runs,titles_equal_filename,groups_equal,same_reference_label_count,line_labels,prior_lines,exact_read_columns,min_ratio,max_ratio,ratio_cv,correlation
+title,total_gene,11,50,4,5,5,9,5,0,0.7279979772,0.8215889586,0.0291710393,0.9767112691
+title,total_exon,11,50,4,5,5,9,5,0,0.4249491094,0.6998171686,0.1160791814,0.6674629235
+name,total_gene,11,50,4,5,5,9,5,0,0.6340955563,0.9524853031,0.1305612388,0.4781452397
+name,total_exon,11,50,4,5,5,9,5,0,0.4249491094,0.8153781501,0.1761393644,0.2775490564

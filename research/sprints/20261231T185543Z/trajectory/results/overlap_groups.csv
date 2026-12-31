@@ -1,0 +1,7 @@
+key,group,n,exact_all_counts,exact_also_tpm,hits_in_prior_controls,hits_in_prior_cases,hits_in_prior_DHT,median_top_correlation
+title,AR_KO,3,0,0,0,0,0,0.9559107909
+title,Control,4,0,0,0,0,0,0.9422011661
+title,SBMA,4,0,0,0,0,0,0.9521084625
+file,AR_KO,3,0,0,0,0,0,0.9415897447
+file,Control,4,0,0,0,0,0,0.9570671917
+file,SBMA,4,0,0,0,0,0,0.9521084625

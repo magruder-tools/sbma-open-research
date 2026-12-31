@@ -34,6 +34,7 @@ def fetch(folder,which='sources'):
         if not f.exists():
             assert r['url'].startswith(('https://www.ebi.ac.uk/','https://ftp.ebi.ac.uk/',
                  'https://www.informatics.jax.org/downloads/reports/', 'https://ftp.ncbi.nlm.nih.gov/geo/',
+                 'https://ftp.ensembl.org/pub/','https://pmc-oa-opendata.s3.amazonaws.com/',
                  'https://reactome.org/ContentService/'))
             with urllib.request.urlopen(r['url'],timeout=90) as response:
                 data=response.read(int(r['bytes'])+1)

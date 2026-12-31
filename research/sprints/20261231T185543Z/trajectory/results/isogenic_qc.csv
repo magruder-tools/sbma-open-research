@@ -1,0 +1,3 @@
+arm,rows,samples,lines,run_count,all_positive,nonzero_min,nonzero_max,library_min,library_max,factor_min,factor_max,min_correlation,genes,exact_ids,symbol_hits,ambiguous,mapped,missing
+SBMA,63241,4,1,4,25242,30079,32933,55536695,62369570,0.9188631834,1.031132673,0.9957931289,18357,2,17930,0,17933,424
+SCA1,63241,4,1,4,24398,29227,29962,56655412,64984686,0.9085645937,1.072075894,0.9970757491,18357,2,17930,0,17933,424

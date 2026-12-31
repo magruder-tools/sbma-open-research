@@ -51,3 +51,5 @@ The [human deposit](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB
 **All 209 stable IDs shared between day 21 and d28T agree in sign.** The Spearman correlation of these selected log₂ coefficients is 0.952. CALCB is one example, with printed coefficients −4.67 and −3.83. The preprint’s counts and examples support lower expression in SBMA at treated day 28. The raw sample assignments remain unresolved. The same donors may be represented across stages, selection concentrates large effects, and the exact base means agree across overlapping rows. This is a useful pattern to test elsewhere, with no claim of 209 independent replications.
 
 When transferred to two older human cohorts, this pattern [reversed in one study and was unstable in the other](transfer.md). The disagreement matters for marker selection. A culture-state difference could masquerade as a universal disease signal.
+
+An additional one-background comparison [supports the direction for PRKG1](related.md). The observed discrepancy between a published supplement and archived counts prompted [two further checks](reconciliation-plan.md).
