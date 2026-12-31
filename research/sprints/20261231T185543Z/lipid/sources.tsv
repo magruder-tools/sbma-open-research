@@ -1,3 +1,9 @@
 file	bytes	sha256	url	doi	pmid	retracted_at_check	license_at_check	checked_utc
 PMC13161591.pdf	3213247	275ca6f4adfd6f43e8b10c645160e39ef93300edfca179b0eeee936ea7e23dd2	https://pmc-oa-opendata.s3.amazonaws.com/PMC13161591.1/PMC13161591.1.pdf	10.3988/jcn.2025.0556	42108848	False	CC BY-NC	2026-12-31
+PMC3174054.pdf	353343	3217ad1ad16f025d224ae3809cb3d6efb8299011f40a041f63e5359e653f3966	https://pmc-oa-opendata.s3.amazonaws.com/PMC3174054.1/PMC3174054.1.pdf	10.1042/CS20110236	21749329	False	CC BY-NC	2026-12-31
+PMC6978167.pdf	332747	98f0c9cddeeaf6d7eee93f44cc1e7e0c7fd8f0daebb7f1a3cedbe0287d8b2931	https://pmc-oa-opendata.s3.amazonaws.com/PMC6978167.1/PMC6978167.1.pdf	10.1055/s-0040-1701205	31984305	False	CC BY	2026-12-31
+PMC5983773.pdf	2328294	4b836e6f0e56a8e3d2a97ce24343d4190f40c01f5e54409188e283275add44c6	https://pmc-oa-opendata.s3.amazonaws.com/PMC5983773.1/PMC5983773.1.pdf	10.3390/ijms19051390	29735920	False	CC BY	2026-12-31
+PMC5678177.pdf	1419281	d80d6bb8c8c702d9a42d64fef4a7aaf25dfa2e844383a06a53ca256de0ea2394	https://pmc-oa-opendata.s3.amazonaws.com/PMC5678177.1/PMC5678177.1.pdf	10.1038/s41598-017-15043-y	29118354	False	CC BY	2026-12-31
 jcn-22-327-s003.pdf	443508	869eb694649107d590686dd0c8fbf017a9fd68a06842bbdef9b10b1b287ffd43	https://pmc-oa-opendata.s3.amazonaws.com/PMC13161591.1/jcn-22-327-s003.pdf	10.3988/jcn.2025.0556	42108848	False	CC BY-NC	2026-12-31
+jcn-22-327-s004.pdf	82145	ae636b9564994de30689313762a1621274bc28f0216ee59a09d986063d7dfba4	https://pmc-oa-opendata.s3.amazonaws.com/PMC13161591.1/jcn-22-327-s004.pdf	10.3988/jcn.2025.0556	42108848	False	CC BY-NC	2026-12-31
+jci.insight.176383.sdval.xlsx	665783	d79e58a2ffc8ff023d63e66ed729ce14a53f61b1be2b957f7f29100878ac7703	https://df6sxcketz7bb.cloudfront.net/manuscripts/176000/176383/jci.insight.176383.sdval.xlsx	10.1172/jci.insight.176383	38973610	False	see publisher	2026-12-31

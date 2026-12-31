@@ -1,0 +1,9 @@
+scenario,factor
+observed_relative_retention,0.7222749
+baseline_only_multiplier_needed_in_fast,1.384514
+final_only_multiplier_needed_in_fast,0.7222749
+baseline_fast_plus_25_percent_only,0.8
+baseline_fast_plus_25_percent_with_remaining_relative_factor,0.9028436
+proportional_to_RBC_decline_0.1_million_per_uL,0.9801193
+proportional_to_RBC_decline_0.2_million_per_uL,0.9602386
+proportional_to_RBC_decline_0.3_million_per_uL,0.9403579

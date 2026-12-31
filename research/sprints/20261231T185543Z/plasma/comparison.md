@@ -1,0 +1,5 @@
+# Fixed comparisons before inspecting the joined data
+
+[Prediction and exclusions](plan.md). The effect table in Candia et al. includes coefficients for hemolysis and for the ordered freeze–thaw categories. The paper uses nominal P < .05 for its volcano plot. Here use all signed coefficients for continuous comparisons, and inspect the strongest positive and negative responses by rank as well as the original nominal classification. Treat the four Olink panels separately as a check. Report the associations with the raw differences in site effects and with differences scaled by the two reported standard errors. Examine prespecified high-detection and more precise subsets. Treat all summaries across proteins as descriptive because many assays may move together.
+
+The external Olink 1536 study can cover only part of the Olink 3072 SBMA panel. Look for the larger independent Olink analysis in Davies et al. (2023), which Candia et al. cite. Strive for replication in proteins absent from the smaller platform. If only a binary list is available, separate sensitivity to an exposure from direction of response.
