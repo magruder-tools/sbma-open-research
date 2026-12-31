@@ -2,7 +2,7 @@
 
 **31 December 2026** · [Question and initial prediction](plan.md) · [Sample key audit](labels.md) · [Next comparison](transfer-plan.md) · [Reproduction](methods.md)
 
-The [Devine et al. preprint](https://doi.org/10.1101/2025.09.17.674754) links human development and mouse disease stage in SBMA. Two public deposits contain a particularly interesting human signal and a potential statistical trap. This analysis uses the array and sequencing archives and the preprint abstract. We have not verified the full manuscript or the authors' working design. Our conclusions concern how to reuse the public files.
+The [Devine et al. preprint](https://doi.org/10.1101/2025.09.17.674754) links human development and mouse disease stage in SBMA. Two public deposits contain a particularly interesting human signal and a potential statistical trap. We recovered the full preprint after the first archive analysis. The [paper-to-file audit](preprint.md) clarifies the intended human direction. We have not verified the supplementary workbook or the authors’ working design. Our conclusions concern how to reuse the public files.
 
 ## Two decisions before further analysis
 
@@ -48,6 +48,6 @@ These laser-captured spinal motor neuron coefficients are useful context for an 
 
 The [human deposit](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-15765) has 137, 151, 22, 395 and 3,399 rows at iPSC, day 7, day 14, day 21 and d28T. Every printed statistic matches the coefficient divided by its standard error within 4 × 10⁻⁸. Two day-14 and 35 day-21 rows have adjusted p-values at or above 0.05. The supplied lists cannot all be reconstructed with one simple adjusted p < 0.05 rule.
 
-**All 209 stable IDs shared between day 21 and d28T agree in sign.** The Spearman correlation of these selected log₂ coefficients is 0.952. CALCB is one example, with printed coefficients −4.67 and −3.83. These values have no confirmed disease orientation here. The same donors may be represented across stages, selection concentrates large effects, and the exact base means agree across overlapping rows. This is a useful pattern to test elsewhere, with no claim of 209 independent replications.
+**All 209 stable IDs shared between day 21 and d28T agree in sign.** The Spearman correlation of these selected log₂ coefficients is 0.952. CALCB is one example, with printed coefficients −4.67 and −3.83. The preprint’s counts and examples support lower expression in SBMA at treated day 28. The raw sample assignments remain unresolved. The same donors may be represented across stages, selection concentrates large effects, and the exact base means agree across overlapping rows. This is a useful pattern to test elsewhere, with no claim of 209 independent replications.
 
-The next test fixes the 209 genes in their released direction and asks whether they distinguish case from comparison groups consistently in two older human datasets. We will report both possible interpretations without choosing the one that fits.
+When transferred to two older human cohorts, this pattern [reversed in one study and was unstable in the other](transfer.md). The disagreement matters for marker selection. A culture-state difference could masquerade as a universal disease signal.

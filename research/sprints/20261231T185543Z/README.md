@@ -10,6 +10,6 @@ Which existing observations could change what the field measures, or which biolo
 - [A shared RNA pattern across glial cells in SBMA mice](glia/README.md) · [Why the imaging still matters](glia/ancillary.md)
 - [Why scan dates weaken the early comparison and which later signals hold up](glia/dates.md)
 - [Human MID1 in donor-derived motor neurons](glia/human.md) · [The failed independent prediction](glia/second.md)
-- [Which changes in developing and adult motor neurons can we trust?](trajectory/README.md) · [Sample label checks](trajectory/labels.md)
+- [Which changes in developing and adult motor neurons can we trust?](trajectory/README.md) · [Sample label checks](trajectory/labels.md) · [A 209-gene signature tested elsewhere](trajectory/transfer.md)
 
 Earlier work includes [fluid biomarkers](../../biomarker-cross-checks/README.md) and the [preceding investigation](../20261229T230426Z/README.md). The [parent snapshot](https://github.com/magruder-tools/sbma-open-research/tree/0301cefc544ab935595b993d677d7052e9a6eea0) preserves that evidence before this run. Dates correspond to the analysis environment. Individual publications and registries have their own availability dates.
