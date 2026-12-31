@@ -1,6 +1,6 @@
 # Human MID1 is higher across several RNA measures in a small public series
 
-**Decision.** Retain MID1 as a replication priority. Ask first whether the difference persists in an independent set of donor lines at comparable stages of neuronal differentiation. The existing measurements support an RNA abundance difference more consistently than they support a different response to androgen. They cannot establish greater protein abundance, a cause of clinical disease or a treatment effect.
+**Update** · [The prediction of a general increase failed in a second human series.](second.md) Keep the higher measurements below specific to this donor set. The existing measurements support an RNA abundance difference more consistently than they support a different response to androgen. They cannot establish greater protein abundance, a cause of clinical disease or a treatment effect.
 
 [Ogura et al., Supplementary Fig. 1b](https://doi.org/10.1038/s41419-022-05001-6) used published RNA sequencing of motor neuron cultures derived from human induced pluripotent stem cells. I recovered all 12 bar heights from [GSE138053](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE138053). Every bar is within 0.064 transcripts per million (TPM) of the corresponding value, across three image thresholds. This links the figure to the RNA tables in [the 2021 source study](https://doi.org/10.1126/sciadv.abi6896). It does not add an independent human study.
 
