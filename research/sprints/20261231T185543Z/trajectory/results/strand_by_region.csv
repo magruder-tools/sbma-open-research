@@ -1,0 +1,10 @@
+policy,orientation,region,any_pair,distinct,distinct_by_library,libraries,strong,both,any_coding_only,any_other_only,any_unshared,any_x,any_par,x_cds,par_cds,tail,junction,bridge_junction,reference_any,reference_all,processed,processed_other,shared,shared_pseudogene,shared_opposite,strong_x,strong_x_cds,strong_par,strong_tail,median_distinct_words,median_hits,earliest,latest
+gene,opposite,PAR,149,144,144,41,79,60,145,4,149,0,149,0,2,66,0,0,143,126,0,0,0,0,0,0,0,79,18,20,22,169974589,170005736
+gene,sense,PAR,170,160,161,41,136,116,165,5,170,0,170,0,18,142,5,0,163,163,0,0,0,0,0,0,0,136,120,61.5,69.5,169972914,170005736
+gene,sense,X_unique,7,7,7,5,7,5,7,0,7,7,0,7,0,0,0,0,7,7,0,0,0,0,0,7,6,0,0,138,142,169926954,169927669
+gene,sense,bridge,2,2,2,2,1,1,1,1,2,1,1,1,1,0,1,0,1,1,0,0,0,0,0,1,1,0,0,37.5,37.5,169800791,169984066
+region,opposite,PAR,149,144,144,41,81,62,145,4,149,0,149,0,2,66,0,0,143,126,0,0,18,1,3,0,0,81,18,21,23,169974589,170005736
+region,opposite,bridge,29,29,29,20,1,1,0,29,0,0,0,0,0,0,0,0,0,0,0,0,29,0,29,0,0,0,0,1,1,169966366,169974612
+region,sense,PAR,219,207,208,41,201,182,203,6,170,0,219,0,85,144,34,0,215,205,22,1,119,84,30,0,0,201,121,96,106,169972914,170005736
+region,sense,X_unique,7,7,7,5,7,5,7,0,7,7,0,7,0,0,0,0,7,7,0,0,0,0,0,7,6,0,0,138,142,169926954,169927669
+region,sense,bridge,96,89,89,37,5,5,1,95,2,1,1,1,1,0,1,0,1,1,0,0,95,1,93,1,1,1,0,1,1,169800791,169984066

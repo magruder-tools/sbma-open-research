@@ -79,3 +79,5 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 [Nine possible control pairs change interpretation of the two deposits](pairing.md) · [Expression comparisons](results/mouse_pair_arm_pairs.csv) · [Exact fragments in the untreated groups](results/overlap_full_summary.csv)
 
 [An external check of REST-regulated genes](rest-specific-plan.md)
+
+[Is part of Mid1 measuring a repeat?](locus-plan.md) · [Strand counts](results/strand_by_region.csv) · [Ranking and multiplicity](results/mid_reassign.csv) · [Why check the anatomical level?](position-plan.md)

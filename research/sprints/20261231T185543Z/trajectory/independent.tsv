@@ -5,3 +5,5 @@ Homo_sapiens.gene_info.gz	5186717	8ccb8437962f6b5c1470d3a9637e7e4e9842b05215aa75
 Mus_musculus.GRCm38.ncrna.fa.gz	6437901	73da1c71a2bd19ea831faa08eb2f4fa64b3e757e8c48a5684944976a2d98a006	https://ftp.ensembl.org/pub/release-102/fasta/mus_musculus/ncrna/Mus_musculus.GRCm38.ncrna.fa.gz				Ensembl mouse GRCm38	2026-12-31
 Mus_musculus.GRCm38.102.gtf.gz	33443321	8321415404aaf788c7da79774488ff227ac006d09a57ce6c616573a510338f64	https://ftp.ensembl.org/pub/release-102/gtf/mus_musculus/Mus_musculus.GRCm38.102.gtf.gz				Ensembl 102	2026-12-31
 GCF_000001635.26_GRCm38.p6_assembly_regions.txt	14876	d3535ad0a0b4fc1b39031242ab222de4e4d15b8620f01e2b59f60da4f076110c	https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/635/GCF_000001635.26_GRCm38.p6/GCF_000001635.26_GRCm38.p6_assembly_regions.txt				NCBI GRCm38.p6	2026-12-31
+BR001762.fa	711770	e87cfcab01529ad1bfe64397c4d4ecee548703786f4e172fd1fbbfa2385cc894	https://www.ebi.ac.uk/ena/browser/api/fasta/BR001762				ENA BR001762.1	2026-12-31
+BR001762.embl	963599	3db3ea83baade40045c1cbb393100aa342f6859583dc79e59b0da27fbf84b5cc	https://www.ebi.ac.uk/ena/browser/api/embl/BR001762				ENA BR001762.1	2026-12-31

@@ -1,0 +1,60 @@
+region,feature,reference,processed,junction,multiple_paths,competing,words
+PAR,CDS,False,False,False,False,Gm15726 (opposite) Gm21742 Mid1-ps1,2
+PAR,CDS,False,False,False,False,Mid1-ps1,12
+PAR,CDS,False,False,True,False,Mid1-ps1,16
+PAR,CDS,True,False,False,False,Gm15247 (opposite),39
+PAR,CDS,True,False,False,False,Gm15247 (opposite) Mid1-ps1,43
+PAR,CDS,True,False,False,False,Gm15726 (opposite),50
+PAR,CDS,True,False,False,False,Gm15726 (opposite) Gm21742 Mid1-ps1,68
+PAR,CDS,True,False,False,False,Gm21742 Mid1-ps1,85
+PAR,CDS,True,False,False,False,Mid1-ps1,580
+PAR,CDS,True,False,False,False,none,75
+PAR,CDS,True,False,True,False,Gm21742 Mid1-ps1,4
+PAR,CDS,True,False,True,False,Mid1-ps1,32
+PAR,CDS,True,False,True,False,none,32
+PAR,CDS,True,True,False,False,Gm21742 Mid1-ps1,214
+PAR,CDS,True,True,True,False,Gm21742 Mid1-ps1,28
+PAR,"CDS,other_annotated",False,False,False,False,none,79
+PAR,"CDS,other_annotated",False,False,False,True,none,5
+PAR,"CDS,other_annotated",False,False,True,False,none,109
+PAR,"CDS,other_annotated",False,True,False,False,G530011O06Rik (opposite),2
+PAR,"CDS,other_annotated",False,True,False,False,none,12
+PAR,"CDS,other_annotated",False,True,False,True,G530011O06Rik (opposite),2
+PAR,"CDS,other_annotated",False,True,True,False,none,16
+PAR,"CDS,other_annotated",True,True,False,True,Gm21742 Mid1-ps1,4
+PAR,"CDS,tail",True,False,False,False,Mid1-ps1,3
+PAR,"CDS,tail",True,False,False,False,none,27
+PAR,other_annotated,False,False,False,False,G530011O06Rik (opposite),187
+PAR,other_annotated,False,False,False,False,none,1137
+PAR,other_annotated,False,False,True,False,none,16
+PAR,other_annotated,False,True,False,False,G530011O06Rik (opposite),703
+PAR,"other_annotated,tail",True,False,False,True,none,38
+PAR,tail,True,False,False,False,Gm21860 (opposite),23
+PAR,tail,True,False,False,False,none,1281
+PAR,tail,True,False,False,True,Mir5620,1
+PAR,tail,True,False,False,True,none,76
+"PAR,X_unique",CDS,True,False,False,False,none,12
+"PAR,X_unique",CDS,True,False,True,False,none,16
+"PAR,X_unique","CDS,other_annotated",True,False,False,True,none,2
+"PAR,X_unique",other_annotated,False,False,False,False,Cyb5r3 Rc3h2 (opposite) St8sia1 (opposite),1
+"PAR,X_unique",other_annotated,False,False,False,False,Dcst1,1
+"PAR,X_unique",other_annotated,False,False,False,False,Rc3h2 (opposite),1
+"PAR,X_unique",other_annotated,False,False,False,False,none,11
+"PAR,X_unique",other_annotated,False,False,True,False,none,16
+X_unique,CDS,False,False,False,False,none,10
+X_unique,CDS,False,False,True,False,none,16
+X_unique,CDS,True,False,False,False,none,706
+X_unique,CDS,True,False,False,True,none,2
+X_unique,CDS,True,False,True,False,none,16
+X_unique,"CDS,leader",True,False,False,False,none,30
+X_unique,"CDS,other_annotated",False,False,False,False,none,40
+X_unique,"CDS,other_annotated",False,False,True,False,none,16
+X_unique,"CDS,other_annotated",True,False,False,True,none,2
+X_unique,leader,True,False,False,False,none,76
+X_unique,leader,True,False,True,False,none,16
+X_unique,"leader,other_annotated",False,False,False,False,none,24
+X_unique,"leader,other_annotated",False,False,False,True,none,2
+X_unique,"leader,other_annotated",False,False,True,False,none,32
+X_unique,"leader,other_annotated",True,False,False,True,none,1
+X_unique,other_annotated,False,False,False,False,none,621
+X_unique,other_annotated,False,False,True,False,none,16
