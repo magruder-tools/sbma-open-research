@@ -1,0 +1,5 @@
+# Do zero distances change the walking comparison?
+
+Written after seeing the panels and paper, before estimating walking relationships from the plots. The study reports a six-minute walking range starting at zero in the fast ALSFRS-R progression group at baseline. The horizontal axes of Figs. S3D and 5D carry information from 21 S1P trajectories, while the vertical axes begin above zero. The printed correlation and p-value pairs suggest fewer available walking observations than the group labels imply.
+
+First verify those denominators. Test whether adding zeros for unplotted observations recovers both means and sample SDs in Table 1, and whether the same choice reproduces the 6-minute walk adjustment from Table 2. Compare the associations with walking level and change among those plotted, and with zeros included if the evidence supports that convention. Keep the two questions separate. Distinguish a recorded inability to walk from a test never performed or an analytic convention. Graphs alone cannot explain the reason for a zero. This is an exploratory extension after the respiratory analysis.

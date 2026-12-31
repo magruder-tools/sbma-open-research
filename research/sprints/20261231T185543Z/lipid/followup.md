@@ -1,0 +1,8 @@
+# Additional checks after the first estimates
+
+The raw co-change estimate was sensitive to a single omission and the correlation after accounting for both initial values was stronger. These follow-ups were chosen after seeing that contrast. They cannot confirm a discovery.
+
+1. Reconstitute the omitted biochemical measurements from the incomplete graphic pairs under the ±5 ng/mL layout. Before using any invented respiratory outcome, check the full 21-person S1P distributions against Table 2. Then vary the two unobserved FVC changes in integer steps with maximum magnitudes 5, 10, 20, 30 and 50 percentage points. Restrict hypothetical FVC to nonnegative values. As an alternative, restrict the two missing FVC levels to the observed range at the corresponding visit. Report ranges, without giving the possibilities statistical weights.
+2. Check how much information the second blood sample adds for estimating contemporaneous FVC. Compare leave-one-out absolute and squared errors for predicting final FVC from baseline FVC alone, with starting S1P added, and with either the follow-up blood value or the change. A model that needs the second visit cannot be used for baseline prediction.
+3. Ask whether a single ALSFRS-R threshold created much of the apparent separation of plasma trajectories. Compare absolute, relative and log changes on the full sample. Use the control implicit in agreement with Table 2 and the trajectory figures. Evaluate continuous ALSFRS-R decline if the plots allow it.
+4. Assess the direction and size of plausible blood-cell and handling effects, distinguish plasma from serum, and check for treatment information. Any connection between separate cohorts is a hypothesis until verified by the original teams.

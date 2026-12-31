@@ -1,0 +1,17 @@
+group,summary,paper,estimated,difference
+slow,initial_min,213.9,213.499,-0.401011
+slow,initial_median,479.7,479.1607,-0.5393163
+slow,initial_max,635.6,635.7976,0.1975789
+slow,final_min,259.3,259.1788,-0.1211943
+slow,final_median,435.7,435.9134,0.2133772
+slow,final_max,711.5,711.4459,-0.05412537
+slow,percent_mean,5.5,5.498108,-0.001892396
+slow,percent_sd,39.6,39.64405,0.04404805
+fast,initial_min,300.5,300.4428,-0.05718362
+fast,initial_median,430.3,430.1685,-0.131473
+fast,initial_max,690.4,691,0.600009
+fast,final_min,229.8,229.6192,-0.1807856
+fast,final_median,360.7,360.6685,-0.03149024
+fast,final_max,517,517.2397,0.2397294
+fast,percent_mean,-23.8,-23.81341,-0.01341124
+fast,percent_sd,23.2,21.22507,-1.974933
