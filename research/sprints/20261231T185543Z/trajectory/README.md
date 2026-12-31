@@ -69,3 +69,5 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 [Which contrast the two reported PCR p-values support, plus two source-table checks](fig10.md) · [Plan to check the direction in a separate expression series](axis-plan.md)
 
 [Targeted read check and influence of one testosterone-group sample](t01.md) · [Reproducing the analysis](read-methods.md)
+
+[Testing expression changes in a separate group of animals](axis.md) · [A possible regional confound for Mid1](par-plan.md) · [External maturation comparison](patel-plan.md)
