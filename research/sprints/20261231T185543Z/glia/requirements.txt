@@ -6,3 +6,4 @@ xlrd==2.0.1
 pyahocorasick==2.2.0
 pymupdf==1.26.6
 Pillow==13.0.0
+biopython==1.86

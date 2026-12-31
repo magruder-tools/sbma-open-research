@@ -8,5 +8,6 @@ Which existing observations could change what the field measures, or which biolo
 - [Plasma S1P and respiratory change in SBMA](lipid/README.md) · [Plan](lipid/plan.md) and [source manifest](lipid/sources.tsv)
 - [Why six plasma proteins disagree across sites](plasma/README.md) · [Comparison rules](plasma/comparison.md)
 - [A shared RNA pattern across glial cells in SBMA mice](glia/README.md) · [Why the imaging still matters](glia/ancillary.md)
+- [Why scan dates weaken the early comparison and which later signals hold up](glia/dates.md)
 
 Earlier work includes [fluid biomarkers](../../biomarker-cross-checks/README.md) and the [preceding investigation](../20261229T230426Z/README.md). The [parent snapshot](https://github.com/magruder-tools/sbma-open-research/tree/0301cefc544ab935595b993d677d7052e9a6eea0) preserves that evidence before this run. Dates correspond to the analysis environment. Individual publications and registries have their own availability dates.
