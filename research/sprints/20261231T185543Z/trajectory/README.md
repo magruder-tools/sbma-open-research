@@ -2,6 +2,8 @@
 
 **31 December 2026** · [Question and initial prediction](plan.md) · [Sample key audit](labels.md) · [Next comparison](transfer-plan.md) · [Reproduction](methods.md)
 
+**[Before reusing the Hwang et al. expression table](supplement.md)**, check the gene names against the archived counts. We find a one-to-one row mismatch affecting all 336 negative coefficients.
+
 The [Devine et al. preprint](https://doi.org/10.1101/2025.09.17.674754) links human development and mouse disease stage in SBMA. Two public deposits contain a particularly interesting human signal and a potential statistical trap. We recovered the full preprint after the first archive analysis. The [paper-to-file audit](preprint.md) clarifies the intended human direction. We have not verified the supplementary workbook or the authors’ working design. Our conclusions concern how to reuse the public files.
 
 ## Two decisions before further analysis
