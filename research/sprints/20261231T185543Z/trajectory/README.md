@@ -73,3 +73,5 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 [Testing expression changes in a separate group of animals](axis.md) · [A possible regional confound for Mid1](par-plan.md) · [External maturation comparison](patel-plan.md)
 
 [All 42 libraries and the unusual direction of Mid1 matches](strand-plan.md) · [Counts by marker](results/read_union_markers.csv)
+
+[Do the two deposits share a pattern at the individual sample level?](overlap-plan.md)
