@@ -1,0 +1,52 @@
+study,field,count,of,unit
+E-MTAB-15765,ENA match Source Name,48,48,runs
+E-MTAB-15765,ENA match Comment[ENA_SAMPLE],48,48,runs
+E-MTAB-15765,ENA match Comment[BioSD_SAMPLE],48,48,runs
+E-MTAB-15765,ENA match Comment[ENA_EXPERIMENT],48,48,runs
+E-MTAB-15765,factor agrees with genotype characteristic,48,48,runs
+E-MTAB-15765,ENA submitted filename matches SDRF,96,96,files
+E-MTAB-15765,ENA FASTQ URI set matches SDRF,48,48,runs
+E-MTAB-15765,distinct ENA submitted digests,96,96,files
+E-MTAB-15765,ENA XML equals SDRF genotype,48,48,runs
+E-MTAB-15765,ENA XML equals SDRF developmental stage,48,48,runs
+E-MTAB-15765,ENA XML equals SDRF growth condition,48,48,runs
+E-MTAB-15765,R1 merged MD5 equals ENA submitted MD5,48,48,files
+E-MTAB-15765,R2 merged MD5 equals ENA submitted MD5,48,48,files
+E-MTAB-15765,merged label SBMA,48,48,runs
+E-MTAB-15765,merged stage iPSC,48,48,runs
+E-MTAB-15765,merged distinct replicate numbers,48,48,runs
+E-MTAB-15765,named in checksum list and present with verified MD5,5,6,tables
+E-MTAB-15765,ProcessedData_d28.csv present in BioStudies listing,0,1,tables
+E-MTAB-15765,SDRF references d28T processed table,2,48,runs
+E-MTAB-15765,description day agrees with developmental stage,48,48,runs
+E-MTAB-15765,DHT treatment in SDRF,39,48,runs
+E-MTAB-15765,distinct descriptions,47,48,runs
+E-MTAB-15765,SDRF and description agree on group,13,48,runs
+E-MTAB-15765,ENA XML genotype and description agree on group,13,48,runs
+E-MTAB-15765,agree at d7 d14 d21,0,24,runs
+E-MTAB-15765,factor additive rank with stage,7,7,columns
+E-MTAB-15765,factor stage by group cells occupied,9,12,cells
+E-MTAB-15765,description additive rank with stage,7,7,columns
+E-MTAB-15765,description stage by group cells occupied,12,12,cells
+E-MTAB-15768,ENA match Source Name,36,36,runs
+E-MTAB-15768,ENA match Comment[ENA_SAMPLE],36,36,runs
+E-MTAB-15768,ENA match Comment[BioSD_SAMPLE],36,36,runs
+E-MTAB-15768,ENA match Comment[ENA_EXPERIMENT],36,36,runs
+E-MTAB-15768,factor agrees with genotype characteristic,36,36,runs
+E-MTAB-15768,ENA submitted filename matches SDRF,72,72,files
+E-MTAB-15768,ENA FASTQ URI set matches SDRF,36,36,runs
+E-MTAB-15768,distinct ENA submitted digests,72,72,files
+E-MTAB-15768,ENA XML equals SDRF genotype,36,36,runs
+E-MTAB-15768,ENA XML equals SDRF developmental stage,36,36,runs
+E-MTAB-15768,ENA XML equals SDRF age,36,36,runs
+E-MTAB-15768,ENA XML equals SDRF individual,36,36,runs
+E-MTAB-15768,ENA XML equals SDRF genetic modification,36,36,runs
+E-MTAB-15768,individual field nonempty,33,36,runs
+E-MTAB-15768,individual equals file group and age after whitespace removal,32,36,runs
+E-MTAB-15768,individual group equals file group,33,36,runs
+E-MTAB-15768,SDRF and filename agree on group,12,36,runs
+E-MTAB-15768,ENA XML genotype and filename agree on group,12,36,runs
+E-MTAB-15768,factor additive rank with stage,3,5,columns
+E-MTAB-15768,factor stage by group cells occupied,3,9,cells
+E-MTAB-15768,filename additive rank with stage,5,5,columns
+E-MTAB-15768,filename stage by group cells occupied,9,9,cells
