@@ -55,3 +55,5 @@ The [human deposit](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB
 When transferred to two older human cohorts, this pattern [reversed in one study and was unstable in the other](transfer.md). The disagreement matters for marker selection. A culture-state difference could masquerade as a universal disease signal.
 
 An additional one-background comparison [supports the direction for PRKG1](related.md). The observed discrepancy between a published supplement and archived counts prompted [two further checks](reconciliation-plan.md).
+
+[Independent processing of two series](counts.md) confirms the large single-gene discrepancies and weakens the ARHGEF4 prediction.
