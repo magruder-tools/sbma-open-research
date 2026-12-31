@@ -65,3 +65,5 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 [Transfer to 42 whole spinal cord samples in SBMA mouse studies](cord.md) · [Follow-up on two Mid1 changes](mid-rest-plan.md)
 
 [A sex-marker outlier and a figure label to verify](t01-plan.md) · [All sample markers](results/cord_linked.csv) · [Cross-checks](cord_audit.py)
+
+[Which contrast the two reported PCR p-values support, plus two source-table checks](fig10.md) · [Plan to check the direction in a separate expression series](axis-plan.md)
