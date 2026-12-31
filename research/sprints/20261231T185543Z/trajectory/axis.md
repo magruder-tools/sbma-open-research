@@ -2,7 +2,9 @@
 
 [Question fixed before projection](axis-plan.md) · [Hirunagi et al.](https://doi.org/10.1038/s41467-026-70244-2) · [Influence of one sample](t01.md) · [All comparisons](results/axis_comparisons.csv)
 
-**The broad prediction failed.** The neonatal difference between untreated AR-97Q and wild type looks similar across two accessions. However, the extra difference associated with testosterone in AR-97Q mice points in a different direction from that shared change. A narrower finding holds. The **13 maturation genes** in Supplementary Fig. 10 follow the genotype difference more closely, especially the three genes selected for PCR. A specific expression program can respond even when the broader expression profile behaves differently.
+> **Dependence update.** The individual [sample residuals](results/mouse_pair_arm_pairs.csv) pair by number across both WT and 97Q and also across scramble controls. Treat the following as cross-file agreement with possible reuse of biological material. The two nominally disjoint groups may be paired. In particular, the original negative projections can reflect correlated errors in two measurements of controls with opposite signs. [Planned corrections for dependence](dependence-plan.md).
+
+**The broad prediction failed in the original analysis.** The neonatal difference between untreated AR-97Q and wild type looks similar across two accessions. However, the extra difference associated with testosterone in AR-97Q mice points in a different direction from that shared change. A narrower finding holds. The **13 maturation genes** in Supplementary Fig. 10 follow the genotype difference more closely, especially the three genes selected for PCR. A specific expression program can respond even when the broader expression profile behaves differently.
 
 These are small, post hoc analyses of expression in whole mouse spinal cord. The study also measured other outcomes. The comparison below cannot establish whether testosterone improves or worsens function.
 

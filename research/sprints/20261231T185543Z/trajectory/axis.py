@@ -1,4 +1,4 @@
-"""Use disjoint animals for the source and target contrasts in public SBMA mouse RNA."""
+"""Use distinct archived libraries for the source and target contrasts in public SBMA mouse RNA."""
 from collections import defaultdict
 from pathlib import Path
 import sys,itertools
@@ -9,7 +9,7 @@ from source import save
 from hormone import convert,categories,subset,allsamples,A,B
 from contrasts import design
 
-# Disjoint observations for contrasts compared, even when one study supplies both.
+# Distinct library IDs for contrasts compared. Biological independence is uncertain.
 def pairs(meta):
     def arms(s,p,q,age='P7'):
         def get(k):

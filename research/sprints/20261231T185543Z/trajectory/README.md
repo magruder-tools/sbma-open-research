@@ -75,3 +75,5 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 [All 42 libraries and the unusual direction of Mid1 matches](strand-plan.md) · [Counts by marker](results/read_union_markers.csv)
 
 [Do the two deposits share a pattern at the individual sample level?](overlap-plan.md)
+
+[Three control groups have matching individual patterns across the datasets](dependence-plan.md) · [Expression comparisons](results/mouse_pair_arm_pairs.csv) · [Exact fragments in the untreated groups](results/overlap_full_summary.csv)
