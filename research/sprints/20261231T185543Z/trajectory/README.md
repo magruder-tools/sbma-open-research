@@ -81,3 +81,5 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 [An external check of REST-regulated genes](rest-specific-plan.md)
 
 [Is part of Mid1 measuring a repeat?](locus-plan.md) · [Strand counts](results/strand_by_region.csv) · [Ranking and multiplicity](results/mid_reassign.csv) · [Why check the anatomical level?](position-plan.md)
+
+[Selected external spinal levels and predictions](segment-plan.md) · [Independent Mid1 check](cnv-plan.md) · [Mid1 and Erdr1 ranks](results/par_rank.csv)
