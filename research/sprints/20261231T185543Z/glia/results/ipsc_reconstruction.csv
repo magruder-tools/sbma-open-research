@@ -1,0 +1,2 @@
+n_genes,n_libraries,measurements,n_zero_exons,n_positive_exons,n_span,abs_max,mid_abs_max,three_min,three_max,zero_min,zero_max
+60448,12,725376,23969,36479,35048,4.9996978e-07,4.75370854e-11,0.479800171,0.670652164,0.546413815,0.724179047

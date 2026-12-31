@@ -1,0 +1,5 @@
+group,condition,geo,samples,biosamples,experiments,runs,donor_labels,line_labels,min_pairs,max_pairs
+Control,DHT,3,3,3,3,15,2,2,133352389,185493656
+Control,EtOH,3,3,3,3,15,2,2,129516866,153868479
+SBMA,DHT,3,3,3,3,15,3,3,107245166,165796267
+SBMA,EtOH,3,3,3,3,15,3,3,129929300,182531676

@@ -1,0 +1,5 @@
+residual,n,all_zero,mid_zero,mid_abs_max,max_abs,min_aggregate_fraction,max_aggregate_fraction
+unique_g_e_i,725376,1,1,0,0,0,0
+total_g_e_i,725376,1,1,0,0,0,0
+unique_g_e_i_j,725376,0.711750871,0,1569,477593,-0.262416406,-0.116805062
+total_g_e_i_j,725376,0.703794997,0,1569,671380,-0.28420287,-0.124405754
