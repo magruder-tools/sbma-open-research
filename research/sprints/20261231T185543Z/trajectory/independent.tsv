@@ -1,0 +1,4 @@
+file	bytes	sha256	url	doi	pmid	retracted_at_check	license_at_check	checked_utc
+GSE248085_raw_counts_GRCh38.p13_NCBI.tsv.gz	488181	caedfcdc586df266650a9da26537ded69a526e12083e960c907027c83f1cfab9	https://www.ncbi.nlm.nih.gov/geo/download/?format=file&type=rnaseq_counts&file=GSE248085_raw_counts_GRCh38.p13_NCBI.tsv.gz&acc=GSE248085				NCBI GEO	2026-12-31
+GSE142612_raw_counts_GRCh38.p13_NCBI.tsv.gz	910752	7e02ec4d719f1446dd640e80ed0529795516d8f13e276a9216e5c8bc7bd8a8db	https://www.ncbi.nlm.nih.gov/geo/download/?format=file&type=rnaseq_counts&file=GSE142612_raw_counts_GRCh38.p13_NCBI.tsv.gz&acc=GSE142612				NCBI GEO	2026-12-31
+Homo_sapiens.gene_info.gz	5186717	8ccb8437962f6b5c1470d3a9637e7e4e9842b05215aa75c94868b1536c515e54	https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz				NCBI Gene Info	2026-12-31

@@ -6,12 +6,12 @@ import pandas as pd
 
 BASE=Path(__file__).resolve().parent
 def sources(which='sources'):
-    assert which in ('sources','maturation','pathways')
+    assert which in ('sources','maturation','pathways','independent')
     return list(csv.DictReader((BASE/(which+'.tsv')).open(),delimiter='\t'))
 
 @lru_cache(None)
 def checked(folder,name):
-    r,=[x for which in ['sources','maturation','pathways'] for x in sources(which) if x['file']==name]
+    r,=[x for which in ['sources','maturation','pathways','independent'] for x in sources(which) if x['file']==name]
     f=Path(folder)/name
     with f.open('rb') as stream:
         assert hashlib.file_digest(stream,'sha256').hexdigest()==r['sha256'],name
@@ -34,6 +34,7 @@ def fetch(folder,which='sources'):
         if not f.exists():
             assert r['url'].startswith(('https://www.ebi.ac.uk/','https://ftp.ebi.ac.uk/',
                  'https://www.informatics.jax.org/downloads/reports/', 'https://ftp.ncbi.nlm.nih.gov/geo/',
+                 'https://www.ncbi.nlm.nih.gov/geo/download/','https://ftp.ncbi.nlm.nih.gov/gene/',
                  'https://ftp.ensembl.org/pub/','https://pmc-oa-opendata.s3.amazonaws.com/',
                  'https://reactome.org/ContentService/'))
             with urllib.request.urlopen(r['url'],timeout=90) as response:
