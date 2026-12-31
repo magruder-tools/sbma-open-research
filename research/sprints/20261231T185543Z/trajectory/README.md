@@ -59,3 +59,5 @@ An additional one-background comparison [supports the direction for PRKG1](relat
 [Independent processing of two series](counts.md) confirms the large single-gene discrepancies and weakens the ARHGEF4 prediction.
 
 [BCOR and the possibility of a line-specific effect](bcor.md) · [Test of a developmental motor neuron program](pool-plan.md)
+
+[Two spinal levels give opposite Fam135b directions in mouse development](pool.md)
