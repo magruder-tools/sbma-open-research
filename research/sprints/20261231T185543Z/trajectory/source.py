@@ -5,12 +5,13 @@ import csv, hashlib, sys, time, urllib.request
 import pandas as pd
 
 BASE=Path(__file__).resolve().parent
-def sources():
-    return list(csv.DictReader((BASE/'sources.tsv').open(),delimiter='\t'))
+def sources(which='sources'):
+    assert which in ('sources','maturation','pathways')
+    return list(csv.DictReader((BASE/(which+'.tsv')).open(),delimiter='\t'))
 
 @lru_cache(None)
 def checked(folder,name):
-    r,=[x for x in sources() if x['file']==name]
+    r,=[x for which in ['sources','maturation','pathways'] for x in sources(which) if x['file']==name]
     f=Path(folder)/name
     with f.open('rb') as stream:
         assert hashlib.file_digest(stream,'sha256').hexdigest()==r['sha256'],name
@@ -21,17 +22,19 @@ def save(out,table,rows):
     d.mkdir(parents=True,exist_ok=True)
     pd.DataFrame(rows).to_csv(d/(table+'.csv'),index=False,float_format='%.10g',lineterminator='\n')
 
-def fetch(folder):
+def fetch(folder,which='sources'):
     """Exact byte replay. ENA can reorder output and editable records can change."""
     folder=Path(folder)
     folder.mkdir(parents=True,exist_ok=True)
     unexpected=[]
-    for r in sources():
+    for r in sources(which):
         name=r['file']
         assert Path(name).name==name
         f=folder/name
         if not f.exists():
-            assert r['url'].startswith(('https://www.ebi.ac.uk/','https://ftp.ebi.ac.uk/'))
+            assert r['url'].startswith(('https://www.ebi.ac.uk/','https://ftp.ebi.ac.uk/',
+                 'https://www.informatics.jax.org/downloads/reports/', 'https://ftp.ncbi.nlm.nih.gov/geo/',
+                 'https://reactome.org/ContentService/'))
             with urllib.request.urlopen(r['url'],timeout=90) as response:
                 data=response.read(int(r['bytes'])+1)
             if hashlib.sha256(data).hexdigest()!=r['sha256']:
@@ -45,4 +48,4 @@ def fetch(folder):
     assert not unexpected,unexpected
 
 if __name__=='__main__':
-    fetch(sys.argv[1])
+    fetch(*sys.argv[1:])
