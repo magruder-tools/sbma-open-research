@@ -1,5 +1,11 @@
 # SBMA Open Research
 
+**[Start here · SBMA research guide](research/sprints/20261231T185543Z/guide/README.md)　·　[Browse by question](research/sprints/20261231T185543Z/guide/library.md)　·　[Latest public work](https://github.com/magruder-tools/sbma-open-research/branches/all?query=research%2Fsprint-)　·　[Formal releases](https://github.com/magruder-tools/sbma-open-research/releases)**
+
+The [1 January 2027 reading guide](research/sprints/20261231T185543Z/guide/README.md) covers the December release and later working analyses. It includes short notes for families, clinical teams and laboratory researchers. [See what changed and which results remain uncertain.](research/sprints/20261231T185543Z/guide/updates.md)
+
+---
+
 > [!IMPORTANT]
 > **Before citing · 17 December 2026**
 >
