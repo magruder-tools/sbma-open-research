@@ -1,5 +1,7 @@
 # A gene-name mismatch changes which SBMA effects look largest
 
+[Short example and one-command check](../guide/table.md) · [Standalone Python script](verify_table.py) · [Current guide](https://github.com/magruder-tools/sbma-open-research/blob/research/sprint-20261231T185543Z/research/sprints/20261231T185543Z/guide/README.md)
+
 **Evidence for a possible correction to Supplementary Table 1.** Hwang et al., [Nucleic Acids Research, 2024](https://doi.org/10.1093/nar/gkae310) · [PMC article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11162781/) · [GSE248085](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE248085) · [Audit plan](reconciliation-plan.md)
 
 **Before reusing a magnitude, standard error or adjusted p-value, check the gene against the archived counts.** In the version of the supplement distributed with PMC11162781.1, the four numeric sample values in every row can be traced to a single archived gene. All 236 positive rows in the SBMA sheet agree with the name printed beside them. **None of the 336 negative rows agrees.** The same 336 gene names appear elsewhere in that block. In the SCA1 sheet, all 107 match.
